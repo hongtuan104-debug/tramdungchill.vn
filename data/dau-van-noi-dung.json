@@ -1,14 +1,14 @@
 {
   "_ghiChu": "Dấu vân phần CHỮ HIỂN THỊ của từng trang trong sitemap. Máy tự ghi — đừng sửa tay. Xem scripts/cap-nhat-lastmod.js.",
-  "capNhatLuc": "2026-11-26",
+  "capNhatLuc": "2026-11-28",
   "trang": {
-    "https://tramdungchill.vn/": "214263dcbaf1fa1008abb0843ceffa987cb58c3d",
+    "https://tramdungchill.vn/": "c72a2314cf06773ffff395c838bdeb770ea46e8d",
     "https://tramdungchill.vn/blog.html": "96daba095151adfdb6bf7b669d03b32503c5ec34",
     "https://tramdungchill.vn/menu.html": "42e94ffb649250a274eb4373ad6b6f7e050e6312",
     "https://tramdungchill.vn/dip/san-tau-da-lat.html": "26b804f072bda335ee3e83df8503e39c4a088c28",
     "https://tramdungchill.vn/dip/cau-hon-hen-ho.html": "5071bf180df4c0062afef4679319c7956ccaa028",
-    "https://tramdungchill.vn/dip/sinh-nhat.html": "af7c9cd15ef0c641485b5eaf3eed7bc404522547",
-    "https://tramdungchill.vn/dip/team-building.html": "6ec2cf220bad1d2cf9aea2484d4da0cdced9ef8d",
+    "https://tramdungchill.vn/dip/sinh-nhat.html": "025425ec3b94df8113df8144e01bda4eae0b7a88",
+    "https://tramdungchill.vn/dip/team-building.html": "81d8316c9735b361f04c4185783227c5b4251e22",
     "https://tramdungchill.vn/duong-di/": "1bb3975485e5ae7467f13c0255987b67db200787",
     "https://tramdungchill.vn/chinh-sach-du-lieu/": "e009146d02203e0883e7544110103f1625967997",
     "https://tramdungchill.vn/blog/nuong-bbq-ngam-xe-lua.html": "12f21f09d080a846a8c16b32f7c3b26805696ce5",
