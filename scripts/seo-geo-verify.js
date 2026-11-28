@@ -633,7 +633,7 @@ const GIA_NGUOI = (() => {
         "đỗ xe": /đỗ xe|đậu xe|bãi đỗ/i,
         "trẻ em / gia đình": /trẻ nhỏ|trông giúp bé|gia đình/i,
         "trong nhà / ngoài trời": /mái che|ngoài trời/i,
-        "nhóm đông": /team building|nhóm đông|100 khách/i,
+        "nhóm đông": /team building|nhóm đông|60 khách/i,
         "thú cưng": /thú cưng/i,
         "thanh toán": /chuyển khoản/i,
         "menu tiếng Anh": /tiếng Anh/i

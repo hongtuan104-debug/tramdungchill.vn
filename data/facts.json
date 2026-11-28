@@ -58,9 +58,13 @@
     "ma trang tiec cong ty dang nham toi.",
     "PHAN BIET voi 'quy mo doan quan nhan': do la con so KHAC (van hanh: bep, nhan su),",
     "hien web ghi 'nhan doan tu 20 den 100 khach' o 8 cho. CHUA hoi duoc chu quan,",
-    "dung tu suy tu suc chua ra."
+    "dung tu suy tu suc chua ra.",
+    "28/11/2026: chot 'nhan doan DUOI 60 khach' (gui kem anh chup FAQ trang team-building: 'chinh lai thanh duoi 60').",
+    "Da sua: dip/team-building (schema + FAQ + form bo 3 muc 50-80/80-100/tren 100, thay bang 50-59), dip/sinh-nhat,",
+    "index faq.a8 (vi + en), llms.txt, dich lai 6 thu tieng. check-facts bat moi cho ghi quy mo doan >= quyMoDoanDuoi."
   ],
   "soBan": 250,
+  "quyMoDoanDuoi": 60,
   "sucChuaChoNgoi": 1500,
 
   "gioMoCua": "15:00",

@@ -29,7 +29,7 @@ const LUAT = [
     [/\b22h\b|22:00|10(?::00)?\s*PM/i, 'giờ đóng cửa 22h (đúng: 23:00)'],
     [/\d[.,]\d\s*\/\s*5|\d{1,2}[.,]\d{3}\s*(?:lượt|đánh giá|reviews)/i, 'số đánh giá (đổi hằng ngày — đừng ghi vào mô tả kênh)'],
     [/khoảng 100 món|hơn 80 món|gần 100 món/i, 'số món (viết "hơn 70 món")'],
-    [/20\s*[–-]\s*100 khách/i, 'quy mô đoàn chưa xác nhận'],
+    [/(?:[–-]|đến|đoàn|trên)\s*(?:[6-9]\d|1\d\d)\s*khách/i, 'quy mô đoàn sai (chốt 28/11/2026: nhận đoàn dưới 60 khách)'],
     [/homestay|tramdungchill\.com|facebook\.com\/tramdungchill(?![a-z0-9_])|tên gần giống|similar names?/i, 'nhắc tới cơ sở khác cùng tên (sếp chốt 29/09/2026: không nhắc)'],
 ];
 

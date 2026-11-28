@@ -255,6 +255,19 @@ const PHEP_KIEM = [
     },
   },
   {
+    // Vi sao co phep nay: web ghi "nhan doan tu 20 den 100 khach" o 8 cho + 6 thu tieng tu thang 7, chua ai xac nhan
+    // (facts.json _veSucChua). 28/11/2026 chot DUOI 60 khach. Bat moi cho con ghi can tren doan >= quyMoDoanDuoi:
+    // "20–100 khách", "từ 20 đến 100 khách", "đoàn 100 khách", "Trên 100 khách", "20 to 100 guests".
+    // Chi bat chu "khách/guests" — bai so sanh quan KHAC ghi "50-100 người" (suc chua cua ho) khong bi bat oan.
+    ten: 'Quy mo doan quan nhan (phai duoi quyMoDoanDuoi)',
+    mau: /(?:\d{1,3}\s*(?:[–-]|đến|to)\s*|đoàn\s+|[Tt]rên\s+|[Mm]ore than\s+)(\d{2,3})\+?\s*(?:khách|guests)/g,
+    batBuocCoKhop: false,
+    kiemTra: (m) =>
+      Number(m[1]) >= FACTS.quyMoDoanDuoi
+        ? `ghi "${m[0].trim()}", nguon chuan la doan duoi ${FACTS.quyMoDoanDuoi} khach`
+        : null,
+  },
+  {
     // Vi sao co phep nay: con so combo bia "800.000d - 1.200.000d" song 5 tuan
     // (31/07 -> 07/09/2026) o 10 cho, giua hai lan don dep, chi vi facts.json
     // khong khai truong nao cho no nen luoi khong co gi de doi chieu.
