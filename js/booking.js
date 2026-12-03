@@ -318,6 +318,7 @@ function initBookingForm() {
                     method: 'POST',
                     headers: { 'Content-Type': 'text/plain' },
                     body: JSON.stringify({
+                        brand: 'tram',
                         name: data.name,
                         phone: data.phone,
                         date: data.date,
