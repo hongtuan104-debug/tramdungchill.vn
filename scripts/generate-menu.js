@@ -89,8 +89,12 @@ function buildMenuJsonLd(d) {
     if (dishCount <= 70) throw new Error("menu-data.js chi con " + dishCount + " mon — sua cau 'Hơn 70 món' trong generate-menu.js va chu tren trang");
     var dishPhrase = "Hơn 70 món";
 
-    // mainEntity chi tham chieu @id + thong tin co ban (KHONG lap aggregateRating
-    // -> tranh trung/lech so review voi index.html, von la nguon chuan cua rating).
+    // Quan he Menu <-> quan (sua 03/12/2026): QUAN co thuc don (Restaurant.hasMenu o index.html,
+    // tro dung @id "#menu" ben duoi) va quan la ben LAM RA thuc don -> "publisher".
+    // Truoc do khai "mainEntity": Restaurant, nghia la "thuc don nay chu yeu mo ta ve quan" —
+    // nguoc chieu quan he; JSON-LD van hop le nen validator khong bao.
+    // Chi tham chieu @id + ten (bug #11: dinh nghia day du cua quan chi nam o index.html; ban cu
+    // chep ca dia chi/gio/gia vao day, them mot cho phai giu dong bo tay).
     return {
         "@context": "https://schema.org",
         "@type": "Menu",
@@ -99,31 +103,13 @@ function buildMenuJsonLd(d) {
         "description": "Thực đơn quán nướng BBQ Đà Lạt — nướng tại bàn, lẩu, hải sản, đồ uống. " + dishPhrase + ", giá đã gồm VAT.",
         "url": SITE_URL + "/menu.html",
         "inLanguage": "vi",
-        "mainEntity": {
+        "publisher": {
             "@type": "Restaurant",
             "@id": SITE_URL + "/#restaurant",
             "name": r.name,
-            "alternateName": r.alternateName,
             // Canonical trang chu la "https://tramdungchill.vn/" (co dau /), nen url
             // trong schema phai khop y het — khong dung r.url (ban tran, dung de ghep chuoi).
-            "url": SITE_URL + "/",
-            "telephone": r.telephone,
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": r.address.street,
-                "addressLocality": r.address.locality,
-                "addressRegion": r.address.region,
-                "postalCode": r.address.postalCode,
-                "addressCountry": r.address.country
-            },
-            "servesCuisine": r.cuisine,
-            "priceRange": r.priceRange,
-            "openingHoursSpecification": {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-                "opens": r.hours.open,
-                "closes": r.hours.close
-            }
+            "url": SITE_URL + "/"
         },
         "hasMenuSection": sections
     };

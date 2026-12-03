@@ -439,6 +439,10 @@ function sinhTrang(nguon, ma, ngC, chuan) {
                 for (const k of Object.keys(x)) {
                     const v = x[k];
                     if (k === 'inLanguage' && typeof v === 'string') { x[k] = NG.hreflang; continue; }
+                    // wordCount là số chữ của bản NGUỒN (03/12/2026: 130/130 bài dịch mang nguyên số đó — bản tiếng Trung
+                    // khai "1.547 từ"). Tiếng Trung/Nhật/Thái không tách từ bằng dấu cách nên đếm lại cũng không có số
+                    // đúng nghĩa → bỏ hẳn trên trang dịch. Không ảnh hưởng ngày sửa (trang dịch không có dấu vân riêng).
+                    if (k === 'wordCount') { delete x[k]; continue; }
                     if (typeof v === 'string') { const r = urlJson(v); if (r) x[k] = r; } else doiUrl(v);
                 }
             })(o);

@@ -1556,6 +1556,18 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
    → Máy canh: **R35** (mọi URL sitemap có `twitter:card` · chuỗi schema trang dịch giống y bản tiếng Việt mà còn chữ Việt = khoá bị
      bỏ sót) và **R36** (mọi bài index có ô ngày cho bot, dò bằng đúng regex ranh giới khối của bot) trong `seo-geo-verify.js`.
 
+59. **Schema hợp lệ mà sai QUAN HỆ thực thể** (03/12/2026 — sếp gửi bài "Person/ProfilePage, ví dụ Hàn Mặc Tử", "làm đi").
+   Bộ kiểm 70/70 PASS mà rà nghĩa 215 URL vẫn ra 2 lỗi:
+   - **Thực đơn khai ngược chiều**: `Menu.mainEntity → Restaurant` = "thực đơn này chủ yếu mô tả về quán". Nay
+     `Menu.publisher → #restaurant` (chỉ @id + tên + url, bỏ bản chép địa chỉ/giờ/giá — bug #11) trong `generate-menu.js`,
+     và `Restaurant.hasMenu` ở index.html mang `@id` `/menu.html#menu` (trước không có → 2 thực thể Menu rời nhau).
+     ⚠️ Đừng quay lại `mainEntity` cho Menu.
+   - **`wordCount` bản nguồn chép sang 130 bài dịch** (bản tiếng Trung khai 1.547 từ) → `dich-trang.js` bỏ khoá này trên trang dịch.
+   - Đúng sẵn, đừng "sửa": BlogPosting.author = quán (không tên người, #16) · Review.author = Person người viết đánh giá ·
+     VideoObject.publisher = quán (TikTok/YouTube của quán) · ảnh Wikimedia không khai là của quán.
+   - Chưa làm (để sau Core Update): Service ở 4 trang dịp không `@id`, WebPage không `mainEntity`.
+   - Dấu vân lastmod: thêm cặp khoá–URL (`"@id"`) KHÔNG đổi dấu vân; đổi tên khoá thì CÓ → lượt này chỉ trang Thực đơn bị đóng dấu.
+
 ## Trang tác giả — ĐÃ GỠ 21/10/2026 (cơ chế vẫn còn trong generator)
 ⚠️ **Sếp Tuấn bỏ tên người khỏi web (21/10/2026)** → không bài nào khai `author`, thư mục `tac-gia/` đã xoá,
 mọi bài ký "Đội ngũ Trạm Dừng Chill" + schema author = Restaurant. Phần dưới chỉ để hiểu code còn lại trong
