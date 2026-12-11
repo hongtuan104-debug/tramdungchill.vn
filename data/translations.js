@@ -238,7 +238,7 @@ var TRANSLATIONS = {
     'modal.close': 'Đóng',
     'modal.zalo': 'Mở Zalo gửi tin',
     'modal.fail.title': 'Chưa gửi được đơn đặt bàn',
-    'modal.fail.desc': 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để gửi đơn qua Zalo (tin nhắn đã điền sẵn), hoặc gọi hotline.',
+    'modal.fail.desc': 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.',
     'modal.fail.zalo': 'Gửi đơn qua Zalo',
     'booking.form.submit': 'Đặt bàn ngay',
     'booking.form.consent': 'Bấm gửi là bạn đồng ý để Tiệm Nướng Trạm Dừng Chill dùng tên, số điện thoại và thông tin đặt bàn để giữ chỗ và liên hệ xác nhận. <a href="/chinh-sach-du-lieu/">Xem chính sách dữ liệu</a>.',

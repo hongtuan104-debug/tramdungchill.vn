@@ -464,7 +464,7 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
         'modalZaloBtn': ['modal.zalo', 'Mở Zalo gửi tin']
     } : {
         'successModalTitle': ['modal.fail.title', 'Chưa gửi được đơn đặt bàn'],
-        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để gửi đơn qua Zalo (tin nhắn đã điền sẵn), hoặc gọi hotline.'],
+        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.'],
         'modalZaloBtn': ['modal.fail.zalo', 'Gửi đơn qua Zalo']
     };
     Object.keys(CHU).forEach(function (id) {

@@ -593,7 +593,7 @@ document.getElementById('bookingForm').addEventListener('submit', async function
         /* Trình duyệt chặn cửa sổ Zalo: nó mở SAU lúc chờ máy chủ nên không còn tính là cú bấm của
            khách (Safari trên iPhone hay chặn). Đơn rớt mà Zalo cũng không mở là khách mất đường tới
            quán → chuyển thẳng sang Zalo ngay trong tab này (sửa 30/09/2026). */
-        alert('Chưa lưu được đơn — bấm OK để mở Zalo, tin nhắn đã điền sẵn, bạn chỉ cần bấm Gửi. Hoặc gọi 0989.765.070.');
+        alert('Chưa lưu được đơn — bấm OK để mở Zalo của quán, rồi nhắn giúp quán tên, ngày, giờ và số khách để quán giữ bàn. Hoặc gọi 0989.765.070.');
         location.href = zaloUrl;
     }
     btnText.style.display = 'inline';
