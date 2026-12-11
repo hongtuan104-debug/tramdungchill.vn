@@ -234,7 +234,7 @@ var TRANSLATIONS = {
     'booking.zalo.quick': 'Đặt nhanh qua Zalo',
     'booking.or': 'hoặc điền form bên dưới',
     'modal.title': 'Đã gửi thông tin thành công!',
-    'modal.desc': 'Vui lòng <strong>nhấn Gửi trong Zalo</strong> để hoàn tất đặt bàn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.',
+    'modal.desc': 'Quán đã nhận thông tin đặt bàn. <strong>Nhắn một câu bất kỳ trong Zalo</strong> (ví dụ: “Mình vừa đặt bàn”) để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.',
     'modal.close': 'Đóng',
     'modal.zalo': 'Mở Zalo gửi tin',
     'modal.fail.title': 'Chưa gửi được đơn đặt bàn',
