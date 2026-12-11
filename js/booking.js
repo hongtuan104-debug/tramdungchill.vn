@@ -460,11 +460,11 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
 
     const CHU = daLuu ? {
         'successModalTitle': ['modal.title', 'Đã gửi thông tin thành công!'],
-        'successModalDesc': ['modal.desc', 'Vui lòng <strong>nhấn Gửi trong Zalo</strong> để hoàn tất đặt bàn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.'],
+        'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin đặt bàn. <strong>Nhắn một câu bất kỳ trong Zalo</strong> (ví dụ: “Mình vừa đặt bàn”) để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.'],
         'modalZaloBtn': ['modal.zalo', 'Mở Zalo gửi tin']
     } : {
         'successModalTitle': ['modal.fail.title', 'Chưa gửi được đơn đặt bàn'],
-        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để gửi đơn qua Zalo (tin nhắn đã điền sẵn), hoặc gọi hotline.'],
+        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.'],
         'modalZaloBtn': ['modal.fail.zalo', 'Gửi đơn qua Zalo']
     };
     Object.keys(CHU).forEach(function (id) {
