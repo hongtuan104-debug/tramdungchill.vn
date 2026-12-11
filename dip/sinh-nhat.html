@@ -638,7 +638,7 @@ document.getElementById('bookingForm').addEventListener('submit', async function
         alert('Đặt tiệc thành công! Trạm sẽ liên hệ qua Zalo trong 15 phút (trong giờ mở cửa) 🎂');
         this.reset();
     } else if (cuaSoZalo) {
-        alert('Chưa lưu được đơn — Trạm vừa mở Zalo sẵn, bạn bấm gửi tin nhắn giúp Trạm nhé. Hoặc gọi 0989.765.070.');
+        alert('Chưa lưu được đơn — Trạm vừa mở Zalo sẵn, bạn nhắn một câu bất kỳ (ví dụ: “Mình vừa đặt bàn”) để Trạm xác nhận nhanh nhé. Hoặc gọi 0989.765.070.');
     } else {
         /* Trình duyệt chặn cửa sổ Zalo: nó mở SAU lúc chờ máy chủ nên không còn tính là cú bấm của
            khách (Safari trên iPhone hay chặn). Đơn rớt mà Zalo cũng không mở là khách mất đường tới
