@@ -1281,6 +1281,15 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
        `position:fixed`, z-index 990 (dưới nav / thanh đặt bàn / nút nổi 1000), cao hơn màn hình đúng 1 ô lặp và trượt đúng 1 ô →
        lặp liền. Chỉ có khi cho phép chuyển động. Mùa Tết cùng cơ chế với **cánh mai vàng + mai anh đào**. Ô lặp sinh bằng
        `plans/cong-cu-mua/tao-svg-2.js` (hạt giống cố định). ⚠️ `body::before/::after` nay là của giao diện mùa — đừng dùng chỗ khác.
+     · **Tuyết / cánh hoa rơi SAU nội dung** (sếp Tuấn 14/12/2026, sau khi thấy tuyết đè quyển menu + form đặt bàn): CSS mùa nâng
+       mọi `.container` lên z-index 991 (`position: relative` không kèm top/left), nền các mục vẫn dưới tuyết. Ngoại lệ: container
+       của `#gallery #tiktok #review #booking` (trang chủ) và `.blog-hero` mang trang trí `::before/::after` absolute bám theo cả mục
+       → không đổi container, nâng các con trực tiếp; `.blog-hero` (isolation) nâng cả hero nên dải đó không thấy tuyết; `#tiktok` bỏ
+       isolation trong mùa + 3 lớp sao z −1 → 0; chữ hero trang chủ / trang dịp, `.error-main` + footer 404, `.dip-nav` → 1000 (không
+       thì nội dung 991 đè nav dính trang dịp). Ảnh / video đầu trang vẫn dưới tuyết (cố ý). ⚠️ **Thêm mục mới mà `.container` có
+       pseudo absolute bám theo mục, hay mục có `isolation`/z-index nhốt nội dung → sửa danh sách ở CẢ `mua-noel.css` lẫn
+       `mua-tet.css`**, rồi kiểm bằng Chrome (`plans/cong-cu-mua/`, gitignore; chạy cùng `phuc-vu.js`): `ra-noi-dung.js` (phần tử có
+       chữ/ảnh nào còn có lớp gốc z < 991) · `du-doan-dich.js` (pseudo/phần tử absolute nào sẽ đổi khung bám) · `kiem-tuyet.js` (chụp).
      · **Ông già Noel cưỡi xe tuần lộc** (`.hero-particles::after`, hình `css/mua/noel-ong-gia.svg`): điện thoại bay ngay TRÊN đoàn tàu,
        cùng chu kỳ 28s với tàu và xuất phát sớm hơn 1s → dẫn đường cho tàu (bay cao hơn thì bị địa chỉ / tên quán che vì hero-content
        z-index 3); máy tính bay cao dưới dây đèn, 17s một lượt. Thêm **ông già Noel ngồi trong cabin tàu** (tau-noel.svg), **bờ tuyết**

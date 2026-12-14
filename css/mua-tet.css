@@ -72,6 +72,19 @@
     }
 }
 
+/* Cánh hoa rơi sau nội dung (sếp Tuấn 14/12/2026) — giải thích + danh sách ngoại lệ ở mua-noel.css, sửa thì sửa cả hai. */
+@media (prefers-reduced-motion: no-preference) {
+    .mua-tet .container:not(:is(#gallery, #tiktok, #review, #booking, .blog-hero) > .container),
+    .mua-tet :is(#gallery, #tiktok, #review, #booking) > .container > * { position: relative; z-index: 991; }
+    .mua-tet :is(.hero-content, .hero-scroll-hint, .dip-hero-content, .blog-hero, .trang-404 .error-main) { z-index: 991; }
+    .mua-tet .trang-404 .footer { z-index: auto; }
+    .mua-tet .dip-nav { z-index: 1000; }
+    .mua-tet #tiktok { isolation: auto; }
+    .mua-tet #tiktok::before,
+    .mua-tet #tiktok::after,
+    .mua-tet #tiktok > .container::after { z-index: 0; }
+}
+
 /* --- Cành mai anh đào treo 2 lồng đèn vươn từ mép phải ảnh đầu trang chủ, đè lên đầu dây lồng đèn.
    Cao ~84px (điện thoại) nên không chạm dòng địa chỉ. Đung đưa nhẹ quanh gốc cành ở mép phải. --- */
 .mua-tet .hero-particles::after {
