@@ -57,60 +57,9 @@
     .mua-noel .hero-scroll-hint { animation-name: mNhD; }
 }
 
-/* --- Tuyết rơi khắp trang: 2 lớp cố định phủ màn hình — xa (bông nhỏ, chậm) ở body::before, gần (bông to,
-   nhanh, đung đưa) ở body::after. Mỗi lớp cao hơn màn hình đúng 1 ô lặp rồi trượt xuống đúng 1 ô → lặp liền.
-   Chỉ có khi cho phép chuyển động (giảm chuyển động thì không có tuyết, khỏi thành đốm bẩn đứng yên trên chữ).
-   z-index 990: dưới thanh nav / thanh đặt bàn / nút nổi (1000), trên nội dung. Không chặn bấm. --- */
-@media (prefers-reduced-motion: no-preference) {
-    .mua-noel body::before,
-    .mua-noel body::after {
-        content: "";
-        position: fixed;
-        left: 0;
-        right: 0;
-        z-index: 990;
-        pointer-events: none;
-    }
-    .mua-noel body::before {
-        top: -240px;
-        height: calc(100vh + 240px);
-        background: url("mua/noel-tuyet-xa.svg") 0 0 / 240px 240px;
-        animation: mRoiXa 12s linear infinite;
-    }
-    .mua-noel body::after {
-        top: -320px;
-        height: calc(100vh + 320px);
-        background: url("mua/noel-tuyet-gan.svg") 70px 0 / 320px 320px;
-        animation: mRoiGan 8s linear infinite, mLac 3.4s ease-in-out infinite alternate;
-    }
-}
-
-/* Tuyết rơi sau nội dung (sếp Tuấn 14/12/2026: "cho cái tuyết rơi ở sau mấy cái nội dung"; trước đó sếp thấy tuyết đè
-   lên quyển menu và form đặt bàn). Nền các mục vẫn nằm dưới tuyết; khung nội dung được nâng lên z-index 991: trên tuyết
-   (990), dưới nút nổi / nút lên đầu (999) và nav / thanh đặt bàn (1000). position:relative không kèm top/left.
-   - .container của mọi mục. Riêng gallery / tiktok / review / booking trang chủ và hero trang Blog: chính container mang
-     trang trí ::before/::after đặt absolute theo cả mục (đèn, trăng, dây đèn) nên không đổi container (đổi là trang trí
-     dời chỗ, co lại) mà nâng các con trực tiếp của nó. Hero trang Blog tự là một lớp (isolation) nên nâng cả hero; nền
-     hero đó trong suốt nên tuyết vẫn lộ ở khoảng trời trống.
-   - Chữ trên ảnh đầu trang (trang chủ, trang dịp) nằm ngoài container; ảnh / video đầu trang vẫn ở dưới tuyết.
-   - 404: .error-main (z 1) nhốt z-index của con nên nâng nó; .footer (z 1) bỏ lớp riêng để container bên trong lên được.
-   - Nav dính trang dịp (.dip-nav) gốc z-index 100: nội dung 991 sẽ đè lên nó khi cuộn, nên nâng lên 1000 như .navbar.
-   - Mục TikTok trang chủ có isolation (để 3 lớp sao z-index -1 nằm trên nền tím) nên nhốt nội dung. Nâng cả mục thì nền
-     đặc che mất tuyết cả dải đó → bỏ isolation trong mùa, đưa 3 lớp sao từ -1 lên 0 (vẫn trên nền, dưới tuyết, giữ thứ tự).
-   Phóng to trang menu (z 3500) và toàn màn hình (top layer) vốn đã trên tuyết.
-   Rà bằng Chrome 14/12/2026 (15 trang x 412 / 1280px): không phần tử / trang trí nào đổi khung bám, trừ thead ẩn 1px
-   của bảng dạng thẻ (chỉ cho trình đọc màn hình). Thêm mục mới mà container có trang trí absolute thì thêm vào danh sách. */
-@media (prefers-reduced-motion: no-preference) {
-    .mua-noel .container:not(:is(#gallery, #tiktok, #review, #booking, .blog-hero) > .container),
-    .mua-noel :is(#gallery, #tiktok, #review, #booking) > .container > * { position: relative; z-index: 991; }
-    .mua-noel :is(.hero-content, .hero-scroll-hint, .dip-hero-content, .blog-hero, .trang-404 .error-main) { z-index: 991; }
-    .mua-noel .trang-404 .footer { z-index: auto; }
-    .mua-noel .dip-nav { z-index: 1000; }
-    .mua-noel #tiktok { isolation: auto; }
-    .mua-noel #tiktok::before,
-    .mua-noel #tiktok::after,
-    .mua-noel #tiktok > .container::after { z-index: 0; }
-}
+/* --- Tuyết rơi khắp trang (body::before/::after cố định, z-index 990): đã bỏ 14/12/2026 — sếp Tuấn: "bỏ luôn cái tuyết rơi
+   ở tất cả các trang của trạm" (lớp tuyết đè lên quyển menu, form đặt bàn; thử cho tuyết rơi sau nội dung rồi vẫn bỏ).
+   Bản cũ + khối nâng nội dung lên 991 nằm trong git (commit da59244b). Tuyết nhỏ trong ảnh đầu trang chủ (.particle) vẫn giữ. --- */
 
 /* --- Bờ tuyết chân ảnh đầu trang chủ: thêm một lớp nền cho .hero-overlay (lớp phủ tối trùm cả hero, z-index 1),
    đường ray (.hero::after, cũng z-index 1 nhưng đứng sau) vẫn vẽ đè lên tuyết. KHÔNG kéo cao .hero::after: đổi kích
@@ -297,9 +246,6 @@
     from { opacity: .7; transform: scale(.88) rotate(-6deg); }
     to { opacity: 1; transform: scale(1.06) rotate(4deg); }
 }
-@keyframes mRoiXa { from { transform: none; } to { transform: translateY(240px); } }
-@keyframes mRoiGan { from { transform: none; } to { transform: translateY(320px); } }
-@keyframes mLac { from { translate: -10px 0; } to { translate: 10px 0; } }
 @keyframes mXe { 0% { transform: none; } 24%, to { transform: translateX(calc(-100vw - 100%)); } }
 @keyframes mXeD { 0% { transform: none; } 40%, to { transform: translateX(calc(-100vw - 100%)); } }
 @keyframes mNhun { from { translate: 0 -5px; } to { translate: 0 5px; } }

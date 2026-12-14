@@ -49,6 +49,12 @@
   - ⚠️ **Ảnh menu trang 3–4 CHƯA khớp chữ** (giữ, chờ thợ in gửi file mới): trang 3 (bản in 18/10) không có Ốc, trang 4
     (bản in 14/10, có Gỏi Sứa) còn in 199/259/158. Có file mới → `node scripts/tao-anh-menu.js` → bundle như mục flipbook.
     Alt ảnh tả đúng thứ trong ảnh nên alt trang 3 KHÔNG nhắc ốc cho tới khi đổi ảnh. Tên tiếng Anh in trên menu cũ: "Stuffed Snails".
+  - **Trang 2 đổi 14/12/2026 (sếp Tuấn gửi ảnh, chốt "tramdungchill.vn, thay trang 2")**: trang "BÒ / Beef" bản in **Tiệm Nướng &
+    Chill Xóm Lèo**, in hotline **0764 527 336** (số Xóm Lèo — sếp chấp nhận hiện trên web Trạm) — Kobe 209K · Okachi 229K · Ba Chỉ Bò
+    Cuộn Nấm Kim Châm 137K, cả ba Best Seller (khớp `menu-data.js`). Trang 2 cũ (Kobe · Okachi · Ba Chỉ Bò Nướng Muối Tiêu 155K · Vếu
+    Heo Ướp Sate 145K) cất ở `plans/menu-cu/` (gitignore). Từ đây **Ba Chỉ Bò Nướng Muối Tiêu + Vếu Heo Ướp Sate không còn ảnh trang
+    nào**, nhưng `menu-data.js` (JSON-LD + noscript) vẫn khai — chờ sếp nói 2 món còn bán không. Ảnh mới 1087×1447 được đệm đen trên/dưới
+    thành 1087×1536 cho cùng tỉ lệ trang sách (ảnh hẹp hơn 1600 nên không có bản 1600w).
   - Đếm lại giá thì nhớ: "199K VND/person" trong blog-data.js là giá quán K-BBQ khác (không phải món quán), ví dụ `199K`
     trong docs/HOW-TO-UPDATE.md là mẫu. Từ điển `data/ban-dich/*.json` còn khoá câu mang giá cũ — cố ý, xem mục "Đa ngôn ngữ".
   Nếu quán thật có nhiều hơn, bổ sung vào menu-data.js rồi chạy generator, mọi chỗ tự khớp.
@@ -1277,17 +1283,20 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      Thanh "Đặt bàn online": Noel tới 24/12 "Đặt bàn mùa Noel · Đêm 24/12 không phụ thu", Tết tới Mùng 8 "Đặt bàn dịp Tết · Mùng 2–8 Tết
      phụ thu 10%" — đọc `TDC_MUA` ở `js/i18n.js`, `js/thanh-dat-ban.js`, `templates/blog-post.html`.
    - **Bản 2 (27/09/2026, sếp: "chưa đẹp, cần tuyết nhiều hơn, ông già Noel nữa")**:
-     · **Tuyết rơi khắp mọi trang** = `body::before` (lớp xa, bông nhỏ) + `body::after` (lớp gần, bông to + tinh thể, đung đưa),
+     · ~~Tuyết rơi khắp mọi trang~~ → **ĐÃ BỎ khỏi mùa Noel 14/12/2026** (sếp Tuấn: "bỏ luôn cái tuyết rơi ở tất cả các trang của trạm";
+       bản cũ ở commit da59244b, file `css/mua/noel-tuyet-*.svg` còn trên đĩa). Tuyết nhỏ trong ẢNH đầu trang chủ (`.particle`) vẫn giữ.
+       **Cánh mai mùa Tết vẫn rơi khắp trang** theo cơ chế dưới đây. Cơ chế: `body::before` (lớp xa, bông nhỏ) + `body::after` (lớp gần, bông to + tinh thể, đung đưa),
        `position:fixed`, z-index 990 (dưới nav / thanh đặt bàn / nút nổi 1000), cao hơn màn hình đúng 1 ô lặp và trượt đúng 1 ô →
        lặp liền. Chỉ có khi cho phép chuyển động. Mùa Tết cùng cơ chế với **cánh mai vàng + mai anh đào**. Ô lặp sinh bằng
        `plans/cong-cu-mua/tao-svg-2.js` (hạt giống cố định). ⚠️ `body::before/::after` nay là của giao diện mùa — đừng dùng chỗ khác.
-     · **Tuyết / cánh hoa rơi SAU nội dung** (sếp Tuấn 14/12/2026, sau khi thấy tuyết đè quyển menu + form đặt bàn): CSS mùa nâng
+     · **Cánh hoa (Tết) rơi SAU nội dung** (sếp Tuấn 14/12/2026, sau khi thấy tuyết Noel đè quyển menu + form đặt bàn; nay chỉ còn ở
+       `mua-tet.css` vì Noel đã bỏ tuyết — muốn bật lại tuyết Noel thì chép cả khối này về `mua-noel.css`): CSS mùa nâng
        mọi `.container` lên z-index 991 (`position: relative` không kèm top/left), nền các mục vẫn dưới tuyết. Ngoại lệ: container
        của `#gallery #tiktok #review #booking` (trang chủ) và `.blog-hero` mang trang trí `::before/::after` absolute bám theo cả mục
        → không đổi container, nâng các con trực tiếp; `.blog-hero` (isolation) nâng cả hero nên dải đó không thấy tuyết; `#tiktok` bỏ
        isolation trong mùa + 3 lớp sao z −1 → 0; chữ hero trang chủ / trang dịp, `.error-main` + footer 404, `.dip-nav` → 1000 (không
        thì nội dung 991 đè nav dính trang dịp). Ảnh / video đầu trang vẫn dưới tuyết (cố ý). ⚠️ **Thêm mục mới mà `.container` có
-       pseudo absolute bám theo mục, hay mục có `isolation`/z-index nhốt nội dung → sửa danh sách ở CẢ `mua-noel.css` lẫn
+       pseudo absolute bám theo mục, hay mục có `isolation`/z-index nhốt nội dung → sửa danh sách trong
        `mua-tet.css`**, rồi kiểm bằng Chrome (`plans/cong-cu-mua/`, gitignore; chạy cùng `phuc-vu.js`): `ra-noi-dung.js` (phần tử có
        chữ/ảnh nào còn có lớp gốc z < 991) · `du-doan-dich.js` (pseudo/phần tử absolute nào sẽ đổi khung bám) · `kiem-tuyet.js` (chụp).
      · **Ông già Noel cưỡi xe tuần lộc** (`.hero-particles::after`, hình `css/mua/noel-ong-gia.svg`): điện thoại bay ngay TRÊN đoàn tàu,

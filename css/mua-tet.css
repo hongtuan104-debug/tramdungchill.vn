@@ -72,7 +72,9 @@
     }
 }
 
-/* Cánh hoa rơi sau nội dung (sếp Tuấn 14/12/2026) — giải thích + danh sách ngoại lệ ở mua-noel.css, sửa thì sửa cả hai. */
+/* Cánh hoa rơi sau nội dung (sếp Tuấn 14/12/2026): mọi .container lên 991, cánh hoa ở 990. Ngoại lệ = container mang
+   ::before/::after absolute bám theo cả mục (không đổi container, nâng con trực tiếp); #tiktok bỏ isolation + sao về 0.
+   Giải thích đủ + cách kiểm: CLAUDE.md mục 48. (Mùa Noel đã bỏ tuyết khắp trang 14/12/2026 nên khối này chỉ còn ở đây.) */
 @media (prefers-reduced-motion: no-preference) {
     .mua-tet .container:not(:is(#gallery, #tiktok, #review, #booking, .blog-hero) > .container),
     .mua-tet :is(#gallery, #tiktok, #review, #booking) > .container > * { position: relative; z-index: 991; }

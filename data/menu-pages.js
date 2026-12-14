@@ -53,8 +53,10 @@ var MENU_PAGES = [
     {
         n: 2,
         group: 'bestseller',
+        // 14/12/2026 sếp Tuấn đổi sang trang "BÒ" bản in Xóm Lèo (hotline 0764 527 336 in trên ảnh — sếp chốt vẫn dùng).
+        // Giữ slug cũ: URL ảnh đổi theo vân tay ?v=, không phải đổi tên file.
         slug: 'menu-quan-nuong-da-lat-02-best-seller-bo-kobe-pho-mai-trung-muoi',
-        alt: 'Trang best seller menu quán nướng Đà Lạt: bò Kobe nướng tảng phô mai trứng muối, bò Okachi nướng tảng, ba chỉ bò nướng muối tiêu, vếu heo ướp sate'
+        alt: 'Trang món bò trong menu, bản in mang tên Tiệm Nướng & Chill Xóm Lèo (quán cùng chủ): bò Kobe nướng tảng phô mai trứng muối, bò Okachi nướng tảng phô mai trứng muối, ba chỉ bò cuộn nấm kim châm, cả ba gắn nhãn Best Seller'
     },
     {
         n: 3,
