@@ -18,6 +18,9 @@ const SITE_CONFIG = {
     contact: {
         phone: '0989765070',
         phoneDisplay: '0989.765.070',
+        // Nút Zalo trên trang tiếng Việt mở Zalo OA "Tiệm nướng Trạm Dừng Chill" (sếp chốt 15/12/2026, CLAUDE.md #60).
+        zaloOa: '4465991983952548662',
+        // Zalo cá nhân cùng số hotline. Web không còn nút nào dùng; GIỮ dòng này vì máy khách còn lưu JS cũ vẫn đọc nó.
         zaloNumber: '0989765070',
         // WhatsApp cùng số hotline (sếp xác nhận 21/10/2026) — trang tiếng nước ngoài dùng thay Zalo.
         // Dạng quốc tế không dấu + (đúng chuẩn link wa.me/<số>).

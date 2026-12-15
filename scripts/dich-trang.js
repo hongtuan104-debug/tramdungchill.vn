@@ -320,7 +320,7 @@ function vietLaiUrl(url, ngC, kieu) {
     if (!goc || KHONG_DOI.test(goc)) return null;
     let u;
     try { u = new URL(goc, ngC.urlNguon); } catch (e) { return null; }
-    if (/(^|\.)zalo\.me$/i.test(u.hostname) && /^\/0?989765070\/?$/.test(u.pathname)) {
+    if (/(^|\.)zalo\.me$/i.test(u.hostname) && new RegExp('^/' + N.ZALO_QUAN + '/?$').test(u.pathname)) {
         // Kênh liên hệ của quán → WhatsApp cùng số (sếp chốt 21/10/2026); tin nhắn điền sẵn luôn tiếng Anh
         const tin = u.searchParams.get('text');
         const tinDich = tin ? dich('en', P.chuanHoa(tin)) : null;
@@ -458,7 +458,9 @@ function sinhTrang(nguon, ma, ngC, chuan) {
                 if (d === null) continue;
                 s = s.slice(0, c.dau) + c.q + maHoaJs(d, c.q) + c.q + s.slice(c.cuoi);
             }
-            return s.split("'https://zalo.me/0989765070?text='").join("'https://wa.me/84989765070?text='");
+            // 4 trang dịp: trang tiếng Việt mở Zalo OA (không kèm tin, Zalo không điền sẵn được); trang dịch mở WhatsApp kèm
+            // tin tiếng Anh. Sót dòng này là khách nước ngoài bị đưa sang Zalo → R33(d) soi cả script.
+            return s.split("'https://zalo.me/" + N.ZALO_OA + "'").join("'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg)");
         }
         return raw;
     };

@@ -1329,7 +1329,7 @@
                         <h3>在线订座</h3>
                         <p class="form-subtitle">请填写下方信息，我们会用英文通过 WhatsApp 或短信与您确认</p>
                         <p class="form-urgency">⚠️ 周末通常从 16:00 起就客满。尽早订座，才能选到最佳景观位。</p>
-                        <a href="https://wa.me/84989765070?text=Hi%2C%20I'd%20like%20to%20book%20a%20table%20at%20Tr%E1%BA%A1m%20D%E1%BB%ABng%20Chill" id="zaloQuickBook" class="booking-zalo-quick" target="_blank" rel="noopener">
+                        <a href="https://wa.me/84989765070" id="zaloQuickBook" class="booking-zalo-quick" target="_blank" rel="noopener">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
                             <span><span>不想填表？</span> <strong>通过 WhatsApp 快速订座</strong></span>
                         </a>
@@ -1836,13 +1836,13 @@
     </div>
 
     <!-- Data Files -->
-    <script defer src="/data/site-config.js?v=1dc10b01"></script>
+    <script defer src="/data/site-config.js?v=bb8bc302"></script>
     <script defer src="/data/menu-data.js?v=3ba3c945"></script>
     <script defer src="/dist/chu-zh.js?v=174efd47"></script>
 
     <!-- Bundled & Minified JS -->
-    <script defer src="/dist/common.min.js?v=769dabdb"></script>
-    <script defer src="/dist/index.min.js?v=04429549"></script>
+    <script defer src="/dist/common.min.js?v=80676df8"></script>
+    <script defer src="/dist/index.min.js?v=d79cb211"></script>
 
     <!-- Google Analytics (GA4) + Google Ads Conversion Tracking -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VFBZDY6CD" type="text/plain" data-tdc-lazy></script>
@@ -1851,7 +1851,8 @@
     
 
     
-    <!-- Enhance nút "Đặt nhanh qua Zalo": gắn tag nguồn + bắn sự kiện Contact (giống FAB). Có link tĩnh fallback nếu JS lỗi. -->
+    <!-- Nút "Đặt nhanh qua Zalo": bắn sự kiện Contact (giống FAB). Trang tiếng Việt giữ link tĩnh tới Zalo OA (CLAUDE.md #60);
+         trang nước ngoài gắn câu chào + tag nguồn cho WhatsApp. -->
     <script>
     document.addEventListener('DOMContentLoaded', function () {
         var btn = document.getElementById('zaloQuickBook');
@@ -1860,12 +1861,9 @@
         try {
             var src = (typeof getSourceForTag === 'function') ? getSourceForTag() : null;
             var tag = (typeof buildSourceTag === 'function' && src) ? buildSourceTag(src) : '';
-            var zalo = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.contact && SITE_CONFIG.contact.zaloNumber) ? SITE_CONFIG.contact.zaloNumber : '0989765070';
             var msg = 'Hi, I\'d like to book a table at Trạm Dừng Chill' + (tag ? ' ' + tag : '');
             // Trang tiếng nước ngoài (/en/…, 21/10/2026): WhatsApp cùng số, tin nhắn đã dịch sẵn (scripts/dich-trang.js)
-            btn.href = waTrang
-                ? 'https://wa.me/' + ((SITE_CONFIG.contact && SITE_CONFIG.contact.whatsapp) || '84989765070') + '?text=' + encodeURIComponent(msg)
-                : 'https://zalo.me/' + zalo + '?text=' + encodeURIComponent(msg);
+            if (waTrang) btn.href = 'https://wa.me/' + ((SITE_CONFIG.contact && SITE_CONFIG.contact.whatsapp) || '84989765070') + '?text=' + encodeURIComponent(msg);
         } catch (e) {}
         btn.addEventListener('click', function () {
             /* Tên sự kiện phải là click_zalo như mọi link Zalo khác: từ 17/09/2026

@@ -915,7 +915,7 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      trạng thái đang hiện.
      ⚠️ **Cửa sổ Zalo tự mở hay bị trình duyệt chặn**: `window.open` chạy sau 2 lần chờ máy chủ + 1 giây
      nên không còn tính là cú bấm của khách (Safari iPhone chặt nhất). Vì vậy hộp thoại luôn có nút
-     `#modalZaloBtn` (thẻ `<a>` zalo.me, tin điền sẵn) — bộ nghe chung đếm nó 1 lần như mọi link Zalo.
+     `#modalZaloBtn` (thẻ `<a>` tới Zalo OA, link trơn — #60) — bộ nghe chung đếm nó 1 lần như mọi link Zalo.
      4 trang dịp không có hộp thoại: `window.open` trả `null` (bị chặn) mà đơn rớt thì `alert` rồi
      `location.href = zaloUrl`. Đừng bỏ độ trễ 1 giây "cho đỡ bị chặn": nó cho pixel kịp gửi trước khi
      điện thoại nhảy sang app Zalo, còn nút bấm tay đã lo phần bị chặn.
@@ -1586,6 +1586,26 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
    - Chưa làm (để sau Core Update): Service ở 4 trang dịp không `@id`, WebPage không `mainEntity`.
    - Dấu vân lastmod: thêm cặp khoá–URL (`"@id"`) KHÔNG đổi dấu vân; đổi tên khoá thì CÓ → lượt này chỉ trang Thực đơn bị đóng dấu.
 
+60. **Nút Zalo trên web mở Zalo OA, không mở số cá nhân nữa** (15/12/2026 — sếp chốt "Đổi dẫn về Zalo OA đi"). Mọi nút Zalo trang
+   tiếng Việt: nút nổi + thanh đáy (`fab-contact.js`), "Đặt nhanh qua Zalo", hộp thoại sau khi gửi đơn, 4 trang dịp, trang Đường đi,
+   chân trang. Trang nước ngoài vẫn WhatsApp. 0989.765.070 vẫn là số GỌI.
+   - **Nơi ghi mã OA**: `SITE_CONFIG.contact.zaloOa` (JS + chân trang đọc) · `ZALO_OA` trong `scripts/ngon-ngu.js` (máy sinh trang dịch) ·
+     ghi thẳng ở index.html, `duong-di/`, script 4 trang dịp, mã dự phòng trong `js/booking.js` + `js/fab-contact.js`. Đổi OA thì sửa hết,
+     R25(f) báo chỗ còn lệch.
+   - ⚠️ **Link TRƠN, đừng thêm `?text=`**: Zalo mở ô chat trống dù link có `?text=` (sếp thử trên điện thoại 11/12/2026) → câu chào + tag
+     nguồn (`#tt_main`, `#gmb`…) gắn vào link Zalo trước đây chưa từng tới tay nhân viên. Khách từ kênh nào: xem GA4 `click_zalo`.
+     WhatsApp thì điền sẵn được, nên trang nước ngoài giữ câu chào + tag.
+   - ⚠️ **Nhắn qua OA thì quán không thấy số điện thoại khách** → lời trong hộp thoại nhờ khách nhắn KÈM số điện thoại. Sửa lời thì giữ ý
+     này ở đủ chỗ: index.html, `js/booking.js`, `data/translations.js`, 4 trang dịp (+ khoá câu trong `data/ban-dich/*.json`).
+   - Nhãn chân trang "Zalo Trạm Dừng Chill" do `generate-footer.js` sinh; `lienHeNuocNgoai()` đổi NGUYÊN CỤM đó thành "WhatsApp +84 989 765
+     070". Đổi nhãn mà quên `NHAN_ZALO_CHAN_TRANG` là chân trang nước ngoài mất số.
+   - 4 trang dịp: `dich-trang.js` đổi đúng chuỗi `'https://zalo.me/<mã OA>'` trong script thành link WhatsApp kèm tin → đừng viết kiểu khác.
+   - Cố ý KHÔNG đổi: câu chữ "nhắn Zalo 0989.765.070" trong bài viết / FAQ / chính sách dữ liệu (số đó vẫn trả lời Zalo) ·
+     `SITE_CONFIG.contact.zaloNumber` (máy khách còn lưu JS cũ vẫn đọc) · nút chia sẻ `zalo.me/share`.
+   - Máy tính chưa cài Zalo: link số cá nhân bắt đăng nhập mới nhắn được; link OA ra trang công khai có mã QR + nút Nhắn tin.
+   → Máy canh: **R25(f)** (trang Việt + js + dist), **R33(d)(h)** (trang nước ngoài, soi cả script), `kiem-do-luong-live.js` (nút + tab mở
+     đúng link; nay chọn nút Zalo bằng cách dò đúng chỗ bấm được — trước bấm nhầm cụm nút nổi đang ẩn, trang dịp báo trượt oan).
+
 ## Trang tác giả — ĐÃ GỠ 21/10/2026 (cơ chế vẫn còn trong generator)
 ⚠️ **Sếp Tuấn bỏ tên người khỏi web (21/10/2026)** → không bài nào khai `author`, thư mục `tac-gia/` đã xoá,
 mọi bài ký "Đội ngũ Trạm Dừng Chill" + schema author = Restaurant. Phần dưới chỉ để hiểu code còn lại trong
@@ -1683,7 +1703,7 @@ Trước đó: nút EN đổi chữ giao diện bằng JS trên cùng URL ở 5 
   "донгов", "ดอง" dài hơn "đ" → tràn mép 14–25px) · ≤400px h1 hero 1,7rem (h1 dịch dài hơn → nút đặt bàn khuất màn đầu
   iPhone mini). Rà 21/10/2026: 24 trang dịp dịch × 5 máy, 0 tràn mép, 0 nút khuất (trừ iPhone SE đời 1 — bản Việt cũng khuất).
 - **Luật nội dung khác bản Việt** (sếp chốt 21/10/2026): trang nước ngoài dùng **WhatsApp cùng số 0989.765.070** thay Zalo
-  (link `zalo.me/0989765070` tự đổi `wa.me/84989765070`; chữ "Zalo" người dịch đổi); quán **xác nhận bằng tin nhắn tiếng
+  (link Zalo của quán — Zalo OA (#60) lẫn số cũ — tự đổi `wa.me/84989765070`; chữ "Zalo" người dịch đổi); quán **xác nhận bằng tin nhắn tiếng
   Anh** trong 15 phút, trong giờ mở cửa; số gọi hiện `+84 989 765 070` + `tel:+84989765070`; tin nhắn WhatsApp gửi quán
   luôn tiếng Anh (`LUON_TIENG_ANH` trong `scripts/ngon-ngu.js`); địa chỉ: tiếng Anh viết không dấu, thứ tiếng khác giữ
   nguyên tiếng Việt (đưa tài xế xem). Form đặt bàn nhận số quốc tế 8–15 chữ số; ghi chú gửi quán có tiền tố `[EN]`, `[ZH]`…

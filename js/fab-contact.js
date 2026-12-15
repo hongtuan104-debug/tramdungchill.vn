@@ -29,9 +29,12 @@
         return (d && d[khoa]) || macDinh;
     }
 
-    // Build Zalo URL với pre-fill message mang tag nguồn (#tt_main / #fb / #gmb ...)
-    // để NV đọc tin nhắn biết ngay khách từ kênh nào, không cần hỏi.
-    function buildZaloUrlWithSource(phoneNumber) {
+    /* Trang tiếng Việt: mở Zalo OA của quán (sếp chốt 15/12/2026, CLAUDE.md #60), link TRƠN — không ?text= + tag nguồn,
+       vì Zalo mở ra ô chat trống (sếp thử trên điện thoại 11/12/2026) nên phần đó chưa từng tới tay nhân viên.
+       Trang nước ngoài: WhatsApp điền sẵn được → soạn câu chào mang tag nguồn (#tt_main / #fb / #gmb…) để NV đọc là
+       biết khách từ kênh nào. */
+    function buildChatUrl() {
+        if (!nuocNgoai) return 'https://zalo.me/' + zaloOa;
         let tag = '';
         try {
             let src = (typeof getSourceForTag === 'function') ? getSourceForTag() : null;
@@ -42,19 +45,18 @@
         } catch (e) {}
         const goc = tt('fab.msg', 'Em muốn đặt bàn ở Trạm Dừng Chill');
         const msg = tag ? goc + ' ' + tag : goc;
-        if (nuocNgoai) return 'https://wa.me/' + waPhone + '?text=' + encodeURIComponent(msg);
-        return 'https://zalo.me/' + phoneNumber + '?text=' + encodeURIComponent(msg);
+        return 'https://wa.me/' + waPhone + '?text=' + encodeURIComponent(msg);
     }
 
     // Phone & Zalo from SITE_CONFIG if available, otherwise fallback
     let phone = '0989765070';
-    let zaloPhone = '0989765070';
+    let zaloOa = '4465991983952548662';
     let fbUrl = 'https://www.facebook.com/tiemnuongtramdungchill';
     let waPhone = '84989765070';
 
     if (typeof SITE_CONFIG !== 'undefined') {
         phone = SITE_CONFIG.contact.phone || phone;
-        zaloPhone = SITE_CONFIG.contact.zaloNumber || phone;
+        zaloOa = SITE_CONFIG.contact.zaloOa || zaloOa;
         waPhone = SITE_CONFIG.contact.whatsapp || waPhone;
         fbUrl = (SITE_CONFIG.social && SITE_CONFIG.social.facebook) || fbUrl;
     }
@@ -100,16 +102,16 @@
         if (!nuocNgoai) return;
         document.querySelectorAll('article a[href^="https://wa.me/' + waPhone + '"], footer a[href^="https://wa.me/' + waPhone + '"]').forEach(function (a) {
             if (a.closest('.fab-contact, .thanh-lien-he, .modal, #zaloQuickBook, #modalZaloBtn') || /[?&]text=/.test(a.getAttribute('href'))) return;
-            a.href = buildZaloUrlWithSource(zaloPhone);
+            a.href = buildChatUrl();
         });
     }
 
     // 3 link liên hệ (Zalo, Gọi, Facebook). "nguon" là nhãn đo lường: 'fab' (nút nổi) hoặc
     // 'thanh_dat_ban' (cụm nằm trong thanh "Đặt bàn online") — cùng sự kiện, khác vị trí bấm.
     function taoLienKet(nguon) {
-        // Zalo — build URL động với tag nguồn tại lúc click (source có thể update sau khi user duyệt)
+        // Zalo OA (trang Việt) / WhatsApp (trang nước ngoài — tag nguồn dựng lại lúc bấm vì nguồn có thể đổi khi khách duyệt)
         const zaloLink = document.createElement('a');
-        zaloLink.href = buildZaloUrlWithSource(zaloPhone);
+        zaloLink.href = buildChatUrl();
         zaloLink.target = '_blank';
         zaloLink.rel = 'noopener';
         if (nuocNgoai) {
@@ -127,7 +129,7 @@
         }
         zaloLink.addEventListener('click', function() {
             // Refresh URL ngay trước khi mở (trong case user vừa đổi nguồn / navigate)
-            zaloLink.href = buildZaloUrlWithSource(zaloPhone);
+            zaloLink.href = buildChatUrl();
             trackEvent(nuocNgoai ? 'click_whatsapp' : 'click_zalo', nguon);
         });
 

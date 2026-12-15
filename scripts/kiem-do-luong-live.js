@@ -32,6 +32,7 @@ const CHROME = process.env.CHROME || "C:/Program Files/Google/Chrome/Application
 const CUC_BO = process.argv.includes("--cuc-bo");
 const NHANH = process.argv.includes("--nhanh");
 const TEN_THU = "Kiem Do Luong", SDT_THU = "0900000000";
+const LINK_ZALO = "https://zalo.me/" + require("./ngon-ngu").ZALO_OA;   // nút Zalo trang tiếng Việt (CLAUDE.md #60)
 const ngu = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Script pixel được tải hộ (chỉ GET, chỉ đúng các đường dẫn tải script — hit gửi đi không nằm ở đây)
@@ -174,8 +175,8 @@ async function chayLuot(goc, trang, kb) {
                 if (!kq) return void goi("Fetch.failRequest", { requestId: rid, errorReason: "ConnectionFailed" });
                 return void goi("Fetch.fulfillRequest", { requestId: rid, responseCode: kq[0], responseHeaders: cors, body: Buffer.from(JSON.stringify(kq[1])).toString("base64") });
             }
-            /* Trang dịp: Zalo bị chặn mà đơn rớt thì chuyển thẳng sang zalo.me (30/09/2026). Đó là tin
-               nhắn đặt bàn khách GỬI CHO QUÁN, không phải hit đo lường — tách riêng để chấm, đừng soi PII. */
+            /* Trang dịp: Zalo bị chặn mà đơn rớt thì chuyển thẳng sang zalo.me (30/09/2026). Đó là đường
+               khách sang NHẮN QUÁN, không phải hit đo lường — tách riêng để chấm, đừng soi PII. */
             if (/^https:\/\/zalo\.me\//.test(rq.url)) {
                 sangZalo.push(rq.url);
                 return void goi("Fetch.fulfillRequest", { requestId: rid, responseCode: 204, responseHeaders: cors, body: "" });
@@ -246,8 +247,14 @@ async function chayLuot(goc, trang, kb) {
             fabHien = await danhGia(`(() => { const f = document.getElementById('fabContact'); return !!f && f.classList.contains('visible') && !f.classList.contains('in-booking'); })()`);
             if (fabHien) break;
         }
-        // FAB luôn mở từ 26/09/2026 (CLAUDE.md #47) — không còn nút tròn #fabMainBtn để bấm mở
-        if (fabHien && await bam(".fab-opt-zalo")) soBam.zalo++;
+        // FAB luôn mở từ 26/09/2026 (CLAUDE.md #47) — không còn nút tròn #fabMainBtn để bấm mở.
+        // Điện thoại: cụm nút nổi ẨN khi thanh đáy có cụm .thanh-lien-he, hai cụm cùng class. Trang dịp cụm ẩn đứng trước
+        // trong DOM nên bản cũ bấm vào chỗ trống, báo trượt oan (sửa 15/12/2026) → dò nút mà ngón tay bấm trúng thật.
+        // Đừng dò bằng visibility: lúc cụm nổi đang mờ dần thì nó vẫn là "visible".
+        await danhGia(`(() => { const a = [...document.querySelectorAll('.fab-opt-zalo')].find(x => { const b = x.getBoundingClientRect();
+            const t = b.width && document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return !!t && x.contains(t); });
+            if (a) a.setAttribute('data-kdl', 'zalo'); })()`);
+        if (fabHien && await bam('[data-kdl="zalo"]')) soBam.zalo++;
         await ngu(2000);
 
         buocHienTai = "zalo-nhanh";
@@ -271,7 +278,7 @@ async function chayLuot(goc, trang, kb) {
             hopThoai = await danhGia(`(() => { const m = document.getElementById('successModal'); if (!m) return null;
                 const z = document.getElementById('modalZaloBtn');
                 return { hien: m.classList.contains('active'), loi: m.classList.contains('modal--loi'),
-                    nutZalo: !!(z && z.href.indexOf('https://zalo.me/') === 0 && z.href.indexOf('text=') !== -1),
+                    nutZalo: !!z && z.href === ${JSON.stringify(LINK_ZALO)},
                     conTen: document.querySelector('#bookingForm [name="name"]').value !== '' }; })()`);
         }
     }
@@ -339,22 +346,22 @@ function cham(trang, kb, kq) {
     }
 
     const soApp = kq.webhook.filter((x) => x === "app").length, soSheet = kq.webhook.filter((x) => x === "sheet").length;
-    const zalo = kq.moTab.filter((u) => /zalo\.me/.test(u)).length;
+    const zalo = kq.moTab.filter((u) => u === LINK_ZALO).length;
     const okGui = (laDip ? soApp === 0 : soApp === 1) && soSheet === 1 && zalo === 1;
-    them("Đơn gửi đúng 1 lần mỗi đường · luôn mở Zalo 1 lần", okGui, "app " + soApp + " · Apps Script " + soSheet + " · Zalo " + zalo);
+    them("Đơn gửi đúng 1 lần mỗi đường · luôn mở Zalo OA 1 lần", okGui, "app " + soApp + " · Apps Script " + soSheet + " · Zalo " + zalo);
 
     /* Đơn rớt KHÔNG được báo thành công (30/09/2026, CLAUDE.md #35). Công cụ giả lập Zalo bị chặn nên:
        trang chủ phải hiện hộp thoại lỗi có nút Zalo bấm tay + giữ chữ trong form; trang dịp phải chuyển
        thẳng sang zalo.me. Đơn trùng (deduped) vẫn là đơn đã lưu → hộp thoại thành công. */
     const rot = kb === "sheetLoi" || kb === "chet";
     if (laDip) {
-        const n = kq.sangZalo.length;
+        const n = kq.sangZalo.filter((u) => u === LINK_ZALO).length;
         them("Đơn rớt + Zalo bị chặn → chuyển thẳng sang Zalo", n === (rot ? 1 : 0), n + " lần chuyển sang zalo.me (cần " + (rot ? 1 : 0) + ")");
     } else {
         const h = kq.hopThoai;
         const okH = !!h && h.hien && h.loi === rot && h.nutZalo && h.conTen === rot && kq.sangZalo.length === 0;
         them("Hộp thoại đúng kết quả (" + (rot ? "đơn rớt" : "đơn đã lưu") + ")", okH,
-            h ? (h.loi ? "hộp thoại LỖI" : "hộp thoại thành công") + " · nút Zalo " + (h.nutZalo ? "có tin điền sẵn" : "THIẾU") +
+            h ? (h.loi ? "hộp thoại LỖI" : "hộp thoại thành công") + " · nút Zalo " + (h.nutZalo ? "mở đúng Zalo OA" : "SAI LINK / THIẾU") +
                 " · form " + (h.conTen ? "giữ chữ" : "đã xoá") : "không thấy hộp thoại");
     }
 

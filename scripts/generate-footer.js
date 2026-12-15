@@ -90,7 +90,10 @@ const SVG = {
 function buildFooter(opts) {
     const mode = opts.mode;
     const prefix = opts.prefix;
-    const zaloUrl = "https://zalo.me/" + (CFG.contact.zaloNumber || CFG.contact.phone);
+    // Zalo OA của quán, không phải số cá nhân (15/12/2026, CLAUDE.md #60) → nhãn là tên quán, không ghi số điện thoại.
+    // Đổi nhãn thì sửa cả NHAN_ZALO_CHAN_TRANG trong ngon-ngu.js + khoá cùng chữ trong data/ban-dich/*.json.
+    if (!CFG.contact.zaloOa) throw new Error("data/site-config.js thiếu contact.zaloOa");
+    const zaloUrl = "https://zalo.me/" + CFG.contact.zaloOa;
 
     return [
         '<footer class="footer">',
@@ -136,7 +139,7 @@ function buildFooter(opts) {
         '                <p class="footer-title"' + i18nAttr("footer.contact.title", mode) + ">" + txt("footer.contact.title", mode) + "</p>",
         "                <ul>",
         '                    <li><a href="tel:' + CFG.contact.phone + '">' + CFG.contact.phoneDisplay + "</a></li>",
-        '                    <li><a href="' + zaloUrl + '" target="_blank" rel="noopener">Zalo ' + CFG.contact.phoneDisplay + "</a></li>",
+        '                    <li><a href="' + zaloUrl + '" target="_blank" rel="noopener">Zalo ' + CFG.name + "</a></li>",
         "                    <li" + i18nAttr("footer.hours.value", mode) + ">" + txt("footer.hours.value", mode) + "</li>",
         '                    <li><a href="' + CFG.social.googleMaps + '" target="_blank" rel="noopener"' + i18nAttr("footer.address", mode) + ">" + txt("footer.address", mode) + "</a></li>",
         "                </ul>",
