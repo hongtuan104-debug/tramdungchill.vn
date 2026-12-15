@@ -49,9 +49,10 @@ Mở file: `data/site-config.js`
 contact: {
     phone: '0989765070',        ← đổi số này
     phoneDisplay: '0989.765.070', ← đổi cách hiển thị
-    zaloNumber: '0989765070',    ← đổi số Zalo
+    zaloOa: '4465991983952548662', ← mã Zalo OA mà nút Zalo mở (không phải số điện thoại)
 },
 ```
+Đổi Zalo OA thì còn vài chỗ ghi thẳng mã: xem `CLAUDE.md` mục 60, sửa xong chạy `node scripts/seo-geo-verify.js`, nó báo chỗ còn lệch.
 
 ### Đổi giờ mở cửa:
 ```

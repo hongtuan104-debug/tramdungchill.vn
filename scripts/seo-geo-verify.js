@@ -2528,6 +2528,7 @@ const CAU_AEO = (() => {
 //  (c) bắn conversion ngoài nhánh điều kiện ⇒ đơn rớt mà Google Ads vẫn đếm.
 //  (d) trang dịp vừa nạp js/booking.js vừa có handler submit inline ⇒ HAI bộ xử lý trên
 //      cùng #bookingForm: đơn gửi 2 lần, conversion đếm 2 lần (dip/sinh-nhat 17/09).
+// (e) đơn rớt không được báo thành công · (f) nút Zalo trang tiếng Việt mở đúng Zalo OA — giải thích ngay tại chỗ.
 {
     const pham = [];
     const utils = fs.readFileSync(path.join(ROOT, "js", "utils.js"), "utf8");
@@ -2605,10 +2606,36 @@ const CAU_AEO = (() => {
         }
     }
 
-    add("Đo lường: một cú bấm đếm một lần · chuyển đổi chỉ đếm khi đơn lưu được",
+    /* (f) nút Zalo trên trang tiếng Việt mở Zalo OA, không mở số cá nhân (sếp chốt 15/12/2026, CLAUDE.md #60).
+       Mã OA nằm ở bốn kiểu chỗ (site-config.js · ngon-ngu.js · HTML viết tay · script trong trang dịp): lệch một chỗ
+       là khách nhắn vào hai nơi khác nhau mà không lỗi nào hiện ra. Link phải TRƠN: Zalo không điền sẵn tin, để ?text=
+       chỉ làm người đọc mã tưởng là có. zalo.me/share (nút chia sẻ bài) không tính. Trang nước ngoài: R33(d) canh. */
+    let soOa = 0;
+    {
+        const N = require("./ngon-ngu");
+        const cfg = (fs.readFileSync(path.join(ROOT, "data", "site-config.js"), "utf8").match(/zaloOa:\s*'(\d+)'/) || [])[1];
+        if (cfg !== N.ZALO_OA) pham.push("mã Zalo OA lệch: data/site-config.js " + cfg + " ≠ scripts/ngon-ngu.js " + N.ZALO_OA);
+        const ds = files.filter((f) => !N.laTrangDich(rel(f)));
+        for (const d of ["js", "dist"]) for (const x of fs.readdirSync(path.join(ROOT, d))) if (x.endsWith(".js")) ds.push(path.join(ROOT, d, x));
+        for (const f of ds) {
+            const s = fs.readFileSync(f, "utf8");
+            for (const m of s.matchAll(/zalo\.me\/([^"'`\s<>)]*)/g)) {
+                if (m[1] === N.ZALO_OA) { soOa++; continue; }
+                if (m[1] === "" || /^share\b/.test(m[1])) continue;      // "" = JS ghép mã từ SITE_CONFIG, xét ở dòng dưới
+                pham.push(rel(f) + ": link zalo.me/" + m[1] + " — nút Zalo phải mở Zalo OA, link trơn");
+                break;
+            }
+            for (const m of s.matchAll(/zaloOa\s*(?:\|\||=)\s*["'](\d+)["']/g)) if (m[1] !== N.ZALO_OA) pham.push(rel(f) + ": mã Zalo OA dự phòng " + m[1] + " ≠ " + N.ZALO_OA);
+            if (/zalo\.me\/["'`]\s*\+[^;,\n]{0,80}\?text=/.test(s)) pham.push(rel(f) + ": JS ghép ?text= vào link Zalo — Zalo không điền sẵn tin, để link trơn");
+            if (/\.zaloNumber\b/.test(s)) pham.push(rel(f) + ": còn đọc SITE_CONFIG.contact.zaloNumber (số cá nhân) — dùng zaloOa");
+        }
+        if (!soOa) pham.push("không thấy link Zalo OA nào trên trang tiếng Việt");
+    }
+
+    add("Đo lường: một cú bấm đếm một lần · chuyển đổi chỉ đếm khi đơn lưu được · nút Zalo mở đúng Zalo OA",
         pham.length === 0,
         pham.length ? pham.slice(0, 3).join(" | ")
-                    : "bộ nghe chung bỏ qua " + dsLoaiTru + " · 0 chỗ dùng no-cors · conversion đều trong nhánh điều kiện · đơn rớt không báo thành công");
+                    : "bộ nghe chung bỏ qua " + dsLoaiTru + " · 0 chỗ dùng no-cors · conversion đều trong nhánh điều kiện · đơn rớt không báo thành công · " + soOa + " link Zalo đều vào OA");
 }
 
 // ── R27. Công cụ theo dõi: đúng phạm vi · không rò dữ liệu người · lead phải là đơn THẬT ──
@@ -2991,7 +3018,8 @@ const CAU_AEO = (() => {
 //     chỉ đọc được tiếng Việt), không tự xưng "duy nhất / số một", setup không hoa tươi / nến / hoa hồng
 // (c) khuôn trang: <html lang> đúng thư mục, canonical + og:url tự trỏ, og:locale, nạp dist/chu-<mã>.js đúng vân tay,
 //     không nạp data/translations.js, ô chọn ngôn ngữ đánh dấu đúng thứ tiếng của trang
-// (d) WhatsApp thay Zalo (sếp chốt 21/10/2026): 0 link zalo.me tới số quán, 0 chữ "Zalo" hiển thị, số gọi dạng +84
+// (d) WhatsApp thay Zalo (sếp chốt 21/10/2026): 0 link zalo.me của quán (số cá nhân lẫn Zalo OA, kể cả trong script),
+//     0 chữ "Zalo" hiển thị, số gọi dạng +84
 // (e) không sót tiếng Việt: không đoạn chữ hiển thị nào quá nửa là tiếng Việt (trừ tên quán, địa chỉ, chữ trong ngoặc)
 //     — bản đầu đo tỉ lệ cả trang (≤ 2%) thì báo nhầm bài ẩm thực nhắc tên món ("bánh căn") và trang chữ Hán
 // (f) link nội bộ tuyệt đối, trỏ file có thật; trang đích có bản dịch cùng tiếng thì phải trỏ bản dịch
@@ -3003,6 +3031,7 @@ const CAU_AEO = (() => {
     const N = require("./ngon-ngu");
     const kiem = require("./dich/kiem-ban-dich");
     const D = require("./dich-trang");
+    const RE_ZALO_QUAN = new RegExp("zalo\\.me/" + N.ZALO_QUAN);
     const dangCo = MA.filter((ma) => fs.existsSync(path.join(ROOT, ma, "index.html")));
     const trangDich = [];
     const diTim = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) diTim(p); else if (p.endsWith(".html")) trangDich.push(p); } };
@@ -3045,7 +3074,7 @@ const CAU_AEO = (() => {
             if (!vChu || vChu !== vThat) loi.push(r + ": dist/chu-" + ma + ".js thiếu hoặc lệch vân tay");
             if (!new RegExp('<summary class="lang-toggle"[^>]*><svg[\\s\\S]*?<span class="lang-text">' + NG.ngan + "</span>").test(s)) loi.push(r + ": ô chọn ngôn ngữ không đánh dấu " + NG.ngan);
             // (d)
-            if (/zalo\.me\/0?989765070/.test(s)) loi.push(r + ": còn link Zalo của quán (trang nước ngoài dùng WhatsApp)");
+            if (RE_ZALO_QUAN.test(s)) loi.push(r + ": còn link Zalo của quán (trang nước ngoài dùng WhatsApp)");
             // Bỏ: chú thích HTML (chú thích có ">" làm regex thẻ cắt hụt, để lọt chữ tiếng Việt của chú thích) ·
             // phần tử translate="no" (tên khách viết đánh giá — cố ý giữ nguyên)
             // Thẻ nội dòng gỡ hẳn, thẻ khối thành xuống dòng → mỗi dòng là một đoạn chữ khách đọc liền
@@ -3091,7 +3120,7 @@ const CAU_AEO = (() => {
             if (!/<html[^>]*\slang="en"/.test(s)) continue;
             const than = s.slice(s.search(/<body\b/)).replace(/<!-- NGON-NGU:START[\s\S]*?NGON-NGU:END -->/, " ")
                 .replace(/<!--[\s\S]*?-->/g, " ").replace(/<script\b[\s\S]*?<\/script>/gi, " ");
-            if (/zalo\.me\/0?989765070/.test(s)) loi.push(r + ": bài tiếng Anh còn link Zalo của quán");
+            if (RE_ZALO_QUAN.test(s)) loi.push(r + ": bài tiếng Anh còn link Zalo của quán");
             if (/\bZalo\b/.test(than.replace(/<[^>]+>/g, " "))) loi.push(r + ": bài tiếng Anh còn chữ \"Zalo\" hiển thị");
             if (/href="tel:0/.test(s)) loi.push(r + ": bài tiếng Anh: số gọi chưa có mã nước");
             for (const m of than.matchAll(/<a\s[^>]*?\bhref="\/([^"#?]*)/g)) {

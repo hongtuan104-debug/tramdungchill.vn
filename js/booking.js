@@ -134,7 +134,7 @@ function initBookingForm() {
     const form = document.getElementById('bookingForm');
     if (!form) return;
 
-    const zaloNumber = SITE_CONFIG.contact.zaloNumber;
+    const zaloOa = SITE_CONFIG.contact.zaloOa || '4465991983952548662';   // Zalo OA của quán (15/12/2026, CLAUDE.md #60)
     /* Trang tiếng nước ngoài (/en/, /zh/… — 21/10/2026): khách Singapore, Malaysia, Hàn… ít ai có Zalo,
        nên đơn đi qua WhatsApp cùng số hotline; số điện thoại nhận cả số quốc tế; tin nhắn gửi quán viết
        tiếng Anh vì quán xác nhận khách nước ngoài bằng tin nhắn tiếng Anh (sếp chốt). */
@@ -237,9 +237,8 @@ function initBookingForm() {
         btnLoading.style.display = 'inline';
         submitBtn.disabled = true;
 
-        // Format message — bản tiếng Việt cho nhân viên (Apps Script); khách nước ngoài gửi quán bản tiếng Anh
+        // Format message — bản tiếng Việt cho nhân viên (Apps Script)
         const message = formatZaloMessage(Object.assign({}, data, { note: ghiChu }));
-        const tinKhach = nuocNgoai ? formatTinNhanTiengAnh(data) : message;
 
         // Get traffic source (UTM or referrer)
         const trafficSource = getTrafficSource();
@@ -408,10 +407,11 @@ function initBookingForm() {
             }
         }
 
-        // Open Zalo with pre-filled message (trang tiếng nước ngoài: WhatsApp, tin nhắn tiếng Anh)
+        // Trang tiếng Việt: mở Zalo OA, link trơn (Zalo không điền sẵn tin được, OA cũng không thấy số điện thoại khách
+        // → hộp thoại nhờ khách nhắn kèm số). Trang nước ngoài: WhatsApp kèm tin nhắn tiếng Anh.
         const zaloUrl = nuocNgoai
-            ? 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(tinKhach)
-            : 'https://zalo.me/' + zaloNumber + '?text=' + encodeURIComponent(message);
+            ? 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(formatTinNhanTiengAnh(data))
+            : 'https://zalo.me/' + zaloOa;
 
         setTimeout(() => {
             btnText.style.display = 'inline';
@@ -460,11 +460,11 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
 
     const CHU = daLuu ? {
         'successModalTitle': ['modal.title', 'Đã gửi thông tin thành công!'],
-        'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin đặt bàn. <strong>Nhắn một câu bất kỳ trong Zalo</strong> (ví dụ: “Mình vừa đặt bàn”) để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.'],
+        'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin đặt bàn. <strong>Nhắn quán một câu trong Zalo kèm số điện thoại vừa điền</strong> để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.'],
         'modalZaloBtn': ['modal.zalo', 'Mở Zalo gửi tin']
     } : {
         'successModalTitle': ['modal.fail.title', 'Chưa gửi được đơn đặt bàn'],
-        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.'],
+        'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, số điện thoại, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.'],
         'modalZaloBtn': ['modal.fail.zalo', 'Gửi đơn qua Zalo']
     };
     Object.keys(CHU).forEach(function (id) {

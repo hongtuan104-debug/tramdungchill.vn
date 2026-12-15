@@ -637,9 +637,9 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
     </footer>
     <!-- FOOTER:END -->
 
-<script defer src="/data/site-config.js?v=1dc10b01"></script>
+<script defer src="/data/site-config.js?v=bb8bc302"></script>
 <!-- Common bundle: bật đo lường click Gọi/Zalo (Contact) + FAB liên hệ nổi -->
-<script defer src="/dist/common.min.js?v=769dabdb"></script>
+<script defer src="/dist/common.min.js?v=80676df8"></script>
 <script>
 document.getElementById('bookingForm').addEventListener('submit', async function(e) {
     e.preventDefault();
@@ -715,6 +715,8 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloMsg = '🚂 TRAIN-SPOTTING BOOKING\n\nName: ' + data.name + '\nPhone: ' + data.phone + '\nDate: ' + data.date + '\nTime: ' + data.time + '\nGuests: ' + data.guests + '\nNotes: ' + (data.note || 'None');
     /* Mở Zalo trong MỌI trường hợp: webhook hỏng thì tin nhắn Zalo là đường duy nhất còn lại
        để đơn tới quán — bản cũ gặp lỗi là chỉ báo "gọi điện" rồi bỏ đó. */
+    // Zalo OA của quán, link trơn vì Zalo không điền sẵn tin (15/12/2026, CLAUDE.md #60). zaloMsg chỉ dùng ở trang nước
+    // ngoài: dich-trang.js đổi ĐÚNG chuỗi dưới đây thành link WhatsApp kèm zaloMsg — đừng viết lại kiểu khác.
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
