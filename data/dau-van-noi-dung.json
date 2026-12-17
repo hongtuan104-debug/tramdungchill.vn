@@ -1,10 +1,10 @@
 {
   "_ghiChu": "Dấu vân phần CHỮ HIỂN THỊ của từng trang trong sitemap. Máy tự ghi — đừng sửa tay. Xem scripts/cap-nhat-lastmod.js.",
-  "capNhatLuc": "2026-12-15",
+  "capNhatLuc": "2026-12-17",
   "trang": {
     "https://tramdungchill.vn/": "ec3153576744b09c4e8f6bc8e2d1e3de96a3ecfa",
     "https://tramdungchill.vn/blog.html": "96daba095151adfdb6bf7b669d03b32503c5ec34",
-    "https://tramdungchill.vn/menu.html": "1f795967d6f7aee8cc3f059904ca011ef49adb5f",
+    "https://tramdungchill.vn/menu.html": "b69c81f64483c7ce5bbb2a12798e1d767a797e10",
     "https://tramdungchill.vn/dip/san-tau-da-lat.html": "26b804f072bda335ee3e83df8503e39c4a088c28",
     "https://tramdungchill.vn/dip/cau-hon-hen-ho.html": "5071bf180df4c0062afef4679319c7956ccaa028",
     "https://tramdungchill.vn/dip/sinh-nhat.html": "025425ec3b94df8113df8144e01bda4eae0b7a88",
