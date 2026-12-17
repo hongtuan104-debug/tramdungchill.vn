@@ -1,6 +1,6 @@
 # Sổ đo lường — tramdungchill.vn
 
-> Chủ sở hữu: **sếp Tuấn**. Cập nhật lần cuối: **19/09/2026** (checklist #30).
+> Chủ sở hữu: **sếp Tuấn**. Cập nhật lần cuối: **17/12/2026** (CLAUDE.md #61).
 > Đổi bất cứ sự kiện, pixel hay trang nào trong sổ này thì ghi một dòng vào **Nhật ký thay đổi** ở cuối.
 > Mức tin cậy: 🟢 đã đo · 🟡 suy ra · 🔴 chưa kiểm được từ máy này.
 
@@ -99,6 +99,9 @@ Còn thiếu (chờ sếp): trang dịp chưa bắn `generate_lead` / `CompleteR
 - URL có `?name=` / `?phone=` / `?note=` / `?email=` (form rơi về gửi GET khi JS đặt bàn không chạy):
   `lazy-tracking.js` gỡ trước khi pixel đọc. Trước 19/09, 🟢 cả 4 nền tảng nhận NGUYÊN VĂN.
   `date` / `time` / `guests` cố ý để lại — thấy chúng trong báo cáo trang GA4 = JS đặt bàn đã hỏng.
+- Nút mở WhatsApp sau khi gửi form: `href` để trơn, tin điền sẵn (có tên + SĐT) chỉ ghép lúc bấm — Meta
+  `SubscribedButtonClick` và TikTok `Click` tự chép `href` của nút khách vừa bấm (17/12/2026, CLAUDE.md #61).
+  Thêm nút nào có tin điền sẵn mang dữ liệu khách thì làm y vậy.
 - 🟢 Cấu hình dashboard đọc được từ ngoài (19/09):
   - Meta: **tắt** Automatic Advanced Matching; bật sự kiện tự động (gửi chữ trên nút + tên ô form,
     không gửi giá trị ô).
@@ -113,7 +116,7 @@ Còn thiếu (chờ sếp): trang dịp chưa bắn `generate_lead` / `CompleteR
 | Khi nào | Lệnh | Kiểm gì |
 |---|---|---|
 | Mỗi lần build | `node scripts/seo-geo-verify.js` | R25 (đếm một lần, không no-cors) · R27 (phạm vi, PII, đọc thân Apps Script, form che Clarity) |
-| Trước khi push đổi JS/form | `node scripts/kiem-do-luong-live.js --cuc-bo` | Chạy bản trên máy trong Chrome, 8 kịch bản, 63 mục |
+| Trước khi push đổi JS/form | `node scripts/kiem-do-luong-live.js --cuc-bo` | Chạy bản trên máy trong Chrome, 11 lượt, 108 mục |
 | Sau khi Pages deploy | `node scripts/kiem-do-luong-live.js` | Như trên nhưng chấm production |
 | Hằng tuần (sếp) | xem mục 8 | Đối soát số đơn Sheet ↔ GA4 ↔ Ads ↔ Meta |
 
@@ -165,3 +168,4 @@ có hai bản tiếng Việt / tiếng Anh cùng URL, cùng bố cục — gộp
 |---|---|---|---|
 | 17/09/2026 | em Claude, sếp duyệt | Contact không đếm đôi · bỏ `no-cors` · conversion chỉ khi đơn lưu được · gỡ booking.js khỏi trang sinh nhật | `371c5493` · #35 |
 | 19/09/2026 | em Claude | Đọc thân trả lời Apps Script · bỏ đếm đơn trùng · gỡ tên/SĐT khỏi URL · chặn pixel máy làm việc + `?noi_bo=1` · gỡ pixel `review-qr.html` · che form trong Clarity · R27 + `kiem-do-luong-live.js` | #37 |
+| 17/12/2026 | em Claude | Số nước ngoài ở trang tiếng Việt đi WhatsApp · `href` nút WhatsApp sau khi gửi form để trơn · thêm kịch bản `soNN`, `soNNRot` | #61 |

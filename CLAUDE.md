@@ -913,6 +913,8 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      Đánh đổi: mất bước kiểm SĐT 10 số của booking.js, ngang bằng 3 trang dịp kia.
    - 🟢 **PII sạch, không phải sửa** (mục 259): pixel chỉ nhận `num_guests`/`source`/`content_category`.
      Tên + SĐT chỉ đi tới webhook của quán và tin nhắn Zalo, không vào payload đo lường nào.
+     ⚠️ Pixel Meta và TikTok còn **tự chép `href` của nút khách vừa bấm** → nút nào mở tin nhắn điền sẵn tên + số thì `href`
+     phải để trơn, đủ tin chỉ ghép lúc bấm (#61).
    - ✅ **Đơn rớt không còn báo "thành công"** (sửa 30/09/2026, sếp duyệt). Trước đó trang chủ hiện
      "Đã gửi thông tin thành công!" cả khi app lẫn Apps Script đều hỏng, rồi xoá form. Nay
      `moHopThoaiDatBan(daLuuDuoc, zaloUrl)` trong `js/booking.js` có 2 trạng thái: lưu được → "Còn một bước" (#61);
@@ -1629,13 +1631,22 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      360×640 · 1440×900: hiện trọn, nút chính 1 dòng. Sửa lời dài thêm thì đo lại.
    - **Đã chốt KHÔNG làm, đừng đề xuất lại**: form tự báo "hết bàn" theo ngày · mời khách "cứ ghé thẳng". Sếp muốn khách nhắn để quán còn
      nói chuyện với khách.
+   - **Khách để số nước ngoài ở trang tiếng Việt → sang WhatsApp, không sang Zalo** (cùng ngày, đợt 2). Khách Malaysia, Singapore, Ấn Độ…
+     ít ai có Zalo, tin Zalo quán tự gửi cũng không tới số nước ngoài → "nhắn quán trên Zalo" là ngõ cụt với họ. `booking.js` nhận ra nhờ
+     `kqSo.loai === 'quocte'` (`js/so-dien-thoai.js`). Hộp thoại nói tiếng Việt + một câu tiếng Anh, lời viết thẳng trong
+     `moHopThoaiDatBan(…, soNuocNgoai)`: KHÔNG thành khoá bản dịch (trang dịch đã có lời WhatsApp riêng), kiểu chữ ghi ngay trong câu (thêm
+     vào style.css là đóng dấu lại hơn trăm bài blog). 4 trang dịp tiếng Việt cố ý chưa làm: chưa có đơn số nước ngoài nào từ đó.
+   - ⚠️ **Nút trong hộp thoại: `href` phải TRƠN, đừng gắn lại `?text=`.** Tin WhatsApp điền sẵn có tên + số khách, mà pixel Meta
+     (`SubscribedButtonClick`) và TikTok (`Click`) tự chép `href` của nút vừa bấm. Nên lúc bấm, `booking.js` mở link đủ tin bằng một thẻ
+     `<a>` không gắn vào trang: pixel không thấy, trình duyệt vẫn coi là cú bấm link. Áp dụng cả trang nước ngoài.
    - Cố ý giữ nguyên: bài blog + llms.txt ("quán xác nhận qua Zalo trong khoảng 15 phút") · nút "Đặt bàn ngay" · thanh đáy "Phản hồi
      15 phút" · câu chữ khi đơn CHƯA lưu được (#35).
    - Sửa kèm: 3 ảnh bìa video TikTok trên 6 trang chủ nước ngoài bị vỡ vì `dich-trang.js` không đổi đường dẫn `data-poster` sang tuyệt đối
      → thêm vào `TT_URL`. Thêm thuộc tính mang đường dẫn file mới thì nhớ khai vào đó.
    → Máy canh: **R25(e)** (câu chữ 3 nơi + câu báo trang dịp + mọi chữ trên trang chủ, 4 trang dịp tiếng Việt và tiếng Anh: cấm "quán / Trạm xác nhận…",
      "we confirm…"; người soát độc lập bắt được trang cầu hôn còn sót câu này) + `kiem-do-luong-live.js` mục "Đơn lưu được: bảo khách nhắn
-     quán, không báo xong việc". 5 thứ tiếng kia máy không soi nghĩa: dịch câu mới thì đọc lại bằng mắt.
+     quán, không báo xong việc". 5 thứ tiếng kia máy không soi nghĩa: dịch câu mới thì đọc lại bằng mắt. Số nước ngoài: R25(e) (đi
+     WhatsApp, lời hai thứ tiếng, `href` trơn) + kịch bản `soNN` / `soNNRot` (chạy riêng: `--chi=soNN,soNNRot`).
 
 ## Trang tác giả — ĐÃ GỠ 21/10/2026 (cơ chế vẫn còn trong generator)
 ⚠️ **Sếp Tuấn bỏ tên người khỏi web (21/10/2026)** → không bài nào khai `author`, thư mục `tac-gia/` đã xoá,
