@@ -2619,6 +2619,22 @@ const CAU_AEO = (() => {
             for (const k of ["modal.title", "modal.desc", "modal.zalo"]) {
                 if (lay(k) !== ctx.T.vi[k]) pham.push("js/booking.js: chữ dự phòng " + k + " khác data/translations.js");
             }
+            /* Số nước ngoài ở trang tiếng Việt đi WhatsApp (17/12/2026, CLAUDE.md #61): tin Zalo của quán không tới được số nước
+               ngoài. Lời viết thẳng trong booking.js (khoá null) nên luật khoá bản dịch ở trên không thấy — soi riêng. */
+            if (!/const soNuocNgoai = !nuocNgoai && kqSo\.loai === 'quocte';\s*const zaloUrl = nuocNgoai \|\| soNuocNgoai\s*\? 'https:\/\/wa\.me\//.test(bk)) pham.push("js/booking.js: số nước ngoài ở trang tiếng Việt không còn đi WhatsApp");
+            if (!/moHopThoaiDatBan\(daLuuDuoc, zaloUrl, soNuocNgoai\)/.test(bk)) pham.push("js/booking.js: hộp thoại không biết khách để số nước ngoài — nút WhatsApp mà lời bảo nhắn Zalo");
+            // Pixel Meta / TikTok tự chép href của nút khách bấm → link trên nút không được mang ?text= (tên + số khách, CLAUDE.md #61)
+            const doanNut = (bk.match(/getElementById\('modalZaloBtn'\);([\s\S]*?)modal\.classList\.add\('active'\)/) || [])[1] || "";
+            if (!/const linkTron = zaloUrl\.split\('\?'\)\[0\];\s*zaloBtn\.href = linkTron;/.test(doanNut) || (doanNut.match(/zaloBtn\.href\s*=/g) || []).length !== 1 || /setAttribute\(\s*['"]href/.test(doanNut)) {
+                pham.push("js/booking.js: nút trong hộp thoại gắn link mang ?text= — tên + số khách lọt sang pixel Meta / TikTok");
+            }
+            const cauNN = [...bk.matchAll(/\[null, '((?:[^'\\]|\\.)*)'\]/g)].map((m) => m[1]);
+            if (cauNN.length !== 6) pham.push("js/booking.js: cần đúng 6 câu cho khách số nước ngoài, thấy " + cauNN.length);
+            else {
+                soiCau("js/booking.js (số nước ngoài)", cauNN[0], cauNN[1]);
+                if (!/not confirmed yet/i.test(cauNN[1]) || !/haven\\?'t received/i.test(cauNN[4])) pham.push("js/booking.js (số nước ngoài): thiếu câu tiếng Anh");
+                if (cauNN.some((c) => /zalo/i.test(c))) pham.push("js/booking.js (số nước ngoài): lời còn nhắc Zalo trong khi nút sang WhatsApp");
+            }
         }
         for (const f of fs.readdirSync(path.join(ROOT, "dip")).filter(f => f.endsWith(".html"))) {
             const s = boChuThich(fs.readFileSync(path.join(ROOT, "dip", f), "utf8"));

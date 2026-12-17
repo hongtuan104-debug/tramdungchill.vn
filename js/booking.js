@@ -409,7 +409,10 @@ function initBookingForm() {
 
         // Trang tiếng Việt: mở Zalo OA, link trơn (Zalo không điền sẵn tin được, OA cũng không thấy số điện thoại khách
         // → hộp thoại nhờ khách nhắn kèm số). Trang nước ngoài: WhatsApp kèm tin nhắn tiếng Anh.
-        const zaloUrl = nuocNgoai
+        // Số nước ngoài gõ ở trang tiếng Việt cũng đi WhatsApp (17/12/2026, CLAUDE.md #61): khách Malaysia, Singapore, Ấn Độ…
+        // ít ai có Zalo, mà tin Zalo quán tự gửi cũng không tới được số nước ngoài → "nhắn quán trên Zalo" là ngõ cụt.
+        const soNuocNgoai = !nuocNgoai && kqSo.loai === 'quocte';
+        const zaloUrl = nuocNgoai || soNuocNgoai
             ? 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(formatTinNhanTiengAnh(data))
             : 'https://zalo.me/' + zaloOa;
 
@@ -423,14 +426,15 @@ function initBookingForm() {
             // đã nói rõ, không cần thêm toast.
             // Trang nước ngoài: chỉ nhắc khi Apps Script (đường báo Telegram cho nhân viên) hỏng. App đặt bàn có thể
             // chưa nhận số quốc tế, mà Apps Script đã nhận thì nhân viên vẫn thấy đơn — nhắc nữa là báo động oan.
-            if (daLuuDuoc && (nuocNgoai ? !sheetOk : !webhookOk)) {
+            // Số nước ngoài ở trang tiếng Việt: bỏ qua, vì toast bảo "nhắn Zalo" trong khi hộp thoại đã bảo nhắn WhatsApp.
+            if (daLuuDuoc && !soNuocNgoai && (nuocNgoai ? !sheetOk : !webhookOk)) {
                 showNotification(
                     t('notify.webhook_fail', 'Lưu đặt bàn tạm lỗi — vui lòng nhắn Zalo để xác nhận!'),
                     'error'
                 );
             }
 
-            moHopThoaiDatBan(daLuuDuoc, zaloUrl);
+            moHopThoaiDatBan(daLuuDuoc, zaloUrl, soNuocNgoai);
             // Đơn chưa lưu được thì GIỮ nguyên chữ khách đã gõ: Zalo bị chặn hay khách lỡ đóng
             // tab Zalo thì họ vẫn bấm Gửi lại được, không phải điền lại từ đầu.
             if (daLuuDuoc) form.reset();
@@ -458,12 +462,24 @@ function initBookingForm() {
    điểm luôn nằm ở nút nhắn quán.
 
    Chữ đổi bằng cách gắn lại data-i18n rồi lấy bản dịch: đổi ngôn ngữ khi hộp thoại đang
-   mở thì applyTranslations() dịch đúng trạng thái đang hiện (bug #0). */
-function moHopThoaiDatBan(daLuu, zaloUrl) {
+   mở thì applyTranslations() dịch đúng trạng thái đang hiện (bug #0).
+
+   soNuocNgoai = khách để số nước ngoài ở trang tiếng Việt (17/12/2026, CLAUDE.md #61): nút sang WhatsApp, tin viết
+   sẵn, lời dặn kèm một câu tiếng Anh vì phần lớn là khách nước ngoài. Lời này viết thẳng ở đây, KHÔNG thành khoá bản
+   dịch: trang dịch đã có lời WhatsApp riêng, thêm khoá là bắt dịch thừa 6 thứ tiếng. */
+function moHopThoaiDatBan(daLuu, zaloUrl, soNuocNgoai) {
     const modal = document.getElementById('successModal');
     if (!modal) return;
 
-    const CHU = daLuu ? {
+    const CHU = soNuocNgoai ? (daLuu ? {
+        'successModalTitle': [null, 'Còn một bước: nhắn quán trên WhatsApp'],
+        'successModalDesc': [null, 'Quán đã nhận thông tin nhưng bàn <strong>chưa được xác nhận</strong>. Bạn bấm nút bên dưới rồi <strong>bấm Gửi trong WhatsApp</strong> (tin đã viết sẵn) để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé.<span lang="en" style="display:block;margin-top:8px">Your table is <strong>not confirmed yet</strong>. Tap the button, then <strong>press Send in WhatsApp</strong>. During opening hours (15:00–23:00), we reply within 15 minutes.</span>'],
+        'modalZaloBtn': [null, 'Nhắn WhatsApp · Message us']
+    } : {
+        'successModalTitle': [null, 'Chưa gửi được đơn đặt bàn'],
+        'successModalDesc': [null, 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bạn bấm nút bên dưới rồi <strong>bấm Gửi trong WhatsApp</strong> (tin đã viết sẵn), hoặc gọi hotline.<span lang="en" style="display:block;margin-top:8px">We <strong>haven\'t received</strong> your booking yet. Tap the button, then <strong>press Send in WhatsApp</strong>, or call our hotline.</span>'],
+        'modalZaloBtn': [null, 'Gửi qua WhatsApp · Send']
+    }) : daLuu ? {
         'successModalTitle': ['modal.title', 'Còn một bước: nhắn quán trên Zalo'],
         'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin nhưng bàn <strong>chưa được xác nhận</strong>. Bạn bấm nút bên dưới, nhắn quán một câu <strong>kèm số điện thoại vừa điền</strong> để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé. Trong giờ mở cửa (15:00–23:00), quán trả lời trong vòng 15 phút.'],
         'modalZaloBtn': ['modal.zalo', 'Nhắn Zalo cho quán']
@@ -475,6 +491,8 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
     Object.keys(CHU).forEach(function (id) {
         const el = document.getElementById(id);
         if (!el) return;
+        // Không khoá = lời viết thẳng: gỡ data-i18n kẻo applyTranslations() ghi đè lại thành lời Zalo
+        if (!CHU[id][0]) { el.removeAttribute('data-i18n'); el.innerHTML = CHU[id][1]; return; }
         el.setAttribute('data-i18n', CHU[id][0]);
         el.innerHTML = t(CHU[id][0], CHU[id][1]);
     });
@@ -485,8 +503,23 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
         ? '<svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>'
         : '!';
 
+    /* Link WhatsApp mang tên + số khách trong ?text=, mà pixel Meta (SubscribedButtonClick) và TikTok (Click) tự chép href
+       của nút khách vừa bấm (17/12/2026, CLAUDE.md #61). Nên href trên nút để TRƠN; lúc bấm mới mở link đủ tin bằng một
+       thẻ <a> không gắn vào trang — pixel không thấy, còn trình duyệt vẫn coi là cú bấm link thật (window.open hay bị
+       trình duyệt trong app Facebook / TikTok chặn). Chuột phải "mở thẻ mới" thì ra ô chat trống: chấp nhận. */
     const zaloBtn = document.getElementById('modalZaloBtn');
-    if (zaloBtn) zaloBtn.href = zaloUrl;
+    if (zaloBtn) {
+        const linkTron = zaloUrl.split('?')[0];
+        zaloBtn.href = linkTron;
+        zaloBtn.onclick = zaloUrl === linkTron ? null : function (e) {
+            e.preventDefault();
+            const a = document.createElement('a');
+            a.href = zaloUrl;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.click();
+        };
+    }
 
     modal.classList.add('active');
     // Đưa tiêu điểm vào hộp thoại: khách dùng bàn phím / trình đọc màn hình nghe ngay kết

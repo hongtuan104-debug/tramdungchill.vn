@@ -15,6 +15,7 @@
  * Chạy:  node scripts/kiem-do-luong-live.js            chấm production https://tramdungchill.vn
  *        node scripts/kiem-do-luong-live.js --cuc-bo   chấm bản đang sửa trên máy, TRƯỚC khi push
  *        node scripts/kiem-do-luong-live.js --nhanh    chỉ trang chủ: đơn ghi được + Apps Script báo lỗi
+ *        node scripts/kiem-do-luong-live.js --chi=soNN chỉ các lượt có kịch bản này (tên ở KICH_BAN; nhiều thì cách dấu phẩy)
  * Thoát khác 0 nếu có mục trượt. Cần Chrome + Node ≥ 22 (có sẵn WebSocket). Mỗi lượt ~30 giây.
  *
  * ⚠️ Chế độ production chấm bản ĐANG CHẠY — chạy sau khi Pages deploy xong (1–2 phút).
@@ -31,8 +32,10 @@ const ROOT = path.resolve(__dirname, "..");
 const CHROME = process.env.CHROME || "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const CUC_BO = process.argv.includes("--cuc-bo");
 const NHANH = process.argv.includes("--nhanh");
-const TEN_THU = "Kiem Do Luong", SDT_THU = "0900000000";
+const CHI = ((process.argv.find((a) => a.startsWith("--chi=")) || "").slice(6)).split(",").filter(Boolean);
+const TEN_THU = "Kiem Do Luong", SDT_THU = "0900000000", SDT_NN = "+60175233899";
 const LINK_ZALO = "https://zalo.me/" + require("./ngon-ngu").ZALO_OA;   // nút Zalo trang tiếng Việt (CLAUDE.md #60)
+const LINK_WA = "https://wa.me/84989765070?text=";   // khách để số nước ngoài ở trang tiếng Việt (CLAUDE.md #61)
 const ngu = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Script pixel được tải hộ (chỉ GET, chỉ đúng các đường dẫn tải script — hit gửi đi không nằm ở đây)
@@ -55,13 +58,16 @@ const KICH_BAN = {
     sheetLoi: { app: [500, { error: "db down" }],        sheet: [200, { status: "error", message: "Exception: thu" }], dem: 0, ta: "app lỗi 500, Apps Script trả 200 kèm {status:error}" },
     trung:    { app: [200, { ok: true, deduped: true }], sheet: [200, { status: "ok" }], dem: 0, ta: "app báo đơn trùng (deduped)" },
     chet:     { app: null,                               sheet: null,                    dem: 0, ta: "cả hai webhook không kết nối được" },
+    soNN:     { app: [200, { ok: true }],                sheet: [200, { status: "ok" }], dem: 1, so: SDT_NN, ta: "số điện thoại nước ngoài, đơn ghi được" },
+    soNNRot:  { app: null,                               sheet: null,                    dem: 0, so: SDT_NN, ta: "số điện thoại nước ngoài, cả hai webhook hỏng" },
     xem:      { app: null, sheet: null, dem: 0, ta: "URL mang ?name=&phone= (form rơi về gửi GET khi JS hỏng)" }
 };
-const LUOT = NHANH
+const LUOT = (NHANH
     ? [["/", "ok"], ["/", "sheetLoi"]]
-    : [["/", "ok"], ["/", "chiSheet"], ["/", "sheetLoi"], ["/", "trung"], ["/", "chet"],
+    : [["/", "ok"], ["/", "chiSheet"], ["/", "sheetLoi"], ["/", "trung"], ["/", "chet"], ["/", "soNN"], ["/", "soNNRot"], ["/en/", "soNN"],
        ["/dip/sinh-nhat.html", "ok"], ["/dip/sinh-nhat.html", "sheetLoi"],
-       ["/?name=Kiem+Do+Luong&phone=0900000000&date=2026-01-01&guests=2", "xem"]];
+       ["/?name=Kiem+Do+Luong&phone=0900000000&date=2026-01-01&guests=2", "xem"]]).filter((x) => !CHI.length || CHI.includes(x[1]));
+if (!LUOT.length) { console.error("Không có lượt nào tên " + CHI.join(", ")); process.exit(2); }
 
 // ── máy chủ tĩnh cho --cuc-bo ───────────────────────────────────────────
 const LOAI = { ".html": "text/html; charset=utf-8", ".js": "application/javascript", ".css": "text/css",
@@ -112,6 +118,7 @@ function coPII(h) {
     const tho = h.url + " " + (h.postData || "");
     let giai = tho;
     try { giai = decodeURIComponent(tho.replace(/\+/g, " ")); } catch (e) {}
+    if (giai.replace(/[^0-9]+/g, "").indexOf(SDT_NN.slice(3)) !== -1) return true;
     return tho.indexOf(SDT_THU) !== -1 || giai.indexOf(SDT_THU) !== -1 || giai.toLowerCase().indexOf(TEN_THU.toLowerCase()) !== -1;
 }
 
@@ -206,9 +213,15 @@ async function chayLuot(goc, trang, kb) {
         window.__moTab = [];
         window.open = function (u) { window.__moTab.push(String(u)); return null; };
         window.alert = function () {};
+        // Nút WhatsApp trong hộp thoại mở link đủ tin bằng thẻ <a> không gắn vào trang (booking.js) — ghi lại thay vì cho mở
+        const bamGoc = HTMLAnchorElement.prototype.click;
+        HTMLAnchorElement.prototype.click = function () {
+            if (this.isConnected) return bamGoc.call(this);
+            (window.__linkRoi = window.__linkRoi || []).push(this.href);
+        };
         window.addEventListener('click', function (e) {
             const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-            if (a && /^(tel:|mailto:)|zalo\\.me|facebook\\.com|maps\\.|goo\\.gl|tiktok\\.com|youtube\\.com/.test(a.getAttribute('href') || '')) e.preventDefault();
+            if (a && /^(tel:|mailto:)|zalo\\.me|wa\\.me|facebook\\.com|maps\\.|goo\\.gl|tiktok\\.com|youtube\\.com/.test(a.getAttribute('href') || '')) e.preventDefault();
         }, true);
     })();` });
 
@@ -225,7 +238,7 @@ async function chayLuot(goc, trang, kb) {
         return true;
     };
 
-    const soBam = { tel: 0, zalo: 0 };
+    const soBam = { tel: 0, zalo: 0, wa: 0 };
     let hopThoai = null;
     await ngu(1500);
     buocHienTai = "cuon";
@@ -268,7 +281,7 @@ async function chayLuot(goc, trang, kb) {
             f.querySelectorAll('select').forEach(x => { if (!x.value && x.options.length > 1) { x.selectedIndex = 1; x.dispatchEvent(new Event('change', { bubbles: true })); } });
             return true; })()`);
         if (coForm) {
-            for (const [sel, chu] of [['input[name="name"]', TEN_THU], ['input[name="phone"]', SDT_THU]]) {
+            for (const [sel, chu] of [['input[name="name"]', TEN_THU], ['input[name="phone"]', K.so || SDT_THU]]) {
                 await danhGia(`document.querySelector('#bookingForm ${sel}').focus()`);
                 await goi("Input.insertText", { text: chu });
             }
@@ -279,8 +292,15 @@ async function chayLuot(goc, trang, kb) {
                 const z = document.getElementById('modalZaloBtn');
                 return { hien: m.classList.contains('active'), loi: m.classList.contains('modal--loi'),
                     chu: m.innerText.replace(/\\s+/g, ' '), tieuDiem: document.activeElement === z,
-                    nutZalo: !!z && z.href === ${JSON.stringify(LINK_ZALO)},
+                    nutZalo: !!z && z.href === ${JSON.stringify(LINK_ZALO)}, link: z ? z.href : '', chuNut: z ? z.textContent : '',
                     conTen: document.querySelector('#bookingForm [name="name"]').value !== '' }; })()`);
+            // Nút WhatsApp mang tên + số khách trong link: bấm thật để soi GA4 (tự ghi link ra ngoài) có chép theo không
+            if (K.so) {
+                buocHienTai = "nut-hop-thoai";
+                if (await bam("#modalZaloBtn")) soBam.wa++;
+                await ngu(2500);
+                if (hopThoai) hopThoai.linkMo = (await danhGia("window.__linkRoi")) || [];
+            }
         }
     }
     buocHienTai = "cuoi";
@@ -298,6 +318,7 @@ async function chayLuot(goc, trang, kb) {
 function cham(trang, kb, kq) {
     const K = KICH_BAN[kb];
     const laDip = /\/dip\//.test(trang);
+    const laNN = /^\/(en|zh|ko|ja|ru|th)\//.test(trang);   // trang dịch: mọi nút Zalo là WhatsApp
     const ev = kq.hits.flatMap((h) => tachSuKien(h).map((x) => Object.assign({ buoc: h.buoc }, x)));
     const dem = (nen, ten, buoc) => ev.filter((x) => x.nen === nen && x.ten === ten && (!buoc || x.buoc === buoc)).length;
     const muc = [];
@@ -319,13 +340,13 @@ function cham(trang, kb, kq) {
         return muc;
     }
 
-    const soContact = kq.soBam.tel + kq.soBam.zalo;
+    const soContact = kq.soBam.tel + kq.soBam.zalo + kq.soBam.wa;
     const mC = dem("META", "Contact"), tC = dem("TIKTOK", "Contact");
-    const gTel = dem("GA4", "click_phone"), gZalo = dem("GA4", "click_zalo");
+    const gTel = dem("GA4", "click_phone"), gZalo = dem("GA4", "click_zalo"), gWa = dem("GA4", "click_whatsapp");
     them("Mỗi cú bấm gọi/Zalo = đúng 1 Contact",
-        soContact >= 2 && mC === soContact && tC === soContact && gTel === kq.soBam.tel && gZalo === kq.soBam.zalo,
-        soContact + " cú bấm (" + kq.soBam.tel + " gọi, " + kq.soBam.zalo + " Zalo) → Meta " + mC + " · TikTok " + tC +
-        " · GA4 click_phone " + gTel + " + click_zalo " + gZalo);
+        soContact >= 2 && mC === soContact && tC === soContact && gTel === kq.soBam.tel && gZalo === (laNN ? 0 : kq.soBam.zalo) && gWa === kq.soBam.wa + (laNN ? kq.soBam.zalo : 0),
+        soContact + " cú bấm (" + kq.soBam.tel + " gọi, " + kq.soBam.zalo + " Zalo" + (kq.soBam.wa ? ", " + kq.soBam.wa + " WhatsApp" : "") + ") → Meta " + mC + " · TikTok " + tC +
+        " · GA4 click_phone " + gTel + " + click_zalo " + gZalo + (K.so ? " + click_whatsapp " + gWa : ""));
     const convBam = ev.filter((x) => x.nen === "ADS" && x.buoc !== "gui-form" && x.buoc !== "cuoi").length;
     them("Bấm gọi/Zalo không tính là chuyển đổi Google Ads", convBam === 0, convBam + " chuyển đổi Ads ngoài bước gửi form");
 
@@ -347,17 +368,34 @@ function cham(trang, kb, kq) {
     }
 
     const soApp = kq.webhook.filter((x) => x === "app").length, soSheet = kq.webhook.filter((x) => x === "sheet").length;
-    const zalo = kq.moTab.filter((u) => u === LINK_ZALO).length;
-    const okGui = (laDip ? soApp === 0 : soApp === 1) && soSheet === 1 && zalo === 1;
-    them("Đơn gửi đúng 1 lần mỗi đường · luôn mở Zalo OA 1 lần", okGui, "app " + soApp + " · Apps Script " + soSheet + " · Zalo " + zalo);
+    const dungTab = (u) => K.so ? u.indexOf(LINK_WA) === 0 : u === LINK_ZALO;
+    const tab = kq.moTab.filter(dungTab).length, kenh = K.so ? "WhatsApp" : "Zalo";
+    const okGui = (laDip ? soApp === 0 : soApp === 1) && soSheet === 1 && tab === 1 && kq.moTab.length === 1;
+    them("Đơn gửi đúng 1 lần mỗi đường · luôn mở " + (K.so ? "WhatsApp" : "Zalo OA") + " 1 lần", okGui, "app " + soApp + " · Apps Script " + soSheet + " · " + kenh + " " + tab);
 
     /* Đơn rớt KHÔNG được báo thành công (30/09/2026, CLAUDE.md #35). Công cụ giả lập Zalo bị chặn nên:
        trang chủ phải hiện hộp thoại lỗi có nút Zalo bấm tay + giữ chữ trong form; trang dịp phải chuyển
        thẳng sang zalo.me. Đơn trùng (deduped) vẫn là đơn đã lưu → hộp thoại "Còn một bước".
        17/12/2026 (CLAUDE.md #61): đơn lưu được cũng phải đưa khách sang nhắn quán — trang dịp chuyển sang Zalo khi cửa sổ
        bị chặn, hộp thoại trang chủ nói rõ bàn chưa được xác nhận, không chữ "thành công", tiêu điểm nằm ở nút Zalo. */
-    const rot = kb === "sheetLoi" || kb === "chet";
-    if (laDip) {
+    const rot = kb === "sheetLoi" || kb === "chet" || kb === "soNNRot";
+    if (K.so) {
+        /* Số nước ngoài ở trang tiếng Việt (17/12/2026, CLAUDE.md #61): mọi đường phải là WhatsApp, tin điền sẵn đủ tên + số,
+           lời dặn có cả tiếng Anh, không sót chữ "Zalo" nào trong hộp thoại. */
+        const h = kq.hopThoai;
+        let tin = "";
+        const mo = (h && h.linkMo) || [];
+        try { tin = new URL(mo[0]).searchParams.get("text") || ""; } catch (e) {}
+        // href trên nút phải TRƠN: pixel Meta / TikTok tự chép href của nút khách bấm, kèm ?text= là chép cả tên + số (CLAUDE.md #61)
+        them("Nút WhatsApp: link trên nút không mang tên/SĐT", !!h && h.link === LINK_WA.split("?")[0], h ? h.link.slice(0, 60) : "không thấy hộp thoại");
+        them("Số nước ngoài: bấm nút mở WhatsApp 1 lần, tin điền sẵn", !!h && h.hien && h.loi === rot && mo.length === 1 && mo[0].indexOf(LINK_WA) === 0 &&
+            tin.indexOf(TEN_THU) !== -1 && tin.replace(/[^0-9]/g, "").indexOf(SDT_NN.slice(1)) !== -1 && h.conTen === rot && h.tieuDiem,
+            h ? "nút “" + h.chuNut + "” · tin " + tin.length + " chữ · form " + (h.conTen ? "giữ chữ" : "đã xoá") : "không thấy hộp thoại");
+        them("Số nước ngoài: lời dặn " + (laNN ? "đúng tiếng của trang" : "hai thứ tiếng") + ", không nhắc Zalo", !!h && !/zalo/i.test(h.chu) && !/thành công|successful/i.test(h.chu) &&
+            (rot ? /chưa nhận được/i.test(h.chu) && /haven't received/i.test(h.chu) : /WhatsApp/i.test(h.chu) && /not confirmed yet/i.test(h.chu) &&
+                (laNN || (/nhắn quán trên WhatsApp/i.test(h.chu) && /chưa được xác nhận/i.test(h.chu)))),
+            h ? "“" + h.chu.slice(0, 60) + "…”" : "không thấy hộp thoại");
+    } else if (laDip) {
         const n = kq.sangZalo.filter((u) => u === LINK_ZALO).length;
         them("Zalo bị chặn → chuyển thẳng sang Zalo", n === 1, n + " lần chuyển sang zalo.me (cần 1)");
     } else {
