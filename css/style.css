@@ -3352,8 +3352,12 @@ a.contact-card:hover { background: rgba(255,255,255,0.1); border-color: var(--go
     background: rgba(0,0,0,0.6);
     backdrop-filter: blur(8px);
     display: flex;
-    align-items: center;
+    /* Căn giữa bằng margin:auto của .modal-content chứ KHÔNG align-items:center: hộp cao hơn màn hình thì
+       align-items:center đẩy phần đầu ra ngoài mép trên, cuộn cũng không tới (17/12/2026, CLAUDE.md #61). */
+    align-items: flex-start;
     justify-content: center;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 24px;
     opacity: 0;
     visibility: hidden;
@@ -3371,6 +3375,7 @@ a.contact-card:hover { background: rgba(255,255,255,0.1); border-color: var(--go
     background: var(--white);
     border-radius: var(--radius-xl);
     padding: 48px;
+    margin: auto;
     text-align: center;
     max-width: 420px;
     width: 100%;
@@ -3400,6 +3405,8 @@ a.contact-card:hover { background: rgba(255,255,255,0.1); border-color: var(--go
 .modal-content h3 {
     font-family: var(--font-display);
     font-size: 1.5rem;
+    line-height: 1.35;
+    text-wrap: balance;
     margin-bottom: 12px;
     color: var(--night-soft);
 }
@@ -3439,6 +3446,21 @@ a.contact-card:hover { background: rgba(255,255,255,0.1); border-color: var(--go
 
 /* Đơn CHƯA lưu được: dấu ✓ xanh đổi thành dấu ! cam — đừng để khách tưởng đã xong. */
 .modal--loi .modal-icon { background: linear-gradient(135deg, #B45309, #D97706); }
+
+/* Điện thoại: bớt lề để tiêu đề + lời dặn + nút nhắn quán + nút Đóng nằm gọn trong một màn hình
+   (đo bằng đơn giả ở 360x640 và 375x553 = iPhone SE còn thanh Safari). */
+@media (max-width: 480px) {
+    .modal { padding: 16px; }
+    .modal-content { padding: 28px 24px 14px; }
+    .modal-icon { width: 52px; height: 52px; margin-bottom: 12px; }
+    .modal-content h3 { font-size: 1.35rem; margin-bottom: 8px; }
+    .modal-phone { margin-bottom: 16px !important; }
+    .modal-content .modal-zalo { padding-left: 16px; padding-right: 16px; }
+    .modal-dong { margin-top: 4px; }
+}
+@media (max-width: 480px) and (max-height: 600px) {
+    .modal-icon { display: none; }
+}
 
 /* ============================================
    MOBILE MENU OVERLAY

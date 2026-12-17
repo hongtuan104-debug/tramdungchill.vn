@@ -63,7 +63,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/quan-nuong-da-lat-dong-khach-ve-dem-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -193,7 +193,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-ru.js?v=100402d6"></script>
+<script defer src="/dist/chu-ru.js?v=ff2a7c59"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -353,7 +353,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
             <div class="dip-form-header">
                 <span class="section-tag">Запросить цену</span>
                 <h2 class="section-title">Профессиональные корпоративы<br><em>в Далате</em></h2>
-                <p>Мы свяжемся с вами на английском и пришлём подробный расчёт в течение 15 минут (в часы работы 15:00–23:00)</p>
+                <p>Заполните форму ниже, а после отправки напишите нам в WhatsApp, чтобы получить расчёт стоимости. В часы работы (15:00–23:00) мы отвечаем на английском в течение 15 минут</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -408,7 +408,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
                     <span class="btn-loading" style="display:none">Отправляем...</span>
                 </button>
                 <p class="form-dong-y">Нажимая «Отправить», вы разрешаете Tiệm Nướng Trạm Dừng Chill использовать ваше имя, номер телефона и данные брони, чтобы придержать столик и связаться с вами для подтверждения. <a href="/ru/chinh-sach-du-lieu/">Политика обработки данных</a>.</p>
-                <p class="form-hint">Бесплатная консультация · Подробный расчёт на английском через WhatsApp или SMS в течение 15 минут (в часы работы)</p>
+                <p class="form-hint">Бесплатная консультация · Напишите нам в WhatsApp — ответим на английском за 15 минут (в часы работы)</p>
             </form>
         </div>
     </div>
@@ -601,8 +601,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('Запрос отправлен! Мы свяжемся с вами на английском через WhatsApp или SMS в течение 15 минут (в часы работы) 🎉');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('Остался один шаг: напишите нам в WhatsApp. Мы получили ваш запрос, но столики для вашей группы ещё не забронированы. Нажмите «Отправить» в WhatsApp (сообщение уже заполнено), чтобы сотрудник прислал расчёт стоимости и подобрал столики.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('Бронь пока не сохранилась — мы уже открыли для вас WhatsApp, просто нажмите «Отправить». Или позвоните: +84 989 765 070.');
     } else {

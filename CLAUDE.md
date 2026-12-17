@@ -33,7 +33,8 @@
 - **Phụ thu:** Tết Nguyên đán Mùng 2–Mùng 8 Âm lịch **phụ thu 10%**; Valentine, đêm 24/12, bàn view **không** phụ thu (sếp chốt 14/09/2026).
 - **Nghỉ Tết 2027: 30/01 (23 tháng Chạp) → hết 06/02 (Mùng 1), mở lại Mùng 2 = 07/02** (sếp chốt 02/11/2026; `facts.json` → `nghiTet`; web + form đã
   chặn ngày, xem bug #56). Qua Tết phải gỡ các câu "Tết 2027" (danh sách ở #56). GBP + app đặt bàn chưa biết lịch này — sếp tự cập nhật.
-- **Xác nhận đặt bàn qua Zalo trong 15 phút:** chỉ trong giờ mở cửa 15:00–23:00 (sếp chốt 14/09/2026).
+- **Xác nhận đặt bàn qua Zalo trong 15 phút:** chỉ trong giờ mở cửa 15:00–23:00 (sếp chốt 14/09/2026). Từ 17/12/2026: gửi form xong
+  thì **khách nhắn quán trước, quán trả lời trong 15 phút** — chữ quanh form không hứa "quán xác nhận / liên hệ trong 15 phút" nữa (#61).
 - **Setup miễn phí (sinh nhật / kỷ niệm / cầu hôn):** bảng chúc mừng / bảng "Marry Me?" + **hoa trang trí — là hoa NHỰA**,
   đừng viết "hoa tươi", đừng hứa bó hoa hồng. **KHÔNG có nến ở setup nào** (sếp chốt 23/09/2026). "Thổi nến" trên bánh kem
   của khách thì vẫn viết được. Luật R8r chặn câu setup nhắc hoa tươi / nến / hoa hồng — xem bug #39.
@@ -507,7 +508,8 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      bàn view. Trước đó `facts.json` (bản 31/07) + 4 trang dịp + llms.txt ghi "giữ nguyên giá kể cả Tết", còn 5 bài blog
      ghi 10% — **bên sai là facts.json**. Menu in 26 trang không in dòng phụ thu nào, đừng lấy nó làm bằng chứng.
    - **"Xác nhận qua Zalo trong 15 phút" chỉ trong giờ mở cửa 15:00–23:00** (sếp chốt 14/09); đặt ngoài giờ thì quán
-     xác nhận khi mở cửa. Câu đầy đủ phải kèm điều kiện; nhãn ngắn dưới 45 ký tự (thanh sticky) được miễn.
+     xác nhận khi mở cửa. Câu đầy đủ phải kèm điều kiện; nhãn ngắn dưới 45 ký tự (thanh sticky) được miễn. Chữ quanh form và
+     sau khi gửi form viết theo #61 (khách nhắn trước, quán trả lời trong 15 phút).
    - **15:00 là giờ MỞ CỬA, không phải hoàng hôn. Hoàng hôn từ khoảng 16:30** (sếp Tuấn xác nhận 14/09/2026). Lượt sửa đầu
      em dùng giờ mặt trời lặn tự tính theo toạ độ (17:18–18:15, NOAA) — sếp sửa lại vì số đó không trừ đồi phía tây che nắng.
      **Đừng đưa giờ lặn tự tính lên web.** Câu "quán cùng khu mở 16–17h nên bỏ lỡ hoàng hôn" (so sánh không nguồn) đã gỡ.
@@ -913,15 +915,15 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      Tên + SĐT chỉ đi tới webhook của quán và tin nhắn Zalo, không vào payload đo lường nào.
    - ✅ **Đơn rớt không còn báo "thành công"** (sửa 30/09/2026, sếp duyệt). Trước đó trang chủ hiện
      "Đã gửi thông tin thành công!" cả khi app lẫn Apps Script đều hỏng, rồi xoá form. Nay
-     `moHopThoaiDatBan(daLuuDuoc, zaloUrl)` trong `js/booking.js` có 2 trạng thái: lưu được → như cũ;
+     `moHopThoaiDatBan(daLuuDuoc, zaloUrl)` trong `js/booking.js` có 2 trạng thái: lưu được → "Còn một bước" (#61);
      rớt → dấu ! cam, "Chưa gửi được đơn đặt bàn", tiêu điểm vào nút "Gửi đơn qua Zalo", **form giữ
      nguyên chữ**. Chữ đổi bằng cách gắn lại `data-i18n` (khoá `modal.fail.*`) để nút EN dịch đúng
      trạng thái đang hiện.
      ⚠️ **Cửa sổ Zalo tự mở hay bị trình duyệt chặn**: `window.open` chạy sau 2 lần chờ máy chủ + 1 giây
      nên không còn tính là cú bấm của khách (Safari iPhone chặt nhất). Vì vậy hộp thoại luôn có nút
      `#modalZaloBtn` (thẻ `<a>` tới Zalo OA, link trơn — #60) — bộ nghe chung đếm nó 1 lần như mọi link Zalo.
-     4 trang dịp không có hộp thoại: `window.open` trả `null` (bị chặn) mà đơn rớt thì `alert` rồi
-     `location.href = zaloUrl`. Đừng bỏ độ trễ 1 giây "cho đỡ bị chặn": nó cho pixel kịp gửi trước khi
+     4 trang dịp không có hộp thoại: `window.open` trả `null` (bị chặn) thì `alert` rồi
+     `location.href = zaloUrl` (từ 17/12/2026 làm cả khi đơn đã lưu, #61). Đừng bỏ độ trễ 1 giây "cho đỡ bị chặn": nó cho pixel kịp gửi trước khi
      điện thoại nhảy sang app Zalo, còn nút bấm tay đã lo phần bị chặn.
      Đo 30/09 (Chrome 412px, webhook giả lập, `window.open` giả bị chặn): trang chủ đơn rớt → hộp thoại
      lỗi + nút Zalo có tin điền sẵn + form còn tên; đơn lưu được → như cũ, form xoá; trang dịp đơn rớt +
@@ -1610,6 +1612,31 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
    → Máy canh: **R25(f)** (trang Việt + js + dist), **R33(d)(h)** (trang nước ngoài, soi cả script), `kiem-do-luong-live.js` (nút + tab mở
      đúng link; nay chọn nút Zalo bằng cách dò đúng chỗ bấm được — trước bấm nhầm cụm nút nổi đang ẩn, trang dịp báo trượt oan).
 
+61. **Gửi form xong không báo "thành công" nữa, mà báo "Còn một bước: nhắn quán trên Zalo"** (17/12/2026 — sếp chốt theo ý nhân viên tư
+   vấn; web Xóm Lèo đổi cùng ngày). Trước đó khách đọc "thành công, quán xác nhận trong 15 phút" rồi ngồi chờ, trong khi bàn chưa ai xem:
+   quán cần khách nhắn để xem bàn, gửi định vị và nói chuyện thêm.
+   - **Câu chuẩn**: quán đã nhận thông tin nhưng bàn **chưa được xác nhận** → nhắn quán một câu **kèm số điện thoại vừa điền** (#60) →
+     trong giờ mở cửa (15:00–23:00), quán **trả lời** trong vòng 15 phút. Khách nhắn trước, quán trả lời sau.
+   - **Chỗ đang dùng câu này**: hộp thoại trang chủ (index.html + `js/booking.js` + `data/translations.js`, ba nơi phải cùng một câu), dòng
+     dưới tiêu đề form, 2 dòng cam kết, FAQ đặt bàn (chữ trên trang + JSON-LD), 4 trang dịp (`alert` + chữ quanh form), bản dịch 6 thứ
+     tiếng. Trang nước ngoài có tin WhatsApp điền sẵn nên lời dặn là "bấm Gửi trong WhatsApp".
+   - Dấu ✓ đổi thành bong bóng chat (JS điền, `.modal-icon` trong HTML để trống); tiêu điểm luôn ở nút nhắn quán.
+   - **4 trang dịp: đơn lưu được mà cửa sổ Zalo bị chặn cũng chuyển thẳng sang Zalo** (trước chỉ làm khi đơn rớt) — không thì khách được
+     bảo "nhắn quán" mà không có chỗ bấm.
+   - **Hộp thoại phải cuộn được**: `.modal` dùng `overflow-y: auto` + `.modal-content { margin: auto }`, ĐỪNG trả lại `align-items: center`
+     (hộp cao hơn màn hình là mất phần đầu, cuộn cũng không tới). Bản cũ ở 375×553 (iPhone SE còn thanh Safari) đã tràn 34px mỗi đầu;
+     lời mới dài hơn nên ban đầu mất cả tiêu đề lẫn nút Đóng. Nay bớt lề ở ≤480px. Đo bằng đơn giả, 7 thứ tiếng × 390×664 · 375×553 ·
+     360×640 · 1440×900: hiện trọn, nút chính 1 dòng. Sửa lời dài thêm thì đo lại.
+   - **Đã chốt KHÔNG làm, đừng đề xuất lại**: form tự báo "hết bàn" theo ngày · mời khách "cứ ghé thẳng". Sếp muốn khách nhắn để quán còn
+     nói chuyện với khách.
+   - Cố ý giữ nguyên: bài blog + llms.txt ("quán xác nhận qua Zalo trong khoảng 15 phút") · nút "Đặt bàn ngay" · thanh đáy "Phản hồi
+     15 phút" · câu chữ khi đơn CHƯA lưu được (#35).
+   - Sửa kèm: 3 ảnh bìa video TikTok trên 6 trang chủ nước ngoài bị vỡ vì `dich-trang.js` không đổi đường dẫn `data-poster` sang tuyệt đối
+     → thêm vào `TT_URL`. Thêm thuộc tính mang đường dẫn file mới thì nhớ khai vào đó.
+   → Máy canh: **R25(e)** (câu chữ 3 nơi + câu báo trang dịp + mọi chữ trên trang chủ, 4 trang dịp tiếng Việt và tiếng Anh: cấm "quán / Trạm xác nhận…",
+     "we confirm…"; người soát độc lập bắt được trang cầu hôn còn sót câu này) + `kiem-do-luong-live.js` mục "Đơn lưu được: bảo khách nhắn
+     quán, không báo xong việc". 5 thứ tiếng kia máy không soi nghĩa: dịch câu mới thì đọc lại bằng mắt.
+
 ## Trang tác giả — ĐÃ GỠ 21/10/2026 (cơ chế vẫn còn trong generator)
 ⚠️ **Sếp Tuấn bỏ tên người khỏi web (21/10/2026)** → không bài nào khai `author`, thư mục `tac-gia/` đã xoá,
 mọi bài ký "Đội ngũ Trạm Dừng Chill" + schema author = Restaurant. Phần dưới chỉ để hiểu code còn lại trong
@@ -1707,8 +1734,8 @@ Trước đó: nút EN đổi chữ giao diện bằng JS trên cùng URL ở 5 
   "донгов", "ดอง" dài hơn "đ" → tràn mép 14–25px) · ≤400px h1 hero 1,7rem (h1 dịch dài hơn → nút đặt bàn khuất màn đầu
   iPhone mini). Rà 21/10/2026: 24 trang dịp dịch × 5 máy, 0 tràn mép, 0 nút khuất (trừ iPhone SE đời 1 — bản Việt cũng khuất).
 - **Luật nội dung khác bản Việt** (sếp chốt 21/10/2026): trang nước ngoài dùng **WhatsApp cùng số 0989.765.070** thay Zalo
-  (link Zalo của quán — Zalo OA (#60) lẫn số cũ — tự đổi `wa.me/84989765070`; chữ "Zalo" người dịch đổi); quán **xác nhận bằng tin nhắn tiếng
-  Anh** trong 15 phút, trong giờ mở cửa; số gọi hiện `+84 989 765 070` + `tel:+84989765070`; tin nhắn WhatsApp gửi quán
+  (link Zalo của quán — Zalo OA (#60) lẫn số cũ — tự đổi `wa.me/84989765070`; chữ "Zalo" người dịch đổi); quán **trả lời bằng tiếng
+  Anh** trong 15 phút, trong giờ mở cửa (khách bấm Gửi trong WhatsApp trước, #61); số gọi hiện `+84 989 765 070` + `tel:+84989765070`; tin nhắn WhatsApp gửi quán
   luôn tiếng Anh (`LUON_TIENG_ANH` trong `scripts/ngon-ngu.js`); địa chỉ: tiếng Anh viết không dấu, thứ tiếng khác giữ
   nguyên tiếng Việt (đưa tài xế xem). Form đặt bàn nhận số quốc tế 8–15 chữ số; ghi chú gửi quán có tiền tố `[EN]`, `[ZH]`…
 - **Không dịch**: thực thể dùng chung `Restaurant/Organization/WebSite` trong JSON-LD (một `@id` duy nhất — bug #11) giữ

@@ -49,7 +49,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
 <link rel="preload" as="image" href="../assets/images/ban-tiec-trang-tri-hoang-hon-da-lat-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="../dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="../dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="../dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2?v=8687d71f">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-vietnamese.woff2?v=f70a6ae0">
@@ -141,7 +141,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             "name": "Cần báo trước bao lâu?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Báo trước 1 ngày qua Zalo 0989.765.070, hoặc ghi chú ngay khi đặt bàn. Trong giờ mở cửa (15:00–23:00), quán xác nhận lại qua Zalo trong vòng 15 phút."
+                "text": "Báo trước 1 ngày qua Zalo 0989.765.070, hoặc ghi chú ngay khi đặt bàn. Trong giờ mở cửa (15:00–23:00), quán trả lời qua Zalo trong vòng 15 phút."
             }
         },
         {
@@ -314,8 +314,8 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">02</div>
-                <h3>Trạm xác nhận qua Zalo</h3>
-                <p>Trong giờ mở cửa, chỉ trong vòng 15 phút Trạm gọi/nhắn xác nhận đặt bàn + tư vấn concept setup phù hợp</p>
+                <h3>Nhắn Trạm trên Zalo</h3>
+                <p>Gửi form xong, bạn nhắn Trạm một câu. Trong giờ mở cửa, Trạm trả lời trong vòng 15 phút để xác nhận bàn và tư vấn concept setup phù hợp</p>
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">03</div>
@@ -378,7 +378,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             <div class="dip-form-header">
                 <span class="section-tag">Đặt tiệc ngay</span>
                 <h2 class="section-title">Sẵn sàng làm sinh nhật<br><em>thật đặc biệt?</em></h2>
-                <p>Điền form bên dưới — Trạm xác nhận qua Zalo trong 15 phút (trong giờ mở cửa)</p>
+                <p>Điền form bên dưới, gửi xong bạn nhắn Trạm một câu trên Zalo để được xác nhận bàn</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -433,7 +433,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
                 <p class="form-dong-y">Bấm gửi là bạn đồng ý để Tiệm Nướng Trạm Dừng Chill dùng tên, số điện thoại và thông tin đặt bàn để giữ chỗ và liên hệ xác nhận. <a href="/chinh-sach-du-lieu/">Xem chính sách dữ liệu</a>.</p>
                 <ul class="form-trust">
                     <li>✓ Miễn phí trang trí tiệc (hoa / bảng chúc mừng)</li>
-                    <li>✓ Xác nhận qua Zalo trong 15 phút (giờ mở cửa)</li>
+                    <li>✓ Nhắn Zalo, quán trả lời trong 15 phút (giờ mở cửa)</li>
                     <li>✓ Miễn phí đặt bàn</li>
                 </ul>
             </form>
@@ -456,7 +456,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
                 </details>
                 <details class="faq-item">
                     <summary><h3>Cần báo trước bao lâu?</h3></summary>
-                    <p>Báo trước 1 ngày qua Zalo 0989.765.070, hoặc ghi chú ngay khi đặt bàn. Trong giờ mở cửa (15:00–23:00), quán xác nhận lại qua Zalo trong vòng 15 phút.</p>
+                    <p>Báo trước 1 ngày qua Zalo 0989.765.070, hoặc ghi chú ngay khi đặt bàn. Trong giờ mở cửa (15:00–23:00), quán trả lời qua Zalo trong vòng 15 phút.</p>
                 </details>
                 <details class="faq-item">
                     <summary><h3>Đặt tiệc sinh nhật cho nhóm bao nhiêu người?</h3></summary>
@@ -637,8 +637,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://zalo.me/4465991983952548662';
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('Đặt tiệc thành công! Trạm sẽ liên hệ qua Zalo trong 15 phút (trong giờ mở cửa). Muốn nhanh hơn, bạn nhắn Zalo của quán một câu kèm số điện thoại vừa điền nhé 🎂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('Còn một bước: nhắn quán trên Zalo. Quán đã nhận thông tin nhưng bàn chưa được xác nhận. Bạn nhắn quán một câu kèm số điện thoại vừa điền để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('Chưa lưu được đơn — Trạm vừa mở Zalo sẵn, bạn nhắn giúp tên, số điện thoại, ngày, giờ và số khách để Trạm giữ bàn nhé. Hoặc gọi 0989.765.070.');
     } else {

@@ -80,7 +80,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/tau-lua-da-lat-duoi-lan-can-quan-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -218,7 +218,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-ja.js?v=14375249"></script>
+<script defer src="/dist/chu-ja.js?v=4cdfc2d6"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -522,7 +522,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
                 <ul class="form-trust">
                     <li>✓ 予約無料</li>
                     <li>✓ 列車がいちばんよく見える席を選べる — 線路すぐそばの端の席</li>
-                    <li>✓ 営業時間内なら15分以内にWhatsAppまたはSMSで英語にて確認</li>
+                    <li>✓ WhatsAppでメッセージをいただければ、営業時間内なら15分以内に英語で返信します</li>
                 </ul>
             </form>
         </div>
@@ -720,8 +720,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('送信が完了しました！営業時間内であれば、15分以内にWhatsAppまたはSMSで英語にてご連絡します 🚂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('あと一歩です：WhatsAppでメッセージをお送りください。ご入力内容は届いていますが、お席はまだ確定していません。WhatsAppで送信ボタンを押してください（メッセージは入力済みです）。スタッフがお席を確認し、お店の位置情報をお送りします。');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('ご予約をまだ保存できていません。WhatsAppを開きましたので、メッセージの送信ボタンを押してください。またはお電話（+84 989 765 070）ください。');
     } else {

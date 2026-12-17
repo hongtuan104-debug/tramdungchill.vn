@@ -80,7 +80,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/tau-lua-da-lat-duoi-lan-can-quan-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -218,7 +218,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-zh.js?v=174efd47"></script>
+<script defer src="/dist/chu-zh.js?v=4affaa20"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -522,7 +522,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
                 <ul class="form-trust">
                     <li>✓ 免费订座</li>
                     <li>✓ 挑选看火车最清楚的位置——紧挨铁轨的边缘座位</li>
-                    <li>✓ 营业时间内，15 分钟内用英文通过 WhatsApp 或短信确认</li>
+                    <li>✓ 发 WhatsApp 给我们，营业时间内 15 分钟内用英文回复</li>
                 </ul>
             </form>
         </div>
@@ -720,8 +720,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('信息已成功发送！营业时间内，我们会在 15 分钟内用英文通过 WhatsApp 或短信与您联系 🚂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('还差一步：请在 WhatsApp 上给我们发消息。我们已收到您的信息，但座位尚未确认。请在 WhatsApp 中点击发送（消息已预先填好），工作人员会为您查看座位，并把餐厅定位发给您。');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('订单暂未保存成功——我们已为您打开 WhatsApp，请点击发送这条消息。也可以致电 +84 989 765 070。');
     } else {

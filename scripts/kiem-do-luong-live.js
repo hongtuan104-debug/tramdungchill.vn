@@ -278,6 +278,7 @@ async function chayLuot(goc, trang, kb) {
             hopThoai = await danhGia(`(() => { const m = document.getElementById('successModal'); if (!m) return null;
                 const z = document.getElementById('modalZaloBtn');
                 return { hien: m.classList.contains('active'), loi: m.classList.contains('modal--loi'),
+                    chu: m.innerText.replace(/\\s+/g, ' '), tieuDiem: document.activeElement === z,
                     nutZalo: !!z && z.href === ${JSON.stringify(LINK_ZALO)},
                     conTen: document.querySelector('#bookingForm [name="name"]').value !== '' }; })()`);
         }
@@ -352,16 +353,20 @@ function cham(trang, kb, kq) {
 
     /* Đơn rớt KHÔNG được báo thành công (30/09/2026, CLAUDE.md #35). Công cụ giả lập Zalo bị chặn nên:
        trang chủ phải hiện hộp thoại lỗi có nút Zalo bấm tay + giữ chữ trong form; trang dịp phải chuyển
-       thẳng sang zalo.me. Đơn trùng (deduped) vẫn là đơn đã lưu → hộp thoại thành công. */
+       thẳng sang zalo.me. Đơn trùng (deduped) vẫn là đơn đã lưu → hộp thoại "Còn một bước".
+       17/12/2026 (CLAUDE.md #61): đơn lưu được cũng phải đưa khách sang nhắn quán — trang dịp chuyển sang Zalo khi cửa sổ
+       bị chặn, hộp thoại trang chủ nói rõ bàn chưa được xác nhận, không chữ "thành công", tiêu điểm nằm ở nút Zalo. */
     const rot = kb === "sheetLoi" || kb === "chet";
     if (laDip) {
         const n = kq.sangZalo.filter((u) => u === LINK_ZALO).length;
-        them("Đơn rớt + Zalo bị chặn → chuyển thẳng sang Zalo", n === (rot ? 1 : 0), n + " lần chuyển sang zalo.me (cần " + (rot ? 1 : 0) + ")");
+        them("Zalo bị chặn → chuyển thẳng sang Zalo", n === 1, n + " lần chuyển sang zalo.me (cần 1)");
     } else {
         const h = kq.hopThoai;
         const okH = !!h && h.hien && h.loi === rot && h.nutZalo && h.conTen === rot && kq.sangZalo.length === 0;
+        if (!rot) them("Đơn lưu được: bảo khách nhắn quán, không báo xong việc", !!h && /nhắn quán trên Zalo/i.test(h.chu) && /chưa được xác nhận/i.test(h.chu) && !/thành công/i.test(h.chu) && h.tieuDiem,
+            h ? "“" + h.chu.slice(0, 60) + "…” · tiêu điểm " + (h.tieuDiem ? "ở nút Zalo" : "KHÔNG ở nút Zalo") : "không thấy hộp thoại");
         them("Hộp thoại đúng kết quả (" + (rot ? "đơn rớt" : "đơn đã lưu") + ")", okH,
-            h ? (h.loi ? "hộp thoại LỖI" : "hộp thoại thành công") + " · nút Zalo " + (h.nutZalo ? "mở đúng Zalo OA" : "SAI LINK / THIẾU") +
+            h ? (h.loi ? "hộp thoại LỖI" : "hộp thoại đã nhận đơn") + " · nút Zalo " + (h.nutZalo ? "mở đúng Zalo OA" : "SAI LINK / THIẾU") +
                 " · form " + (h.conTen ? "giữ chữ" : "đã xoá") : "không thấy hộp thoại");
     }
 

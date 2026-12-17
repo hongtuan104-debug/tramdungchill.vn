@@ -64,7 +64,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/cap-doi-bien-cau-hon-da-lat-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -194,7 +194,7 @@ fbq('track','ViewContent',{content_name:'Cau hon hen ho',content_category:'landi
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-ko.js?v=72bd021f"></script>
+<script defer src="/dist/chu-ko.js?v=a226caca"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -381,7 +381,7 @@ fbq('track','ViewContent',{content_name:'Cau hon hen ho',content_category:'landi
             <div class="dip-form-header">
                 <span class="section-tag">지금 예약하기</span>
                 <h2 class="section-title"><em>특별한 순간</em>을 맞을<br>준비가 되셨나요?</h2>
-                <p>아래 양식을 작성해 주세요 — 저희가 확인 연락을 드리고 철저히 비밀을 지켜 드려요</p>
+                <p>아래 양식을 작성해 보내신 뒤, 예약 확정을 위해 WhatsApp으로 메시지를 보내 주세요 — 저희가 철저히 비밀로 지켜 드려요</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -441,7 +441,7 @@ fbq('track','ViewContent',{content_name:'Cau hon hen ho',content_category:'landi
                 <ul class="form-trust">
                     <li>✓ 로맨틱 장식 무료 (레터 보드 / 테이블 장식)</li>
                     <li>✓ 철저한 비밀 유지 — 상대방에게 미리 알리지 않아요</li>
-                    <li>✓ 영업시간 내 15분 안에 WhatsApp 또는 SMS로 영어 확인</li>
+                    <li>✓ WhatsApp으로 메시지를 보내 주시면 영업시간 내 15분 안에 영어로 답장해 드려요</li>
                 </ul>
             </form>
         </div>
@@ -635,8 +635,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('예약 정보가 전송되었어요! 영업시간 내에는 15분 안에 WhatsApp 또는 SMS로 영어 확인 메시지를 보내 드려요 💍');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('한 단계 남았어요: WhatsApp으로 메시지를 보내 주세요. 보내 주신 정보는 받았지만, 테이블은 아직 확정되지 않았어요. WhatsApp에서 전송을 눌러 주시면(메시지가 미리 작성되어 있어요) 직원이 테이블을 확인하고 식당 위치를 보내 드려요.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('아직 예약이 저장되지 않았어요 — WhatsApp을 열어 두었으니 메시지 전송 버튼을 눌러 주세요. 또는 +84 989 765 070으로 전화 주세요.');
     } else {

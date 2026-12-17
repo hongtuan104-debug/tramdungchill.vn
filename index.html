@@ -111,8 +111,8 @@
     <!-- Full CSS — async load (non-render-blocking) -->
     <!-- Chặn transition tới khi CSS đầy đủ áp xong: xem CLAUDE.md bug #21 -->
     <style id="chan-transition">:root:not(.tdc-css) *,:root:not(.tdc-css) *::before,:root:not(.tdc-css) *::after{transition:none!important}</style>
-    <link rel="stylesheet" href="dist/style.min.css?v=94da4078" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
-    <noscript><link rel="stylesheet" href="dist/style.min.css?v=94da4078"></noscript>
+    <link rel="stylesheet" href="dist/style.min.css?v=2ed85e70" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
+    <noscript><link rel="stylesheet" href="dist/style.min.css?v=2ed85e70"></noscript>
     <!-- Preload phông tiêu đề H1. Trước 29/08/2026 bốn thẻ này nằm TRONG
          <noscript> nên với mọi khách có JS chúng không chạy: phông chỉ được
          phát hiện sau khi style.min.css (tải async) về, nên đổi phông xảy ra
@@ -341,7 +341,7 @@
             "name": "Đặt bàn trước bằng cách nào?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Đặt qua form ngay trên trang này, hoặc gọi và nhắn Zalo số 0989.765.070. Trong giờ mở cửa (15:00–23:00), quán xác nhận lại qua Zalo trong vòng 15 phút; đặt ngoài giờ thì quán xác nhận khi mở cửa. Nên đặt trước để chọn được bàn view hoàng hôn hoặc view nhà lồng lên đèn."
+                "text": "Đặt qua form ngay trên trang này rồi nhắn quán một câu trên Zalo để được xác nhận bàn, hoặc gọi và nhắn Zalo số 0989.765.070. Trong giờ mở cửa (15:00–23:00), quán trả lời trong vòng 15 phút; nhắn ngoài giờ thì quán trả lời khi mở cửa. Nên đặt trước để chọn được bàn view hoàng hôn hoặc view nhà lồng lên đèn."
             }
         },
         {
@@ -1192,7 +1192,7 @@
                     <div class="booking-features">
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
-                            <span data-i18n="booking.feat1">Xác nhận qua Zalo trong 15 phút (giờ mở cửa)</span>
+                            <span data-i18n="booking.feat1">Nhắn Zalo, quán trả lời trong 15 phút (giờ mở cửa)</span>
                         </div>
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
@@ -1226,7 +1226,7 @@
                 <div class="booking-form-wrapper">
                     <form class="booking-form" id="bookingForm" data-clarity-mask="True">
                         <h3 data-i18n="booking.form.title">Đặt bàn online</h3>
-                        <p class="form-subtitle" data-i18n="booking.form.subtitle">Điền thông tin bên dưới, chúng tôi sẽ xác nhận qua Zalo</p>
+                        <p class="form-subtitle" data-i18n="booking.form.subtitle">Điền thông tin bên dưới, gửi xong bạn nhắn quán một câu trên Zalo để được xác nhận bàn</p>
                         <p class="form-urgency" data-i18n="booking.form.urgency">⚠️ Cuối tuần quán thường kín bàn từ 16h. Đặt sớm để chọn được chỗ view đẹp nhất.</p>
                         <a href="https://zalo.me/4465991983952548662" id="zaloQuickBook" class="booking-zalo-quick" target="_blank" rel="noopener">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
@@ -1311,7 +1311,7 @@
                         <p class="form-dong-y" data-i18n="booking.form.consent">Bấm gửi là bạn đồng ý để Tiệm Nướng Trạm Dừng Chill dùng tên, số điện thoại và thông tin đặt bàn để giữ chỗ và liên hệ xác nhận. <a href="/chinh-sach-du-lieu/">Xem chính sách dữ liệu</a>.</p>
                         <ul class="form-trust">
                             <li data-i18n="booking.form.trust1">✓ Miễn phí đặt bàn</li>
-                            <li data-i18n="booking.form.trust2">✓ Xác nhận qua Zalo trong 15 phút (giờ mở cửa)</li>
+                            <li data-i18n="booking.form.trust2">✓ Nhắn Zalo, quán trả lời trong 15 phút (giờ mở cửa)</li>
                             <li data-i18n="booking.form.trust3">✓ Setup sinh nhật / kỷ niệm miễn phí</li>
                         </ul>
                     </form>
@@ -1496,7 +1496,7 @@
 
                 <details class="faq-item">
                     <summary><h3 data-i18n="faq.q4">Đặt bàn trước bằng cách nào?</h3></summary>
-                    <p data-i18n="faq.a4">Đặt qua form ngay trên trang này, hoặc gọi và nhắn Zalo số 0989.765.070. Trong giờ mở cửa (15:00–23:00), quán xác nhận lại qua Zalo trong vòng 15 phút; đặt ngoài giờ thì quán xác nhận khi mở cửa. Nên đặt trước để chọn được bàn view hoàng hôn hoặc view nhà lồng lên đèn.</p>
+                    <p data-i18n="faq.a4">Đặt qua form ngay trên trang này rồi nhắn quán một câu trên Zalo để được xác nhận bàn, hoặc gọi và nhắn Zalo số 0989.765.070. Trong giờ mở cửa (15:00–23:00), quán trả lời trong vòng 15 phút; nhắn ngoài giờ thì quán trả lời khi mở cửa. Nên đặt trước để chọn được bàn view hoàng hôn hoặc view nhà lồng lên đèn.</p>
                 </details>
 
                 <details class="faq-item">
@@ -1722,9 +1722,10 @@
     <!-- Success Modal -->
     <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" aria-describedby="successModalDesc">
         <div class="modal-content">
-            <div class="modal-icon" aria-hidden="true">&#10003;</div>
-            <h3 id="successModalTitle" data-i18n="modal.title">Đã gửi thông tin thành công!</h3>
-            <p id="successModalDesc" data-i18n="modal.desc">Quán đã nhận thông tin đặt bàn. <strong>Nhắn quán một câu trong Zalo kèm số điện thoại vừa điền</strong> để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.</p>
+            <!-- Biểu tượng do JS điền: bong bóng chat khi đơn đã lưu, dấu ! khi đơn rớt (moHopThoaiDatBan trong js/booking.js) -->
+            <div class="modal-icon" aria-hidden="true"></div>
+            <h3 id="successModalTitle" data-i18n="modal.title">Còn một bước: nhắn quán trên Zalo</h3>
+            <p id="successModalDesc" data-i18n="modal.desc">Quán đã nhận thông tin nhưng bàn <strong>chưa được xác nhận</strong>. Bạn bấm nút bên dưới, nhắn quán một câu <strong>kèm số điện thoại vừa điền</strong> để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé. Trong giờ mở cửa (15:00–23:00), quán trả lời trong vòng 15 phút.</p>
             <p class="modal-phone">Hotline: <a href="tel:0989765070">0989.765.070</a></p>
             <!-- Chữ của nút do JS điền (bản dịch modal.zalo / modal.fail.zalo — xem moHopThoaiDatBan
                  trong js/booking.js). Hộp thoại chỉ hiện khi có JS; chữ viết sẵn ở đây sẽ lọt vào dấu vân
@@ -1737,11 +1738,11 @@
     <!-- Data Files -->
     <script defer src="data/site-config.js?v=bb8bc302"></script>
     <script defer src="data/menu-data.js?v=2c9d0aca"></script>
-    <script defer src="data/translations.js?v=09b7ce48"></script>
+    <script defer src="data/translations.js?v=046ddd98"></script>
 
     <!-- Bundled & Minified JS -->
     <script defer src="dist/common.min.js?v=80676df8"></script>
-    <script defer src="dist/index.min.js?v=d79cb211"></script>
+    <script defer src="dist/index.min.js?v=6e9d2d49"></script>
 
     <!-- Google Analytics (GA4) + Google Ads Conversion Tracking -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VFBZDY6CD" type="text/plain" data-tdc-lazy></script>
