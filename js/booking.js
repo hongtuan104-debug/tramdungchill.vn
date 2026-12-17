@@ -452,6 +452,11 @@ function initBookingForm() {
    Nút đó là <a href> trỏ zalo.me nên bộ nghe chung ở utils.js đếm nó là click_zalo /
    Contact, đúng một lần như mọi nút Zalo khác.
 
+   Đơn lưu được cũng KHÔNG báo "thành công" nữa (17/12/2026, CLAUDE.md #61 — sếp chốt theo ý nhân viên
+   tư vấn): khách đọc "thành công, quán xác nhận trong 15 phút" là ngồi chờ, trong khi quán cần khách nhắn
+   để xem bàn và gửi định vị. Nên hộp thoại là "Còn một bước", dấu ✓ đổi thành bong bóng chat, và tiêu
+   điểm luôn nằm ở nút nhắn quán.
+
    Chữ đổi bằng cách gắn lại data-i18n rồi lấy bản dịch: đổi ngôn ngữ khi hộp thoại đang
    mở thì applyTranslations() dịch đúng trạng thái đang hiện (bug #0). */
 function moHopThoaiDatBan(daLuu, zaloUrl) {
@@ -459,9 +464,9 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
     if (!modal) return;
 
     const CHU = daLuu ? {
-        'successModalTitle': ['modal.title', 'Đã gửi thông tin thành công!'],
-        'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin đặt bàn. <strong>Nhắn quán một câu trong Zalo kèm số điện thoại vừa điền</strong> để quán xác nhận nhanh hơn. Trong giờ mở cửa (15:00–23:00), chúng tôi xác nhận trong vòng 15 phút.'],
-        'modalZaloBtn': ['modal.zalo', 'Mở Zalo gửi tin']
+        'successModalTitle': ['modal.title', 'Còn một bước: nhắn quán trên Zalo'],
+        'successModalDesc': ['modal.desc', 'Quán đã nhận thông tin nhưng bàn <strong>chưa được xác nhận</strong>. Bạn bấm nút bên dưới, nhắn quán một câu <strong>kèm số điện thoại vừa điền</strong> để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé. Trong giờ mở cửa (15:00–23:00), quán trả lời trong vòng 15 phút.'],
+        'modalZaloBtn': ['modal.zalo', 'Nhắn Zalo cho quán']
     } : {
         'successModalTitle': ['modal.fail.title', 'Chưa gửi được đơn đặt bàn'],
         'successModalDesc': ['modal.fail.desc', 'Hệ thống lưu đơn đang lỗi nên quán <strong>chưa nhận được</strong> đơn của bạn. Bấm nút bên dưới để mở Zalo của quán, rồi nhắn giúp quán tên, số điện thoại, ngày, giờ và số khách để quán giữ bàn, hoặc gọi hotline.'],
@@ -476,22 +481,23 @@ function moHopThoaiDatBan(daLuu, zaloUrl) {
 
     modal.classList.toggle('modal--loi', !daLuu);
     const icon = modal.querySelector('.modal-icon');
-    if (icon) icon.textContent = daLuu ? '✓' : '!';
+    if (icon) icon.innerHTML = daLuu
+        ? '<svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>'
+        : '!';
 
     const zaloBtn = document.getElementById('modalZaloBtn');
     if (zaloBtn) zaloBtn.href = zaloUrl;
 
     modal.classList.add('active');
     // Đưa tiêu điểm vào hộp thoại: khách dùng bàn phím / trình đọc màn hình nghe ngay kết
-    // quả. Đơn rớt thì tiêu điểm vào nút Zalo — đó là việc khách cần làm tiếp.
+    // quả. Tiêu điểm vào nút Zalo ở cả hai trạng thái — đó là việc khách cần làm tiếp.
     // Nút thừa hưởng visibility:hidden của modal (transition 0,3s) nên thử lại vài nhịp
     // 50ms tới khi focus() ăn.
-    const dich = daLuu ? document.getElementById('closeModalBtn') : zaloBtn;
     let lanThu = 0;
     (function thu() {
-        if (!dich) return;
-        dich.focus();
-        if (document.activeElement !== dich && ++lanThu < 10) setTimeout(thu, 50);
+        if (!zaloBtn) return;
+        zaloBtn.focus();
+        if (document.activeElement !== zaloBtn && ++lanThu < 10) setTimeout(thu, 50);
     })();
 }
 

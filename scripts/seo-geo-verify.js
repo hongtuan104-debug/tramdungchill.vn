@@ -2590,19 +2590,47 @@ const CAU_AEO = (() => {
     /* (e) đơn rớt KHÔNG được báo "thành công" (30/09/2026). Trang chủ từng hiện "Đã gửi thông
        tin thành công!" cả khi app lẫn Apps Script đều hỏng, rồi xoá form. Cửa sổ Zalo tự mở
        chạy sau lúc chờ máy chủ nên trình duyệt hay chặn → phải có nút Zalo khách tự bấm.
-       Trang dịp: cửa sổ bị chặn mà đơn rớt thì chuyển thẳng sang Zalo trong tab đang mở. */
+       Trang dịp: cửa sổ bị chặn thì chuyển thẳng sang Zalo trong tab đang mở (đơn rớt lẫn đơn lưu được).
+
+       17/12/2026 (CLAUDE.md #61, sếp chốt theo ý nhân viên tư vấn): đơn LƯU ĐƯỢC cũng không được báo "thành công" hay hứa
+       "quán xác nhận trong 15 phút" — khách đọc xong là ngồi chờ, trong khi bàn chưa được xác nhận và quán cần khách
+       nhắn để xem bàn + gửi định vị. Soi đủ 3 nơi giữ câu này: chữ dự phòng trong booking.js · translations.js (vi + en) ·
+       câu báo của 4 trang dịp. */
     {
         const bk = boChuThich(fs.readFileSync(path.join(ROOT, "js", "booking.js"), "utf8"));
         if (!/moHopThoaiDatBan\(daLuuDuoc,/.test(bk)) pham.push("js/booking.js: hộp thoại sau khi gửi không còn phân biệt đơn lưu được / đơn rớt");
         if (/form\.reset\(\)/.test(bk) && !/if \(daLuuDuoc\) form\.reset\(\)/.test(bk)) pham.push("js/booking.js: xoá form cả khi đơn rớt — khách mất chữ đã gõ");
         const idx = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
         if (!/<a [^>]*id="modalZaloBtn"[^>]*href="https:\/\/zalo\.me\//.test(idx)) pham.push("index.html: hộp thoại đặt bàn thiếu nút Zalo bấm tay (#modalZaloBtn)");
+        // câu khách đọc khi đơn đã lưu: phải bảo NHẮN QUÁN + nói rõ chưa xác nhận, cấm "thành công" / hẹn giờ quán tự xác nhận
+        const BAO_XONG = /thành công|(?:xác nhận|liên hệ)[^.!?]{0,40}15 phút|successful|we confirm within/i;
+        const soiCau = (noi, tieuDe, than) => {
+            if (BAO_XONG.test(tieuDe + " " + than)) pham.push(noi + ": đơn vừa lưu mà đã báo như xong việc — khách ngồi chờ, không nhắn quán");
+            else if (!/nhắn quán|message us/i.test(tieuDe)) pham.push(noi + ": tiêu đề sau khi gửi đơn không bảo khách nhắn quán");
+            else if (!/chưa (?:được xác nhận|chốt bàn)|not confirmed yet/i.test(than)) pham.push(noi + ": không nói rõ bàn chưa được xác nhận");
+        };
+        {
+            const lay = (k) => (bk.match(new RegExp("'" + k.replace(".", "\\.") + "', '((?:[^'\\\\]|\\\\.)*)'")) || [])[1] || "";
+            soiCau("js/booking.js", lay("modal.title"), lay("modal.desc"));
+            const ctx = {};
+            require("vm").runInNewContext(fs.readFileSync(path.join(ROOT, "data", "translations.js"), "utf8") + ";this.T = TRANSLATIONS;", ctx);
+            for (const l of ["vi", "en"]) soiCau("data/translations.js (" + l + ")", ctx.T[l]["modal.title"], ctx.T[l]["modal.desc"]);
+            // chữ dự phòng trong JS ≠ translations.js là hai thứ tiếng Việt khác nhau tuỳ file nào tải xong trước (bug #0)
+            for (const k of ["modal.title", "modal.desc", "modal.zalo"]) {
+                if (lay(k) !== ctx.T.vi[k]) pham.push("js/booking.js: chữ dự phòng " + k + " khác data/translations.js");
+            }
+        }
         for (const f of fs.readdirSync(path.join(ROOT, "dip")).filter(f => f.endsWith(".html"))) {
             const s = boChuThich(fs.readFileSync(path.join(ROOT, "dip", f), "utf8"));
             if (!/window\.open\(/.test(s)) continue;
             if (!/var cuaSoZalo = window\.open\(/.test(s) || !/location\.href = zaloUrl/.test(s)) {
                 pham.push("dip/" + f + ": Zalo bị chặn mà đơn rớt thì khách không còn đường tới quán");
             }
+            const nhanh = (s.match(/if \(luuOk\) \{\s*alert\('((?:[^'\\]|\\.)*)'\);([\s\S]*?)\} else if \(cuaSoZalo\)/) || []);
+            if (!nhanh[1]) { pham.push("dip/" + f + ": không đọc được câu báo khi đơn đã lưu"); continue; }
+            const i = nhanh[1].indexOf(". ");
+            soiCau("dip/" + f, nhanh[1].slice(0, i), nhanh[1].slice(i + 1));
+            if (!/if \(!cuaSoZalo\) location\.href = zaloUrl;/.test(nhanh[2])) pham.push("dip/" + f + ": bảo khách nhắn Zalo mà cửa sổ Zalo bị chặn thì không mở lại giúp khách");
         }
     }
 

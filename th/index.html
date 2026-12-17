@@ -112,8 +112,8 @@
     <!-- Full CSS — async load (non-render-blocking) -->
     <!-- Chặn transition tới khi CSS đầy đủ áp xong: xem CLAUDE.md bug #21 -->
     <style id="chan-transition">:root:not(.tdc-css) *,:root:not(.tdc-css) *::before,:root:not(.tdc-css) *::after{transition:none!important}</style>
-    <link rel="stylesheet" href="/dist/style.min.css?v=94da4078" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
-    <noscript><link rel="stylesheet" href="/dist/style.min.css?v=94da4078"></noscript>
+    <link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
+    <noscript><link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70"></noscript>
     <!-- Preload phông tiêu đề H1. Trước 29/08/2026 bốn thẻ này nằm TRONG
          <noscript> nên với mọi khách có JS chúng không chạy: phông chỉ được
          phát hiện sau khi style.min.css (tải async) về, nên đổi phông xảy ra
@@ -444,7 +444,7 @@
       "name": "จองโต๊ะล่วงหน้าได้อย่างไร?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "จองผ่านฟอร์มในหน้านี้ หรือโทร / ส่งข้อความ WhatsApp มาที่ +84 989 765 070 ในเวลาเปิดทำการ (15:00–23:00) ร้านจะยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที ถ้าจองนอกเวลาทำการ ร้านจะยืนยันเมื่อเปิดร้าน ควรจองล่วงหน้าเพื่อได้โต๊ะวิวพระอาทิตย์ตกหรือวิวโรงเรือนเปิดไฟ"
+        "text": "จองผ่านฟอร์มในหน้านี้ แล้วส่งข้อความหาเราทาง WhatsApp เพื่อให้เรายืนยันโต๊ะ หรือโทร / ส่งข้อความ WhatsApp มาที่ +84 989 765 070 ในเวลาเปิดทำการ (15:00–23:00) ร้านจะตอบกลับเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที ถ้าส่งข้อความนอกเวลาทำการ ร้านจะตอบกลับเมื่อเปิดร้าน ควรจองล่วงหน้าเพื่อได้โต๊ะวิวพระอาทิตย์ตกหรือวิวโรงเรือนเปิดไฟ"
       }
     },
     {
@@ -1106,7 +1106,7 @@
             <div class="tiktok-grid">
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7429190725545266440" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-1.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-1.jpg">
                             <source data-src="/assets/images/tiktok-video-1.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1117,7 +1117,7 @@
                 </div>
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7494528056607001874" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-2.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-2.jpg">
                             <source data-src="/assets/images/tiktok-video-2.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1128,7 +1128,7 @@
                 </div>
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7390640304757476628" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-3.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-3.jpg">
                             <source data-src="/assets/images/tiktok-video-3.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1293,7 +1293,7 @@
                     <div class="booking-features">
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
-                            <span>ยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ)</span>
+                            <span>ส่งข้อความหาเราทาง WhatsApp เราตอบกลับเป็นภาษาอังกฤษภายใน 15 นาที (ในเวลาเปิดทำการ)</span>
                         </div>
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
@@ -1327,7 +1327,7 @@
                 <div class="booking-form-wrapper">
                     <form class="booking-form" id="bookingForm" data-clarity-mask="True">
                         <h3>จองโต๊ะออนไลน์</h3>
-                        <p class="form-subtitle">กรอกข้อมูลด้านล่าง แล้วเราจะยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS</p>
+                        <p class="form-subtitle">กรอกข้อมูลด้านล่าง เมื่อส่งแล้วกรุณาส่งข้อความหาเราทาง WhatsApp เพื่อให้เรายืนยันโต๊ะ</p>
                         <p class="form-urgency">⚠️ สุดสัปดาห์โต๊ะมักเต็มตั้งแต่ 16:00 จองเร็วเพื่อเลือกที่นั่งวิวสวยที่สุด</p>
                         <a href="https://wa.me/84989765070" id="zaloQuickBook" class="booking-zalo-quick" target="_blank" rel="noopener">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
@@ -1412,7 +1412,7 @@
                         <p class="form-dong-y">การกดส่งถือว่าคุณยินยอมให้ Tiệm Nướng Trạm Dừng Chill ใช้ชื่อ หมายเลขโทรศัพท์ และข้อมูลการจองเพื่อจองโต๊ะไว้ให้และติดต่อยืนยัน <a href="/th/chinh-sach-du-lieu/">ดูนโยบายข้อมูล</a></p>
                         <ul class="form-trust">
                             <li>✓ จองโต๊ะฟรี</li>
-                            <li>✓ ยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
+                            <li>✓ ส่งข้อความหาเราทาง WhatsApp เราตอบกลับเป็นภาษาอังกฤษภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
                             <li>✓ ตกแต่งโต๊ะวันเกิด / วันครบรอบฟรี</li>
                         </ul>
                     </form>
@@ -1597,7 +1597,7 @@
 
                 <details class="faq-item">
                     <summary><h3>จองโต๊ะล่วงหน้าได้อย่างไร?</h3></summary>
-                    <p>จองผ่านฟอร์มในหน้านี้ หรือโทร / ส่งข้อความ WhatsApp มาที่ +84 989 765 070 ในเวลาเปิดทำการ (15:00–23:00) ร้านจะยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที ถ้าจองนอกเวลาทำการ ร้านจะยืนยันเมื่อเปิดร้าน ควรจองล่วงหน้าเพื่อได้โต๊ะวิวพระอาทิตย์ตกหรือวิวโรงเรือนเปิดไฟ</p>
+                    <p>จองผ่านฟอร์มในหน้านี้ แล้วส่งข้อความหาเราทาง WhatsApp เพื่อให้เรายืนยันโต๊ะ หรือโทร / ส่งข้อความ WhatsApp มาที่ +84 989 765 070 ในเวลาเปิดทำการ (15:00–23:00) ร้านจะตอบกลับเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที ถ้าส่งข้อความนอกเวลาทำการ ร้านจะตอบกลับเมื่อเปิดร้าน ควรจองล่วงหน้าเพื่อได้โต๊ะวิวพระอาทิตย์ตกหรือวิวโรงเรือนเปิดไฟ</p>
                 </details>
 
                 <details class="faq-item">
@@ -1823,14 +1823,15 @@
     <!-- Success Modal -->
     <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" aria-describedby="successModalDesc">
         <div class="modal-content">
-            <div class="modal-icon" aria-hidden="true">&#10003;</div>
-            <h3 id="successModalTitle" data-i18n="modal.title">ส่งข้อมูลเรียบร้อยแล้ว!</h3>
-            <p id="successModalDesc" data-i18n="modal.desc">กรุณา <strong>กดส่งใน WhatsApp</strong> เพื่อจองโต๊ะให้เสร็จสมบูรณ์ ในเวลาเปิดทำการ (15:00–23:00) เราจะยืนยันเป็นภาษาอังกฤษภายใน 15 นาที</p>
+            <!-- Biểu tượng do JS điền: bong bóng chat khi đơn đã lưu, dấu ! khi đơn rớt (moHopThoaiDatBan trong js/booking.js) -->
+            <div class="modal-icon" aria-hidden="true"></div>
+            <h3 id="successModalTitle" data-i18n="modal.title">เหลืออีกขั้นตอนเดียว: ส่งข้อความหาเราทาง WhatsApp</h3>
+            <p id="successModalDesc" data-i18n="modal.desc">เราได้รับข้อมูลของคุณแล้ว แต่<strong>ยังไม่ได้ยืนยันโต๊ะ</strong> กรุณาแตะปุ่มด้านล่าง แล้ว<strong>กดส่งใน WhatsApp</strong> (มีข้อความกรอกไว้ให้แล้ว) เพื่อให้พนักงานเช็กโต๊ะและส่งตำแหน่งร้านให้คุณ ในเวลาเปิดทำการ (15:00–23:00) เราจะตอบกลับเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที</p>
             <p class="modal-phone">สายด่วน: <a href="tel:+84989765070">+84 989 765 070</a></p>
             <!-- Chữ của nút do JS điền (bản dịch modal.zalo / modal.fail.zalo — xem moHopThoaiDatBan
                  trong js/booking.js). Hộp thoại chỉ hiện khi có JS; chữ viết sẵn ở đây sẽ lọt vào dấu vân
                  nội dung và trang chủ bị đóng dấu "Cập nhật" oan (CLAUDE.md #47). -->
-            <a class="btn btn-golden modal-zalo" id="modalZaloBtn" href="https://wa.me/84989765070" target="_blank" rel="noopener noreferrer" data-i18n="modal.zalo">เปิด WhatsApp</a>
+            <a class="btn btn-golden modal-zalo" id="modalZaloBtn" href="https://wa.me/84989765070" target="_blank" rel="noopener noreferrer" data-i18n="modal.zalo">ส่งข้อความทาง WhatsApp</a>
             <button class="modal-dong" id="closeModalBtn">ปิด</button>
         </div>
     </div>
@@ -1838,11 +1839,11 @@
     <!-- Data Files -->
     <script defer src="/data/site-config.js?v=bb8bc302"></script>
     <script defer src="/data/menu-data.js?v=2c9d0aca"></script>
-    <script defer src="/dist/chu-th.js?v=e55cca17"></script>
+    <script defer src="/dist/chu-th.js?v=fca09f66"></script>
 
     <!-- Bundled & Minified JS -->
     <script defer src="/dist/common.min.js?v=80676df8"></script>
-    <script defer src="/dist/index.min.js?v=d79cb211"></script>
+    <script defer src="/dist/index.min.js?v=6e9d2d49"></script>
 
     <!-- Google Analytics (GA4) + Google Ads Conversion Tracking -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VFBZDY6CD" type="text/plain" data-tdc-lazy></script>

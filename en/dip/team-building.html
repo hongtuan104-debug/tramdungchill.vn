@@ -63,7 +63,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/quan-nuong-da-lat-dong-khach-ve-dem-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -193,7 +193,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-en.js?v=76710bbe"></script>
+<script defer src="/dist/chu-en.js?v=1e124cb5"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -353,7 +353,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
             <div class="dip-form-header">
                 <span class="section-tag">Request a quote</span>
                 <h2 class="section-title">Professional company parties<br><em>in Da Lat</em></h2>
-                <p>We'll get back to you with a detailed quote within 15 minutes (during opening hours, 15:00–23:00)</p>
+                <p>Fill in the form below, then send us a WhatsApp message to get your quote. During opening hours (15:00–23:00), we reply within 15 minutes</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -408,7 +408,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
                     <span class="btn-loading" style="display:none">Sending...</span>
                 </button>
                 <p class="form-dong-y">By sending, you agree to let Tiệm Nướng Trạm Dừng Chill use your name, phone number and booking details to hold your table and contact you to confirm. <a href="/en/chinh-sach-du-lieu/">See our data policy</a>.</p>
-                <p class="form-hint">Free advice · Detailed quote by WhatsApp or SMS within 15 minutes (opening hours)</p>
+                <p class="form-hint">Free advice · Message us on WhatsApp, we reply within 15 minutes (opening hours)</p>
             </form>
         </div>
     </div>
@@ -601,8 +601,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('Quote request sent! We\'ll contact you by WhatsApp or SMS within 15 minutes (during opening hours) 🎉');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('One more step: message us on WhatsApp. We have your request, but your group\'s tables are not booked yet. Press Send in WhatsApp (the message is already filled in) so our staff can send you a quote and arrange your tables.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('We couldn\'t save your booking yet — we\'ve opened WhatsApp for you, please tap send on the message. Or call +84 989 765 070.');
     } else {

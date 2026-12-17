@@ -80,7 +80,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/tau-lua-da-lat-duoi-lan-can-quan-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -218,7 +218,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-th.js?v=e55cca17"></script>
+<script defer src="/dist/chu-th.js?v=fca09f66"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -522,7 +522,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
                 <ul class="form-trust">
                     <li>✓ จองโต๊ะฟรี</li>
                     <li>✓ เลือกตำแหน่งที่เห็นรถไฟชัดที่สุด — ริมขอบติดรางรถไฟ</li>
-                    <li>✓ ยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
+                    <li>✓ ส่งข้อความหาเราทาง WhatsApp เราตอบกลับเป็นภาษาอังกฤษภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
                 </ul>
             </form>
         </div>
@@ -720,8 +720,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('ส่งข้อมูลเรียบร้อยแล้ว! เราจะติดต่อกลับเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ) 🚂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('เหลืออีกขั้นตอนเดียว: ส่งข้อความหาเราทาง WhatsApp เราได้รับข้อมูลของคุณแล้ว แต่ยังไม่ได้ยืนยันโต๊ะ กรุณากดส่งใน WhatsApp (มีข้อความกรอกไว้ให้แล้ว) เพื่อให้พนักงานเช็กโต๊ะและส่งตำแหน่งร้านให้คุณ');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('ยังบันทึกการจองไม่สำเร็จ — เราเปิด WhatsApp ไว้ให้แล้ว กรุณากดส่งข้อความถึงเราด้วย หรือโทร +84 989 765 070');
     } else {

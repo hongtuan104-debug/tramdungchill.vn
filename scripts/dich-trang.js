@@ -352,7 +352,7 @@ function vietLaiSrcset(gt, ngC) {
 // Khoá từ điển cho bản dịch RÚT GỌN của meta description: "@meta " + câu gốc (R19: khung độ dài theo thứ tiếng)
 const KHOA_META = '@meta ';
 const VD_SO = { en: '+65 8123 4567', zh: '+65 8123 4567', ko: '+82 10 1234 5678', ja: '+81 90 1234 5678', ru: '+7 912 345 67 89', th: '+66 81 234 5678' };
-const TT_URL = new Set(['href', 'src', 'data-src', 'poster', 'action', 'data-href']);
+const TT_URL = new Set(['href', 'src', 'data-src', 'poster', 'data-poster', 'action', 'data-href']);
 const TT_SRCSET = new Set(['srcset', 'data-srcset', 'imagesrcset']);
 
 function sinhTrang(nguon, ma, ngC, chuan) {

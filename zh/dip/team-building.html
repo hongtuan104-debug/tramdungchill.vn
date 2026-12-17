@@ -64,7 +64,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/quan-nuong-da-lat-dong-khach-ve-dem-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -194,7 +194,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-zh.js?v=174efd47"></script>
+<script defer src="/dist/chu-zh.js?v=4affaa20"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -354,7 +354,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
             <div class="dip-form-header">
                 <span class="section-tag">索取报价</span>
                 <h2 class="section-title">在大叻<br><em>专业举办公司聚会</em></h2>
-                <p>营业时间内（15:00–23:00），我们会在 15 分钟内用英文通过 WhatsApp 或短信联系您，提供详细报价建议</p>
+                <p>填写下方表格，提交后在 WhatsApp 上给我们发一条消息，即可获取报价。营业时间内（15:00–23:00），我们会在 15 分钟内用英文回复</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -409,7 +409,7 @@ fbq('track','ViewContent',{content_name:'Team building',content_category:'landin
                     <span class="btn-loading" style="display:none">正在发送……</span>
                 </button>
                 <p class="form-dong-y">点击发送即表示您同意 Tiệm Nướng Trạm Dừng Chill 使用您的姓名、电话号码和预订信息来保留座位并与您联系确认。<a href="/zh/chinh-sach-du-lieu/">查看数据政策</a>。</p>
-                <p class="form-hint">免费咨询 · 营业时间内，15 分钟内用英文通过 WhatsApp 或短信发送详细报价</p>
+                <p class="form-hint">免费咨询 · 发 WhatsApp 给我们，营业时间内 15 分钟内用英文回复</p>
             </form>
         </div>
     </div>
@@ -602,8 +602,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('报价请求已发送！营业时间内，我们会在 15 分钟内用英文通过 WhatsApp 或短信与您联系 🎉');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('还差一步：请在 WhatsApp 上给我们发消息。我们已收到您的需求，但团体座位尚未订好。请在 WhatsApp 中点击发送（消息已预先填好），工作人员会为您报价并安排座位。');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('订单暂未保存成功——我们已为您打开 WhatsApp，请点击发送这条消息。也可以致电 +84 989 765 070。');
     } else {

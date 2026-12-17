@@ -111,8 +111,8 @@
     <!-- Full CSS — async load (non-render-blocking) -->
     <!-- Chặn transition tới khi CSS đầy đủ áp xong: xem CLAUDE.md bug #21 -->
     <style id="chan-transition">:root:not(.tdc-css) *,:root:not(.tdc-css) *::before,:root:not(.tdc-css) *::after{transition:none!important}</style>
-    <link rel="stylesheet" href="/dist/style.min.css?v=94da4078" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
-    <noscript><link rel="stylesheet" href="/dist/style.min.css?v=94da4078"></noscript>
+    <link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70" media="print" onload="this.media='all';var r=document.documentElement;requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add('tdc-css')})})">
+    <noscript><link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70"></noscript>
     <!-- Preload phông tiêu đề H1. Trước 29/08/2026 bốn thẻ này nằm TRONG
          <noscript> nên với mọi khách có JS chúng không chạy: phông chỉ được
          phát hiện sau khi style.min.css (tải async) về, nên đổi phông xảy ra
@@ -443,7 +443,7 @@
       "name": "Как забронировать столик заранее?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Через форму прямо на этой странице или по телефону и в WhatsApp: +84 989 765 070. В часы работы (15:00–23:00) мы подтверждаем бронь на английском через WhatsApp или SMS в течение 15 минут; если вы бронируете в нерабочее время, подтвердим после открытия. Бронируйте заранее, чтобы получить столик с видом на закат или на теплицы, зажигающие огни."
+        "text": "Заполните форму прямо на этой странице, а затем напишите нам в WhatsApp, чтобы мы подтвердили столик. Можно и просто позвонить или написать в WhatsApp: +84 989 765 070. В часы работы (15:00–23:00) мы отвечаем на английском через WhatsApp или SMS в течение 15 минут; если вы напишете в нерабочее время, ответим после открытия. Бронируйте заранее, чтобы получить столик с видом на закат или на теплицы, зажигающие огни."
       }
     },
     {
@@ -1105,7 +1105,7 @@
             <div class="tiktok-grid">
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7429190725545266440" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-1.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-1.jpg">
                             <source data-src="/assets/images/tiktok-video-1.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1116,7 +1116,7 @@
                 </div>
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7494528056607001874" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-2.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-2.jpg">
                             <source data-src="/assets/images/tiktok-video-2.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1127,7 +1127,7 @@
                 </div>
                 <div class="tiktok-item">
                     <a href="https://www.tiktok.com/@tiemnuongtramdungchill/video/7390640304757476628" target="_blank" rel="noopener" class="tiktok-link">
-                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="assets/images/tiktok-thumb-3.jpg">
+                        <video class="tiktok-video" width="1080" height="1920" muted loop playsinline preload="none" data-poster="/assets/images/tiktok-thumb-3.jpg">
                             <source data-src="/assets/images/tiktok-video-3.mp4" type="video/mp4">
                         </video>
                         <div class="tiktok-overlay">
@@ -1292,7 +1292,7 @@
                     <div class="booking-features">
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
-                            <span>Подтверждение на английском через WhatsApp или SMS за 15 минут (в часы работы)</span>
+                            <span>Напишите нам в WhatsApp — ответим на английском за 15 минут (в часы работы)</span>
                         </div>
                         <div class="booking-feature">
                             <div class="feature-icon">&#9745;</div>
@@ -1326,7 +1326,7 @@
                 <div class="booking-form-wrapper">
                     <form class="booking-form" id="bookingForm" data-clarity-mask="True">
                         <h3>Бронирование онлайн</h3>
-                        <p class="form-subtitle">Заполните форму ниже — мы подтвердим бронь на английском через WhatsApp или SMS</p>
+                        <p class="form-subtitle">Заполните форму ниже, а после отправки напишите нам в WhatsApp, чтобы мы подтвердили столик</p>
                         <p class="form-urgency">⚠️ В выходные столики обычно заняты уже с 16:00. Бронируйте заранее, чтобы выбрать место с лучшим видом.</p>
                         <a href="https://wa.me/84989765070" id="zaloQuickBook" class="booking-zalo-quick" target="_blank" rel="noopener">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 5.94 2 10.8c0 2.79 1.49 5.27 3.84 6.88-.13.93-.6 2.2-1.2 3.04-.18.25.02.6.32.53 1.86-.42 3.2-1.06 4.02-1.55.96.22 1.97.3 3.02.3 5.52 0 10-3.94 10-8.8S17.52 2 12 2z"/></svg>
@@ -1411,7 +1411,7 @@
                         <p class="form-dong-y">Нажимая «Отправить», вы разрешаете Tiệm Nướng Trạm Dừng Chill использовать ваше имя, номер телефона и данные брони, чтобы придержать столик и связаться с вами для подтверждения. <a href="/ru/chinh-sach-du-lieu/">Политика обработки данных</a>.</p>
                         <ul class="form-trust">
                             <li>✓ Бронирование бесплатно</li>
-                            <li>✓ Подтверждение на английском через WhatsApp или SMS за 15 минут (в часы работы)</li>
+                            <li>✓ Напишите нам в WhatsApp — ответим на английском за 15 минут (в часы работы)</li>
                             <li>✓ Бесплатное оформление дня рождения / годовщины</li>
                         </ul>
                     </form>
@@ -1596,7 +1596,7 @@
 
                 <details class="faq-item">
                     <summary><h3>Как забронировать столик заранее?</h3></summary>
-                    <p>Через форму прямо на этой странице или по телефону и в WhatsApp: +84 989 765 070. В часы работы (15:00–23:00) мы подтверждаем бронь на английском через WhatsApp или SMS в течение 15 минут; если вы бронируете в нерабочее время, подтвердим после открытия. Бронируйте заранее, чтобы получить столик с видом на закат или на теплицы, зажигающие огни.</p>
+                    <p>Заполните форму прямо на этой странице, а затем напишите нам в WhatsApp, чтобы мы подтвердили столик. Можно и просто позвонить или написать в WhatsApp: +84 989 765 070. В часы работы (15:00–23:00) мы отвечаем на английском через WhatsApp или SMS в течение 15 минут; если вы напишете в нерабочее время, ответим после открытия. Бронируйте заранее, чтобы получить столик с видом на закат или на теплицы, зажигающие огни.</p>
                 </details>
 
                 <details class="faq-item">
@@ -1822,14 +1822,15 @@
     <!-- Success Modal -->
     <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" aria-describedby="successModalDesc">
         <div class="modal-content">
-            <div class="modal-icon" aria-hidden="true">&#10003;</div>
-            <h3 id="successModalTitle" data-i18n="modal.title">Данные успешно отправлены!</h3>
-            <p id="successModalDesc" data-i18n="modal.desc">Пожалуйста, <strong>нажмите «Отправить» в WhatsApp</strong>, чтобы завершить бронирование. В часы работы (15:00–23:00) мы подтвердим бронь на английском через WhatsApp или SMS в течение 15 минут.</p>
+            <!-- Biểu tượng do JS điền: bong bóng chat khi đơn đã lưu, dấu ! khi đơn rớt (moHopThoaiDatBan trong js/booking.js) -->
+            <div class="modal-icon" aria-hidden="true"></div>
+            <h3 id="successModalTitle" data-i18n="modal.title">Остался один шаг: напишите нам в WhatsApp</h3>
+            <p id="successModalDesc" data-i18n="modal.desc">Мы получили ваши данные, но столик <strong>ещё не подтверждён</strong>. Нажмите кнопку ниже, а затем <strong>нажмите «Отправить» в WhatsApp</strong> (сообщение уже заполнено), чтобы сотрудник проверил столик и прислал вам нашу геолокацию. В часы работы (15:00–23:00) мы ответим на английском через WhatsApp или SMS в течение 15 минут.</p>
             <p class="modal-phone">Горячая линия: <a href="tel:+84989765070">+84 989 765 070</a></p>
             <!-- Chữ của nút do JS điền (bản dịch modal.zalo / modal.fail.zalo — xem moHopThoaiDatBan
                  trong js/booking.js). Hộp thoại chỉ hiện khi có JS; chữ viết sẵn ở đây sẽ lọt vào dấu vân
                  nội dung và trang chủ bị đóng dấu "Cập nhật" oan (CLAUDE.md #47). -->
-            <a class="btn btn-golden modal-zalo" id="modalZaloBtn" href="https://wa.me/84989765070" target="_blank" rel="noopener noreferrer" data-i18n="modal.zalo">Открыть WhatsApp</a>
+            <a class="btn btn-golden modal-zalo" id="modalZaloBtn" href="https://wa.me/84989765070" target="_blank" rel="noopener noreferrer" data-i18n="modal.zalo">Написать нам в WhatsApp</a>
             <button class="modal-dong" id="closeModalBtn">Закрыть</button>
         </div>
     </div>
@@ -1837,11 +1838,11 @@
     <!-- Data Files -->
     <script defer src="/data/site-config.js?v=bb8bc302"></script>
     <script defer src="/data/menu-data.js?v=2c9d0aca"></script>
-    <script defer src="/dist/chu-ru.js?v=100402d6"></script>
+    <script defer src="/dist/chu-ru.js?v=e31185b9"></script>
 
     <!-- Bundled & Minified JS -->
     <script defer src="/dist/common.min.js?v=80676df8"></script>
-    <script defer src="/dist/index.min.js?v=d79cb211"></script>
+    <script defer src="/dist/index.min.js?v=6e9d2d49"></script>
 
     <!-- Google Analytics (GA4) + Google Ads Conversion Tracking -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VFBZDY6CD" type="text/plain" data-tdc-lazy></script>

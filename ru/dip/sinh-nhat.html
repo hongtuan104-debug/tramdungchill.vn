@@ -63,7 +63,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/ban-tiec-trang-tri-hoang-hon-da-lat-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -194,7 +194,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-ru.js?v=100402d6"></script>
+<script defer src="/dist/chu-ru.js?v=e31185b9"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -328,8 +328,8 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">02</div>
-                <h3>Мы подтвердим через WhatsApp или SMS</h3>
-                <p>В часы работы всего за 15 минут мы позвоним или напишем (на английском), чтобы подтвердить бронь и предложить подходящую концепцию оформления</p>
+                <h3>Напишите нам в WhatsApp</h3>
+                <p>После отправки формы напишите нам. В часы работы мы ответим на английском в течение 15 минут, чтобы подтвердить столик и предложить подходящую концепцию оформления</p>
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">03</div>
@@ -392,7 +392,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             <div class="dip-form-header">
                 <span class="section-tag">Заказать праздник</span>
                 <h2 class="section-title">Готовы сделать день рождения<br><em>по-настоящему особенным?</em></h2>
-                <p>Заполните форму ниже — мы подтвердим бронь на английском через WhatsApp или SMS в течение 15 минут (в часы работы)</p>
+                <p>Заполните форму ниже, а после отправки напишите нам в WhatsApp, чтобы мы подтвердили столик</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -447,7 +447,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
                 <p class="form-dong-y">Нажимая «Отправить», вы разрешаете Tiệm Nướng Trạm Dừng Chill использовать ваше имя, номер телефона и данные брони, чтобы придержать столик и связаться с вами для подтверждения. <a href="/ru/chinh-sach-du-lieu/">Политика обработки данных</a>.</p>
                 <ul class="form-trust">
                     <li>✓ Бесплатное оформление праздника (декоративные цветы / поздравительная табличка)</li>
-                    <li>✓ Подтверждение на английском через WhatsApp или SMS за 15 минут (в часы работы)</li>
+                    <li>✓ Напишите нам в WhatsApp — ответим на английском за 15 минут (в часы работы)</li>
                     <li>✓ Бронирование бесплатно</li>
                 </ul>
             </form>
@@ -651,8 +651,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('Праздник забронирован! Мы свяжемся с вами на английском через WhatsApp или SMS в течение 15 минут (в часы работы) 🎂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('Остался один шаг: напишите нам в WhatsApp. Мы получили ваши данные, но столик ещё не подтверждён. Нажмите «Отправить» в WhatsApp (сообщение уже заполнено), чтобы сотрудник проверил столик и прислал вам нашу геолокацию.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('Бронь пока не сохранилась — мы уже открыли для вас WhatsApp, просто нажмите «Отправить». Или позвоните: +84 989 765 070.');
     } else {

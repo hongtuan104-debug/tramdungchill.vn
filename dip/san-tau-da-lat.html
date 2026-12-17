@@ -63,7 +63,7 @@
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
 <link rel="preload" as="image" href="../assets/images/tau-lua-da-lat-duoi-lan-can-quan-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="../dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="../dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="../dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2?v=8687d71f">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-vietnamese.woff2?v=f70a6ae0">
@@ -505,7 +505,7 @@ fbq('track','ViewContent',{content_name:'San tau Da Lat',content_category:'landi
                 <ul class="form-trust">
                     <li>✓ Miễn phí đặt bàn</li>
                     <li>✓ Chọn vị trí view tàu rõ nhất — rìa sát đường ray</li>
-                    <li>✓ Xác nhận qua Zalo trong 15 phút (giờ mở cửa)</li>
+                    <li>✓ Nhắn Zalo, quán trả lời trong 15 phút (giờ mở cửa)</li>
                 </ul>
             </form>
         </div>
@@ -703,8 +703,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://zalo.me/4465991983952548662';
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('Đã gửi thông tin thành công! Trạm sẽ liên hệ qua Zalo trong 15 phút (trong giờ mở cửa). Muốn nhanh hơn, bạn nhắn Zalo của quán một câu kèm số điện thoại vừa điền nhé 🚂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('Còn một bước: nhắn quán trên Zalo. Quán đã nhận thông tin nhưng bàn chưa được xác nhận. Bạn nhắn quán một câu kèm số điện thoại vừa điền để nhân viên kiểm tra bàn và gửi định vị cho bạn nhé.');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('Chưa lưu được đơn — Trạm vừa mở Zalo sẵn, bạn nhắn giúp tên, số điện thoại, ngày, giờ và số khách để Trạm giữ bàn nhé. Hoặc gọi 0989.765.070.');
     } else {

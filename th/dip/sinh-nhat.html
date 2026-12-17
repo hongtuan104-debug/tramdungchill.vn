@@ -64,7 +64,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="preload" as="image" href="/assets/images/ban-tiec-trang-tri-hoang-hon-da-lat-1200.webp" type="image/webp" fetchpriority="high">
 
-<link rel="stylesheet" href="/dist/style.min.css?v=94da4078">
+<link rel="stylesheet" href="/dist/style.min.css?v=2ed85e70">
 <link rel="stylesheet" href="/dist/dip-landing.min.css?v=7c43bb75">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin.woff2?v=8687d71f">
 
@@ -195,7 +195,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
 }
 </script>
 <!-- FAQ_JSONLD:END -->
-<script defer src="/dist/chu-th.js?v=e55cca17"></script>
+<script defer src="/dist/chu-th.js?v=fca09f66"></script>
     <script defer src="/dist/lazy-tracking.min.js?v=6f353f36"></script>
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://analytics.tiktok.com">
@@ -329,8 +329,8 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">02</div>
-                <h3>เรายืนยันทาง WhatsApp หรือ SMS</h3>
-                <p>ในเวลาเปิดทำการ ภายใน 15 นาทีเราจะโทรหรือส่งข้อความยืนยันการจองเป็นภาษาอังกฤษ + แนะนำคอนเซ็ปต์การตกแต่งที่เหมาะกับคุณ</p>
+                <h3>ส่งข้อความหาเราทาง WhatsApp</h3>
+                <p>เมื่อส่งแบบฟอร์มแล้ว กรุณาส่งข้อความหาเรา ในเวลาเปิดทำการ เราจะตอบกลับเป็นภาษาอังกฤษภายใน 15 นาที เพื่อยืนยันโต๊ะและแนะนำคอนเซ็ปต์การตกแต่งที่เหมาะกับคุณ</p>
             </div>
             <div class="dip-step">
                 <div class="dip-step-num">03</div>
@@ -393,7 +393,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
             <div class="dip-form-header">
                 <span class="section-tag">จองปาร์ตี้เลย</span>
                 <h2 class="section-title">พร้อมทำให้วันเกิด<br><em>พิเศษจริง ๆ แล้วหรือยัง?</em></h2>
-                <p>กรอกแบบฟอร์มด้านล่าง — เราจะยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ)</p>
+                <p>กรอกแบบฟอร์มด้านล่าง เมื่อส่งแล้วกรุณาส่งข้อความหาเราทาง WhatsApp เพื่อให้เรายืนยันโต๊ะ</p>
             </div>
             <form id="bookingForm" class="booking-form" data-clarity-mask="True">
                 <div class="form-row">
@@ -448,7 +448,7 @@ fbq('track','ViewContent',{content_name:'Sinh nhat',content_category:'landing_di
                 <p class="form-dong-y">การกดส่งถือว่าคุณยินยอมให้ Tiệm Nướng Trạm Dừng Chill ใช้ชื่อ หมายเลขโทรศัพท์ และข้อมูลการจองเพื่อจองโต๊ะไว้ให้และติดต่อยืนยัน <a href="/th/chinh-sach-du-lieu/">ดูนโยบายข้อมูล</a></p>
                 <ul class="form-trust">
                     <li>✓ ตกแต่งงานฟรี (ดอกไม้ประดับ / ป้ายอวยพร)</li>
-                    <li>✓ ยืนยันเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
+                    <li>✓ ส่งข้อความหาเราทาง WhatsApp เราตอบกลับเป็นภาษาอังกฤษภายใน 15 นาที (ในเวลาเปิดทำการ)</li>
                     <li>✓ จองโต๊ะฟรี</li>
                 </ul>
             </form>
@@ -652,8 +652,11 @@ document.getElementById('bookingForm').addEventListener('submit', async function
     var zaloUrl = 'https://wa.me/84989765070?text=' + encodeURIComponent(zaloMsg);
     var cuaSoZalo = window.open(zaloUrl, '_blank');
     if (luuOk) {
-        alert('จองงานสำเร็จ! เราจะติดต่อกลับเป็นภาษาอังกฤษทาง WhatsApp หรือ SMS ภายใน 15 นาที (ในเวลาเปิดทำการ) 🎂');
+        /* 17/12/2026 (CLAUDE.md #61): đừng báo "thành công" — khách đọc xong là ngồi chờ, trong khi quán cần khách nhắn để xem
+           bàn và gửi định vị. Cửa sổ Zalo bị chặn thì bấm OK xong mở Zalo ngay trong tab này. */
+        alert('เหลืออีกขั้นตอนเดียว: ส่งข้อความหาเราทาง WhatsApp เราได้รับข้อมูลของคุณแล้ว แต่ยังไม่ได้ยืนยันโต๊ะ กรุณากดส่งใน WhatsApp (มีข้อความกรอกไว้ให้แล้ว) เพื่อให้พนักงานเช็กโต๊ะและส่งตำแหน่งร้านให้คุณ');
         this.reset();
+        if (!cuaSoZalo) location.href = zaloUrl;
     } else if (cuaSoZalo) {
         alert('ยังบันทึกการจองไม่สำเร็จ — เราเปิด WhatsApp ไว้ให้แล้ว กรุณากดส่งข้อความถึงเราด้วย หรือโทร +84 989 765 070');
     } else {

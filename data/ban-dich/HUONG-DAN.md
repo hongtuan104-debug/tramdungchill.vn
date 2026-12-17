@@ -54,6 +54,8 @@ Viết tự nhiên như người bản xứ viết cho khách, không dịch t�
 - **Xác nhận đặt bàn**: câu gốc "xác nhận qua Zalo trong 15 phút (trong giờ mở cửa)" dịch thành: *quán nhắn xác nhận **bằng tiếng Anh**
   qua WhatsApp hoặc SMS trong 15 phút, trong giờ mở cửa 15:00–23:00*. Ở trang tiếng Anh thì không cần ghi "bằng tiếng Anh".
   Luôn giữ điều kiện "trong giờ mở cửa".
+- **Sau khi gửi form** (từ 17/12/2026, CLAUDE.md #61): câu gốc "bàn chưa được xác nhận, bạn nhắn quán một câu" dịch thành *bàn chưa được xác nhận,
+  bấm Gửi trong WhatsApp (tin đã điền sẵn)*; quán **trả lời** trong 15 phút. Không viết câu nào nghe như bàn đã giữ xong.
 - **Phụ thu**: Tết phụ thu 10% từ Mùng 2 đến Mùng 8 âm lịch. Valentine, đêm 24/12, bàn view **không** phụ thu. Dịch đúng như câu gốc.
 - **Giờ**: 15:00 là giờ **mở cửa**. Hoàng hôn từ khoảng 16:30. Tàu chạy qua trong khung 16:30 – 21:25. Nhà lồng lên đèn từ khoảng 18:30.
 - **Tàu**: là tàu du lịch tuyến Đà Lạt – Trại Mát (đường sắt cổ). **Không** gọi là "răng cưa / cog / rack railway".
