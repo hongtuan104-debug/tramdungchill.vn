@@ -2632,6 +2632,24 @@ const CAU_AEO = (() => {
             soiCau("dip/" + f, nhanh[1].slice(0, i), nhanh[1].slice(i + 1));
             if (!/if \(!cuaSoZalo\) location\.href = zaloUrl;/.test(nhanh[2])) pham.push("dip/" + f + ": bảo khách nhắn Zalo mà cửa sổ Zalo bị chặn thì không mở lại giúp khách");
         }
+
+        /* Chữ quanh form cũng không được hứa QUÁN tự xác nhận / tự gọi lại: khách đọc câu đó trước khi gửi form thì đọc
+           câu báo xong vẫn ngồi chờ. 17/12 sửa 14 câu vẫn sót "Trạm xác nhận và giữ bí mật" ở trang cầu hôn (người soát
+           độc lập bắt được, luật trên không thấy). Soi cả trang chủ + trang dịp tiếng Việt và tiếng Anh, cộng mọi câu
+           trong translations.js kể cả khoá chưa trang nào dùng. "để được xác nhận bàn" / "khi xác nhận" thì không dính. */
+        const HUA = /(?:quán|Trạm) (?:sẽ )?(?:xác nhận|liên hệ lại|gọi lại)|\bwe(?:['’]ll| will)? (?:confirm|contact you|call you back)\b/i;
+        for (const p of files) {
+            const r = rel(p);
+            if (!/^(?:en\/)?(?:index\.html|dip\/[^/]+\.html)$/.test(r)) continue;
+            const m = fs.readFileSync(p, "utf8").replace(/<!--[\s\S]*?-->/g, " ").replace(/<\/?(?:strong|b|em|i|a|span|br)\b[^>]*>/gi, "").match(HUA);
+            if (m) pham.push(r + ": còn hứa \"" + m[0] + "\" — khách ngồi chờ, không nhắn quán");
+        }
+        const ctx2 = {};
+        require("vm").runInNewContext(fs.readFileSync(path.join(ROOT, "data", "translations.js"), "utf8") + ";this.T = TRANSLATIONS;", ctx2);
+        for (const l of ["vi", "en"]) for (const k of Object.keys(ctx2.T[l])) {
+            const m = String(ctx2.T[l][k]).match(HUA);
+            if (m) pham.push("data/translations.js (" + l + ") " + k + ": còn hứa \"" + m[0] + "\"");
+        }
     }
 
     /* (f) nút Zalo trên trang tiếng Việt mở Zalo OA, không mở số cá nhân (sếp chốt 15/12/2026, CLAUDE.md #60).

@@ -1633,7 +1633,9 @@ thật 3 commit liền (chú thích v11 trong `sw.js` tự ghi nhận). Nay:
      15 phút" · câu chữ khi đơn CHƯA lưu được (#35).
    - Sửa kèm: 3 ảnh bìa video TikTok trên 6 trang chủ nước ngoài bị vỡ vì `dich-trang.js` không đổi đường dẫn `data-poster` sang tuyệt đối
      → thêm vào `TT_URL`. Thêm thuộc tính mang đường dẫn file mới thì nhớ khai vào đó.
-   → Máy canh: **R25(e)** (câu chữ 3 nơi + trang dịp) + `kiem-do-luong-live.js` mục "Đơn lưu được: bảo khách nhắn quán, không báo xong việc".
+   → Máy canh: **R25(e)** (câu chữ 3 nơi + câu báo trang dịp + mọi chữ trên trang chủ, 4 trang dịp tiếng Việt và tiếng Anh: cấm "quán / Trạm xác nhận…",
+     "we confirm…"; người soát độc lập bắt được trang cầu hôn còn sót câu này) + `kiem-do-luong-live.js` mục "Đơn lưu được: bảo khách nhắn
+     quán, không báo xong việc". 5 thứ tiếng kia máy không soi nghĩa: dịch câu mới thì đọc lại bằng mắt.
 
 ## Trang tác giả — ĐÃ GỠ 21/10/2026 (cơ chế vẫn còn trong generator)
 ⚠️ **Sếp Tuấn bỏ tên người khỏi web (21/10/2026)** → không bài nào khai `author`, thư mục `tac-gia/` đã xoá,
