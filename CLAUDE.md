@@ -38,7 +38,7 @@
   đừng viết "hoa tươi", đừng hứa bó hoa hồng. **KHÔNG có nến ở setup nào** (sếp chốt 23/09/2026). "Thổi nến" trên bánh kem
   của khách thì vẫn viết được. Luật R8r chặn câu setup nhắc hoa tươi / nến / hoa hồng — xem bug #39.
 - **Menu:** 82 món trong `data/menu-data.js` (45 món ăn + 37 đồ uống) → viết "hơn 70 món".
-  Đồng bộ theo menu in 26 trang ngày 04/08/2026 — sếp Tuấn xác nhận **bản in là chuẩn**.
+  Đồng bộ theo menu in 26 trang ngày 04/08/2026 — sếp Tuấn xác nhận **bản in là chuẩn** cho tên món; **giá thì theo máy tính tiền** (sếp chốt 17/12/2026).
   - **GIÁ ĐÚNG — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K ·
     Ốc Nhồi Thịt 165K VẪN BÁN.** Khớp máy tính tiền (`menu_items` id 8/9/10 = 200/260/160, id 6 Ốc 165K đang bật) + phiếu
     order giấy (`SLIP_MENU` mã 04/06/07/08) + thực đơn Google Maps. Mục Best Seller 12 món (4 món bò).
@@ -46,8 +46,12 @@
     18/10 gỡ Ốc ("ngừng bán") · 19/10 ghi "sếp chốt 199/259/158" — **21/10 sếp trả lời ngược lại cả hai**: web sửa về
     200/260/160 + đưa Ốc lại đúng các chỗ đã gỡ. ⇒ Gặp lệch giá: **hỏi sếp, ghi ngày giờ câu trả lời**, đừng tự chọn bên,
     và so đủ 4 nguồn (ảnh menu · menu-data.js · `menu_items` · `SLIP_MENU`).
-  - ⚠️ **Ảnh menu trang 3–4 CHƯA khớp chữ** (giữ, chờ thợ in gửi file mới): trang 3 (bản in 18/10) không có Ốc, trang 4
-    (bản in 14/10, có Gỏi Sứa) còn in 199/259/158. Có file mới → `node scripts/tao-anh-menu.js` → bundle như mục flipbook.
+  - **Số trên ảnh trang 4 + 22 đã sửa cho khớp máy tính tiền (17/12/2026, sếp chốt: "Sửa giá theo máy tính tiền là đúng"):** trang 4
+    200/260/160 (bản thợ in 14/10 ghi 199/259/158), trang 22 Sài Gòn Chill 24K (bản cũ 27K; máy tính tiền chỉ còn bán lon lùn 24K;
+    `menu-data.js` đổi theo). Sửa thẳng trên 4 cỡ webp của mỗi trang, file gốc của thợ in VẪN mang giá cũ ⇒ nhận file mới hoặc chạy
+    lại `tao-anh-menu.js` thì soi lại số hai trang này trước khi đưa lên.
+  - ⚠️ **Ảnh menu trang 3 CHƯA khớp chữ** (giữ, chờ thợ in gửi file mới): bản in 18/10 không có Ốc. Có file mới →
+    `node scripts/tao-anh-menu.js` → bundle như mục flipbook.
     Alt ảnh tả đúng thứ trong ảnh nên alt trang 3 KHÔNG nhắc ốc cho tới khi đổi ảnh. Tên tiếng Anh in trên menu cũ: "Stuffed Snails".
   - **Trang 2 đổi 14/12/2026 (sếp Tuấn gửi ảnh, chốt "tramdungchill.vn, thay trang 2")**: trang "BÒ / Beef" bản in **Tiệm Nướng &
     Chill Xóm Lèo**, in hotline **0764 527 336** (số Xóm Lèo — sếp chấp nhận hiện trên web Trạm) — Kobe 209K · Okachi 229K · Ba Chỉ Bò
