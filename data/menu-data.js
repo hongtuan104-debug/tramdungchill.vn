@@ -129,7 +129,7 @@ const MENU_ITEMS = {
         { name: 'Tiger Bạc', price: '28K' },
         { name: 'Tiger Nâu', price: '26K' },
         { name: 'Sài Gòn Xanh (Special)', price: '26K' },
-        { name: 'Sài Gòn Chill', price: '27K' },
+        { name: 'Sài Gòn Chill', price: '24K' },
         { name: 'Sài Gòn Lager', price: '19K' },
         { name: 'Heineken Lùn', price: '27K' },
     ],
