@@ -321,7 +321,7 @@ var TRANSLATIONS = {
     'faq.q9': 'Có setup sinh nhật, kỷ niệm không?',
     'faq.a9': 'Có và miễn phí, gồm bảng chúc mừng và trang trí bàn tiệc với hoa, không tính phí trang trí; quán nhận cọc 200.000đ khi chốt lịch và hoàn lại sau khi ăn xong. Chỉ cần ghi chú khi đặt bàn hoặc báo trước 1 ngày qua Zalo. <a href="blog/setup-sinh-nhat-mien-phi-da-lat.html">Xem quán setup sinh nhật thế nào →</a>',
     'faq.q10': 'Nên gọi món gì ở Trạm Dừng Chill?',
-    'faq.a10': 'Món signature là bò nướng tảng phô mai trứng muối — bò Kobe 209.000đ hoặc bò Okachi 229.000đ — best-seller được khách nhắc nhiều. Ngoài ra hải sản nướng (tôm nướng muối ớt, mực ướp sa tế, bạch tuộc nướng, cá tầm nướng) và 3 nồi lẩu (gà lá é, hải sản, cá tầm) cũng rất được ưa chuộng. <a href="blog/mon-nuong-ngon-nhat-da-lat.html">Xem danh sách món nên gọi →</a>',
+    'faq.a10': 'Món signature là bò nướng tảng phô mai trứng muối — bò Kobe 209.000đ hoặc bò Okachi 229.000đ — best-seller được khách nhắc nhiều. Ngoài ra hải sản nướng (tôm nướng muối ớt, bạch tuộc nướng, cá tầm nướng) và 3 nồi lẩu (gà lá é, hải sản, cá tầm) cũng rất được ưa chuộng. <a href="blog/mon-nuong-ngon-nhat-da-lat.html">Xem danh sách món nên gọi →</a>',
     'faq.q11': 'Có menu tiếng Anh không?',
     'faq.a11': 'Có. Menu được dịch sang tiếng Anh để phục vụ khách nước ngoài, nhân viên giao tiếp được tiếng Anh cơ bản. Xem <a href="menu.html">menu online tại tramdungchill.vn/menu.html</a>. <a href="blog/da-lat-cho-nguoi-nuoc-ngoai.html">Hướng dẫn dành cho khách nước ngoài →</a>',
     'faq.q12': 'Có được mang thú cưng theo không?',
