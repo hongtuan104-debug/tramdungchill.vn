@@ -1,0 +1,64 @@
+# Thông tin quán, giá, menu, đánh giá
+
+> Đọc trước khi viết bất cứ con số, giá, giờ, tên món nào lên web. Nguồn chuẩn vẫn là `data/facts.json`.
+> Tách nguyên văn từ `CLAUDE.md` ngày 24/12/2026. «#N» / «bug #N» trong mã nguồn là số mục ở đây (tra tệp: `README.md`).
+
+## Thông tin sếp Tuấn (chủ website)
+- ⚠️ **Họ tên, email, số Telegram, IP máy chủ, mật mã webhook nằm ở file nội bộ (không lên git):**
+  @.claude/thong-tin-noi-bo.md
+  Repo GitHub CÔNG KHAI, và trước 21/10/2026 GitHub Pages còn phục vụ thẳng file này ra tramdungchill.vn/CLAUDE.md
+  → **đừng viết thông tin cá nhân / bí mật vào CLAUDE.md, docs/, scripts/** (nay `_config.yml` chặn web phục vụ
+  mấy thư mục đó, nhưng repo vẫn đọc được). Sếp chốt 21/10/2026: **không để tên người trên web** (xem bug #16).
+- **Phong cách:** Bách Khoa, thận trọng theo số liệu, thích nghiên cứu cái mới
+- **Mong muốn:** Tự động vận hành, tự do tài chính
+
+## Thông tin doanh nghiệp
+- **Tên:** Tiệm Nướng Trạm Dừng Chill (Đà Lạt)
+- **Địa chỉ:** 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng (P11 cũ — sáp nhập phường 2025)
+- **SĐT:** 0989.765.070
+- **Giờ mở cửa:** 15:00 - 23:00
+- **USP chính:** Hoàng hôn 15h, nhà lồng đèn 18h30, bò tảng phô mai trứng muối
+  (⚠️ "hoàng hôn 15h" là cách nói nội bộ — 15:00 là giờ mở cửa. Trên web viết: **hoàng hôn từ khoảng 16:30**,
+  **tàu chạy qua quán trong khung 16:30 – 21:25** (không ghi giờ từng chuyến) — sếp chốt 14/09/2026, xem bug #25.)
+- **Giá:** 150k - 400k/người (đã VAT) — sếp chốt 24/10/2026 theo số đo bill (17.455 bàn từ 05/08: 79% bàn trong khoảng này;
+  mức cũ 95k–300k thì 51% bàn 30 ngày gần nhất chi VƯỢT 300k). Nguồn chuẩn: `data/facts.json` giaMin/giaMax (+ `giaNguoiCu`
+  để check-facts bắt chỗ còn ghi mức cũ). Nhóm 4 = 600k–1.600k, hai người = 300k–800k. GBP hiển thị bucket "100-300N đ" — đây là
+  khoảng Google tự phân loại, không phải số chủ quán đặt, nên KHÔNG cần ép website khớp.
+- **Phụ thu:** Tết Nguyên đán Mùng 2–Mùng 8 Âm lịch **phụ thu 10%**; Valentine, đêm 24/12, bàn view **không** phụ thu (sếp chốt 14/09/2026).
+- **Nghỉ Tết 2027: 30/01 (23 tháng Chạp) → hết 06/02 (Mùng 1), mở lại Mùng 2 = 07/02** (sếp chốt 02/11/2026; `facts.json` → `nghiTet`; web + form đã
+  chặn ngày, xem bug #56). Qua Tết phải gỡ các câu "Tết 2027" (danh sách ở #56). GBP + app đặt bàn chưa biết lịch này — sếp tự cập nhật.
+- **Xác nhận đặt bàn qua Zalo trong 15 phút:** chỉ trong giờ mở cửa 15:00–23:00 (sếp chốt 14/09/2026). Từ 17/12/2026: gửi form xong
+  thì **khách nhắn quán trước, quán trả lời trong 15 phút** — chữ quanh form không hứa "quán xác nhận / liên hệ trong 15 phút" nữa (#61).
+- **Setup miễn phí (sinh nhật / kỷ niệm / cầu hôn):** bảng chúc mừng / bảng "Marry Me?" + **hoa trang trí — là hoa NHỰA**,
+  đừng viết "hoa tươi", đừng hứa bó hoa hồng. **KHÔNG có nến ở setup nào** (sếp chốt 23/09/2026). "Thổi nến" trên bánh kem
+  của khách thì vẫn viết được. Luật R8r chặn câu setup nhắc hoa tươi / nến / hoa hồng — xem bug #39.
+- **Menu:** 82 món trong `data/menu-data.js` (45 món ăn + 37 đồ uống) → viết "hơn 70 món".
+  Đồng bộ theo menu in 26 trang ngày 04/08/2026 — sếp Tuấn xác nhận **bản in là chuẩn** cho tên món; **giá thì theo máy tính tiền** (sếp chốt 17/12/2026).
+  - **GIÁ ĐÚNG — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K ·
+    Ốc Nhồi Thịt 165K VẪN BÁN.** Khớp máy tính tiền (`menu_items` id 8/9/10 = 200/260/160, id 6 Ốc 165K đang bật) + phiếu
+    order giấy (`SLIP_MENU` mã 04/06/07/08) + thực đơn Google Maps. Mục Best Seller 12 món (4 món bò).
+  - Giá 3 món này đã LẬT nhiều lần: 11/08 → 200/260/160 · 14/10 → 199/259/158 (theo trang in 4 mới, thêm Gỏi Sứa 159K) ·
+    18/10 gỡ Ốc ("ngừng bán") · 19/10 ghi "sếp chốt 199/259/158" — **21/10 sếp trả lời ngược lại cả hai**: web sửa về
+    200/260/160 + đưa Ốc lại đúng các chỗ đã gỡ. ⇒ Gặp lệch giá: **hỏi sếp, ghi ngày giờ câu trả lời**, đừng tự chọn bên,
+    và so đủ 4 nguồn (ảnh menu · menu-data.js · `menu_items` · `SLIP_MENU`).
+  - **Số trên ảnh trang 4 + 22 đã sửa cho khớp máy tính tiền (17/12/2026, sếp chốt: "Sửa giá theo máy tính tiền là đúng"):** trang 4
+    200/260/160 (bản thợ in 14/10 ghi 199/259/158), trang 22 Sài Gòn Chill 24K (bản cũ 27K; máy tính tiền chỉ còn bán lon lùn 24K;
+    `menu-data.js` đổi theo). Sửa thẳng trên 4 cỡ webp của mỗi trang, file gốc của thợ in VẪN mang giá cũ ⇒ nhận file mới hoặc chạy
+    lại `tao-anh-menu.js` thì soi lại số hai trang này trước khi đưa lên.
+  - ⚠️ **Ảnh menu trang 3 CHƯA khớp chữ** (giữ, chờ thợ in gửi file mới): bản in 18/10 không có Ốc. Có file mới →
+    `node scripts/tao-anh-menu.js` → bundle như mục flipbook.
+    Alt ảnh tả đúng thứ trong ảnh nên alt trang 3 KHÔNG nhắc ốc cho tới khi đổi ảnh. Tên tiếng Anh in trên menu cũ: "Stuffed Snails".
+  - **Trang 2 đổi 14/12/2026 (sếp Tuấn gửi ảnh, chốt "tramdungchill.vn, thay trang 2")**: trang "BÒ / Beef" bản in **Tiệm Nướng &
+    Chill Xóm Lèo**, in hotline **0764 527 336** (số Xóm Lèo — sếp chấp nhận hiện trên web Trạm) — Kobe 209K · Okachi 229K · Ba Chỉ Bò
+    Cuộn Nấm Kim Châm 137K, cả ba Best Seller (khớp `menu-data.js`). Trang 2 cũ (Kobe · Okachi · Ba Chỉ Bò Nướng Muối Tiêu 155K · Vếu
+    Heo Ướp Sate 145K) cất ở `plans/menu-cu/` (gitignore). Từ đây **Ba Chỉ Bò Nướng Muối Tiêu + Vếu Heo Ướp Sate không còn ảnh trang
+    nào**, nhưng `menu-data.js` (JSON-LD + noscript) vẫn khai — chờ sếp nói 2 món còn bán không. Ảnh mới 1087×1447 được đệm đen trên/dưới
+    thành 1087×1536 cho cùng tỉ lệ trang sách (ảnh hẹp hơn 1600 nên không có bản 1600w).
+  - Đếm lại giá thì nhớ: "199K VND/person" trong blog-data.js là giá quán K-BBQ khác (không phải món quán), ví dụ `199K`
+    trong docs/HOW-TO-UPDATE.md là mẫu. Từ điển `data/ban-dich/*.json` còn khoá câu mang giá cũ — cố ý, xem mục "Đa ngôn ngữ".
+  Nếu quán thật có nhiều hơn, bổ sung vào menu-data.js rồi chạy generator, mọi chỗ tự khớp.
+- **Đánh giá:** 4,8/5 sao · **7.344 lượt** (GBP, đọc 18/10/2026 — tổng 5 mức sao 6.702+223+121+78+220; 04/09 là 7.060;
+  Google có tỉa bớt review, 24/08 từng thấy 7.123). Đổi số: `node scripts/normalize-review-count.js <số> <YYYY-MM-DD>` — script
+  KHÔNG bắt dạng "N lượt" trong `data/blog-seo.js`, `data/blog-data.js`, `llms.txt`, `data/schema-data.js` (count) → sửa tay 4 file đó.
+- ⚠️ **Nguồn chuẩn cho mọi con số:** `data/facts.json`. Đừng chép số từ bài cũ —
+  kiểm bằng `node scripts/check-facts.js` và `node scripts/seo-geo-verify.js`.
