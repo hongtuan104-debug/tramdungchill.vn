@@ -384,6 +384,10 @@ html {
     font-size: 0.95rem;
     line-height: 1.7;
 }
+/* Luật chung `a { color: inherit }` làm link giữa câu ("Zalo của quán") trông y như chữ thường,
+   khách không biết bấm được (26/12/2026). Nền tối dùng --gold, FAQ nền sáng dùng --gold-on-light. */
+.dip-pricing-detail a { color: var(--gold); font-weight: 600; }
+.faq-item > p a { color: var(--gold-on-light); font-weight: 600; }
 
 /* Steps */
 .dip-steps {

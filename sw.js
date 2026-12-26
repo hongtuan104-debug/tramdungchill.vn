@@ -46,13 +46,13 @@
    Sửa danh sách precache trong chính script đó rồi chạy node scripts/bundle-js.js.
    URL kèm ?v= là BẮT BUỘC: bộ xử lý fetch bên dưới khớp URL chính xác, ghi
    URL trần trong khi trang gọi URL có vân tay = precache không bao giờ dùng được. */
-const CACHE_NAME = 'tdc-v13-ac3fb4ba';
+const CACHE_NAME = 'tdc-v13-625f37fb';
 const STATIC_ASSETS = [
     '/index.html',
     '/dist/common.min.js?v=02746005',
     '/dist/index.min.js?v=ec2c2706',
     '/data/site-config.js?v=bb8bc302',
-    '/data/translations.js?v=d83426ef',
+    '/data/translations.js?v=e7b3ee70',
     '/manifest.json',
     '/assets/images/favicon.svg'
 ];

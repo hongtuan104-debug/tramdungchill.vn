@@ -6663,7 +6663,7 @@ const BLOG_ARTICLES = [
 
 <ul>
   <li><strong>Chi phí setup:</strong> 0 đồng. Quán nhận cọc 200.000đ khi bạn chốt lịch và hoàn lại sau khi ăn xong; đặt bàn ăn bình thường thì không cần cọc.</li>
-  <li><strong>Báo trước:</strong> tối thiểu 1 ngày qua Zalo 0989.765.070 cho setup cơ bản; mùa Noel đông khách, concept cầu kỳ nên nhắn sớm hơn.</li>
+  <li><strong>Báo trước:</strong> tối thiểu 1 ngày qua <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a> hoặc gọi 0989.765.070 cho setup cơ bản; mùa Noel đông khách, concept cầu kỳ nên nhắn sớm hơn.</li>
   <li><strong>Giữ bí mật:</strong> nhắn riêng cho quán, ghi rõ concept và yêu cầu giữ bí mật, quán sẽ không để lộ với người còn lại.</li>
 </ul>
 
@@ -6698,12 +6698,12 @@ const BLOG_ARTICLES = [
 
 <p>Muốn có bàn view cho buổi hẹn đêm Noel, hãy đặt sớm và ghi chú rõ dịp (hẹn hò, kỷ niệm hay cầu hôn) để quán sắp chỗ phù hợp.</p>
 
-<p>Đặt trên <a href="/#booking">website</a> hoặc gọi, nhắn Zalo <a href="tel:0989765070">0989.765.070</a>; quán xác nhận qua Zalo trong khoảng 15 phút nếu bạn đặt trong giờ mở cửa 15:00–23:00. Trạm Dừng Chill ở 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 7 km, có bãi đỗ xe miễn phí cho xe máy và ô tô con. Muốn đọc thêm về hẹn hò ở quán ngoài mùa Noel, xem bài <a href="hen-ho-da-lat.html">hẹn hò Đà Lạt: bữa tối ngắm tàu và nhà lồng</a>; còn muốn đi trọn buổi tối 24/12 thì xem <a href="noel-da-lat-di-dau-an-gi.html">Noel Đà Lạt đi đâu, ăn gì</a>.</p>
+<p>Đặt trên <a href="/#booking">website</a> hoặc gọi <a href="tel:0989765070">0989.765.070</a>, nhắn <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a>; quán xác nhận qua Zalo trong khoảng 15 phút nếu bạn đặt trong giờ mở cửa 15:00–23:00. Trạm Dừng Chill ở 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 7 km, có bãi đỗ xe miễn phí cho xe máy và ô tô con. Muốn đọc thêm về hẹn hò ở quán ngoài mùa Noel, xem bài <a href="hen-ho-da-lat.html">hẹn hò Đà Lạt: bữa tối ngắm tàu và nhà lồng</a>; còn muốn đi trọn buổi tối 24/12 thì xem <a href="noel-da-lat-di-dau-an-gi.html">Noel Đà Lạt đi đâu, ăn gì</a>.</p>
 
 <p>Một câu hỏi quan trọng không cần một khung cảnh hoàn hảo, nhưng có tuyết, có đèn và có pháo hoa thì người nghe sẽ nhớ thêm rất lâu.</p>`,
         _faq: [
             { q: "Cầu hôn đêm Noel ở Trạm Dừng Chill có mất phí setup không?", a: "Không. Setup cầu hôn miễn phí, gồm bảng “Marry Me?” hoặc câu nói riêng, trang trí bàn, ưu tiên bàn view và hỗ trợ ghi lại khoảnh khắc. Quán nhận cọc 200.000đ khi chốt lịch và hoàn lại sau khi ăn xong." },
-            { q: "Cần báo trước bao lâu để quán chuẩn bị cầu hôn mùa Noel?", a: "Tối thiểu 1 ngày qua Zalo 0989.765.070 cho setup cơ bản. Mùa Noel đông khách nên concept cầu kỳ hãy nhắn sớm hơn." },
+            { q: "Cần báo trước bao lâu để quán chuẩn bị cầu hôn mùa Noel?", a: "Tối thiểu 1 ngày qua Zalo của quán hoặc gọi 0989.765.070 cho setup cơ bản. Mùa Noel đông khách nên concept cầu kỳ hãy nhắn sớm hơn." },
             { q: "Hẹn hò Noel Đà Lạt nên đến lúc mấy giờ?", a: "Nên đến khoảng 16:00 để chụp ảnh đôi và ngắm hoàng hôn, rồi ngồi tới khi nhà lồng lên đèn từ khoảng 18:30. Ngày thường, sau 19:30 khách vãn và không gian yên tĩnh hơn." },
             { q: "Hai người ăn tối đêm Noel hết bao nhiêu?", a: "Khoảng 300.000đ–800.000đ cho hai người, vì mức chi phổ biến là 150.000đ–400.000đ một người, đã gồm VAT. Đêm 24/12 không phụ thu." },
             { q: "Khu Noel ở Trạm Dừng Chill mở tới ngày nào?", a: "Khu tàu Giáng Sinh mở tới hết 31/12/2026, ai cũng vào chụp ảnh miễn phí. Mùa Noel năm nay, tối nào quán cũng bắn pháo hoa." }

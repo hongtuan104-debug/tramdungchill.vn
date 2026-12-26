@@ -2690,6 +2690,9 @@ const CAU_AEO = (() => {
             for (const m of s.matchAll(/zaloOa\s*(?:\|\||=)\s*["'](\d+)["']/g)) if (m[1] !== N.ZALO_OA) pham.push(rel(f) + ": mã Zalo OA dự phòng " + m[1] + " ≠ " + N.ZALO_OA);
             if (/zalo\.me\/["'`]\s*\+[^;,\n]{0,80}\?text=/.test(s)) pham.push(rel(f) + ": JS ghép ?text= vào link Zalo — Zalo không điền sẵn tin, để link trơn");
             if (/\.zaloNumber\b/.test(s)) pham.push(rel(f) + ": còn đọc SITE_CONFIG.contact.zaloNumber (số cá nhân) — dùng zaloOa");
+            // Câu chữ cũng vậy (26/12/2026): "nhắn Zalo 0989…" đưa khách về số cá nhân. Viết "nhắn Zalo của quán hoặc gọi 0989…".
+            const cauSo = s.match(/Zalo(?:\s|&nbsp;|<(?!\/a\b)[^>]+>|số|qua|:)*0989[.\s]?765[.\s]?070/i);
+            if (cauSo) pham.push(rel(f) + ": \"" + cauSo[0].replace(/<[^>]+>|\s+/g, " ").trim() + "\" — ghép Zalo với số điện thoại, khách sẽ nhắn vào số cá nhân");
         }
         if (!soOa) pham.push("không thấy link Zalo OA nào trên trang tiếng Việt");
     }
