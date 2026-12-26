@@ -36,6 +36,7 @@ const COMMON_FILES = [
 
 const INDEX_FILES = [
     "js/hero.js",
+    "js/lop-3d.js",      // the nghieng theo chuot (26/12/2026)
     "js/gallery.js",
     "js/booking.js",
     "js/sticky-tiktok.js"

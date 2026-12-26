@@ -4,7 +4,7 @@
 > Tệp này chỉ giữ luật lúc nào cũng cần. Lý do, số đo và từng lỗi đã gặp nằm ở `docs/so-tay/`:
 > **đọc đúng tệp theo bảng dưới TRƯỚC khi sửa vùng đó.**
 > Chú thích trong mã ghi «CLAUDE.md bug #24» hay «#24» ⇒ tra số trong `docs/so-tay/README.md`.
-> Lỗi mới sửa xong ⇒ ghi vào sổ tay đúng chủ đề (số kế tiếp là #64); ở đây chỉ thêm 1 dòng nếu nó thành luật luôn cần.
+> Lỗi mới sửa xong ⇒ ghi vào sổ tay đúng chủ đề (số kế tiếp là #65); ở đây chỉ thêm 1 dòng nếu nó thành luật luôn cần.
 
 ## Sắp đụng gì → đọc gì trước
 
@@ -13,7 +13,7 @@
 | Chữ, số liệu, giá, ảnh, bài blog | `thong-tin-quan.md` + `noi-dung.md` | 0 16 25 34 38–42 44 49 55–57 |
 | Form đặt bàn, nút gọi / Zalo, pixel, GA4, Apps Script | `do-luong-dat-ban.md` | 3 4 9 20 35 37 53 60 61 |
 | CSS, JS chạy lúc tải, ảnh đầu trang, tốc độ | `toc-do-tai.md` | 6 7 8 10 17 19 21–24 26 28 29 31 46 |
-| Giao diện, hiệu ứng, mùa Noel / Tết, cỡ điện thoại | `giao-dien.md` | 30 43 45 47 48 50 51 |
+| Giao diện, hiệu ứng, mùa Noel / Tết, cỡ điện thoại | `giao-dien.md` | 30 43 45 47 48 50 51 64 |
 | Schema, meta, sitemap, lập chỉ mục, AI Search | `schema-seo.md` | 11–15 32 33 36 52 54 58 59 |
 | Footer, nav, menu ảnh, vân tay, service worker | `trang-tu-sinh.md` | 1 2 |
 | Trang nước ngoài, bản dịch, hreflang | `da-ngon-ngu.md` | |

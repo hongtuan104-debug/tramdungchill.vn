@@ -1,7 +1,7 @@
 # Sổ tay web tramdungchill.vn
 
 > Mục lục: luật luôn cần ở `CLAUDE.md`, còn lý do + số đo + từng lỗi nằm trong các tệp dưới. Thêm lỗi mới: chọn tệp đúng chủ đề,
-> đánh số kế tiếp (#64…), thêm 1 dòng vào bảng này. Repo công khai ⇒ không ghi thông tin cá nhân, IP, mật mã.
+> đánh số kế tiếp (#65…), thêm 1 dòng vào bảng này. Repo công khai ⇒ không ghi thông tin cá nhân, IP, mật mã.
 
 | Tệp | Nội dung |
 |---|---|
@@ -84,3 +84,4 @@
 | 61 | Gửi form xong không báo "thành công" nữa, mà báo "Còn một bước: nhắn quán trên Zalo" | [`do-luong-dat-ban.md`](do-luong-dat-ban.md) |
 | 62 | Rà Impeccable lượt 2: phông Be Vietnam Pro, nền "Sương Đà Lạt", bỏ nhãn vé, bớt gạch dài | [`giao-dien.md`](giao-dien.md) |
 | 63 | Bản /en/ mất sạch link tới 2 bài viết gốc tiếng Anh | [`da-ngon-ngu.md`](da-ngon-ngu.md) |
+| 64 | Trang chủ kiểu 3D bằng CSS thuần, nút đồng dày trên toàn site | [`giao-dien.md`](giao-dien.md) |

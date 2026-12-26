@@ -46,6 +46,7 @@ document.addEventListener('DOMContentLoaded', async function() {
         if (typeof initHeroVideo === 'function') initHeroVideo();
         if (typeof initHeroParticles === 'function') initHeroParticles();
         if (typeof initDemKhiGan === 'function') initDemKhiGan();
+        if (typeof initLop3D === 'function') initLop3D();
         if (typeof initLazyImages === 'function') initLazyImages();
         if (typeof initGalleryLightbox === 'function') initGalleryLightbox();
         if (typeof initBookingForm === 'function') initBookingForm();

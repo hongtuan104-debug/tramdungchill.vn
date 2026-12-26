@@ -341,3 +341,16 @@
      Đếm: `plans/cong-cu-phong/dem-gach.js <url> [rộng]`. Viết câu mới trên trang chủ thì tránh "—", dùng dấu khác.
    - Bot đóng dấu "Cập nhật" cho trang chủ 7 thứ tiếng (chữ đổi thật) — đúng. ⚠️ Chạy `cap-nhat-lastmod.js` tay mà quên `--kiem-tra` là nó
      GHI `sitemap.xml` + `data/dau-van-noi-dung.json` (đã lỡ một lần, hoàn tác bằng `git checkout` 2 file đó).
+
+64. **Trang chủ kiểu 3D bằng CSS thuần, nút đồng dày trên toàn site** (26/12/2026 — sếp Tuấn "chỉnh sửa giao diện trang web thành kiểu 3D",
+   xem bản thử rồi duyệt đưa lên web cùng ngày). Không dùng Three.js hay thư viện nào (#51).
+   - **Nằm ở đâu:** khối "LOP 3D" CUỐI `css/style.css` (đứng sau A+C và wow, #45) · `js/lop-3d.js` (nghiêng theo chuột, nằm trong
+     `INDEX_FILES`, gọi ở `js/app.js`). Muốn gỡ cả lớp: xoá khối CSS + file JS + 2 dòng gọi, trả lại critical CSS bên dưới.
+   - **Bản chép:** bóng `.btn-golden` trong critical CSS `index.html` phải khớp nút dày ở style.css.
+   - **Nghiêng theo chuột** chỉ chạy khi có chuột thật (`hover:hover` + `pointer:fine`) và không bật giảm chuyển động; không đọc bố cục
+     lúc tải (#26). Điện thoại dùng `animation-timeline: view()`; máy không hỗ trợ thì thẻ đứng yên, vẫn thấy bề dày.
+   - ⚠️ **Form đặt bàn cố ý để phẳng** — ô nhập bị nghiêng thì khách khó bấm. Thẻ đang đọc trên điện thoại nằm phẳng ở quãng 28–66%.
+   - ⚠️ Góc nghiêng thẻ có chữ giữ ≤ 7deg (11deg chữ nhỏ bị gợn). Thẻ dựng lên trên điện thoại dùng góc +34deg kèm phối cảnh riêng từng
+     thẻ; đặt góc âm hay phối cảnh chung cả lưới là thẻ phình quá mép màn hình.
+   - Đo cục bộ bản thử (4G chậm + CPU 4×, 412px, 3 lượt): LCP 2.024ms → 2.004ms, CLS ngang nhau ở 320/412/1366px; `style.min.css` nén
+     28,9 → 30,5 KB. Chưa thử Safari / iPhone thật, chưa đo INP.

@@ -7162,3 +7162,209 @@ body.sticky-bar-active .fab-contact {
     .perk-card h3 { font-size: 1.08rem; margin: 2px 0 4px; }
     .perk-card p { font-size: 0.86rem; line-height: 1.6; }
 }
+
+/* ==========================================================================
+   LOP 3D (26/12/2026, sep Tuan: "chinh giao dien thanh kieu 3D")
+   Do day + phoi canh bang CSS thuan, khong thu vien. Dat CUOI file cho thang
+   A+C va wow. Quy uoc:
+   - Chi transform / translate / box-shadow / text-shadow: khong doi kich thuoc
+     phan tu nao luc tai trang nen khong sinh CLS.
+   - May tinh: the nghieng theo chuot, js/lop-3d.js ghi --rx --ry.
+   - Dien thoai: the dung len / xoay theo tay cuon bang animation-timeline view()
+     (chay tren compositor); trinh duyet khong ho tro thi dung yen, van co do day.
+   - Form dat ban CO Y de phang: o nhap nghieng thi kho bam, kho doc.
+   - Phan tu muon con cua no noi ra (translateZ) thi KHONG duoc overflow:hidden.
+   ========================================================================== */
+
+/* --- 1. Nut bien dong: co thanh day, bam la lun xuong --- */
+.btn-golden:not(.menu-preview-cta, .map-info-card *, .reviews-cta *),
+.sticky-book-btn,
+.booking-zalo-quick {
+    --canh: #7A5718;
+    --day: 5px;
+    box-shadow: inset 0 1px 0 rgba(255,250,230,.85), inset 0 -2px 3px rgba(110,78,18,.25),
+                0 var(--day) 0 var(--canh), 0 calc(var(--day) + 9px) 16px -5px rgba(20,14,6,.55);
+    transition: transform .16s var(--ease), box-shadow .16s var(--ease), filter .3s var(--ease);
+}
+.sticky-book-btn { --day: 4px; }
+.booking-zalo-quick { --canh: #00409E; }
+.btn-golden:not(.menu-preview-cta, .map-info-card *, .reviews-cta *):is(:hover, :focus-visible),
+.sticky-book-btn:is(:hover, :focus-visible),
+.booking-zalo-quick:is(:hover, :focus-visible) {
+    box-shadow: inset 0 1px 0 rgba(255,250,230,.85), inset 0 -2px 3px rgba(110,78,18,.25),
+                0 calc(var(--day) + 2px) 0 var(--canh), 0 calc(var(--day) + 15px) 22px -6px rgba(20,14,6,.55);
+}
+@media (hover: hover) {
+    .btn-golden:not(.menu-preview-cta, .map-info-card *, .reviews-cta *):hover,
+    .sticky-book-btn:hover,
+    .booking-zalo-quick:hover { transform: translateY(-2px); }
+}
+.btn-golden:not(.menu-preview-cta, .map-info-card *, .reviews-cta *):active,
+.sticky-book-btn:active,
+.booking-zalo-quick:active {
+    transform: translateY(calc(var(--day) - 1px));
+    box-shadow: inset 0 2px 4px rgba(90,60,10,.45), 0 1px 0 var(--canh), 0 3px 6px -2px rgba(20,14,6,.5);
+}
+
+/* --- 2. Hero: ten quan thanh chu noi khoi; ca khoi chu nghieng nhe theo chuot --- */
+.hero-title-main {
+    text-shadow: 0 1px 0 #E9CE96, 0 2px 0 #D3AE66, 0 3px 0 #B78D42, 0 4px 0 #94692A, 0 5px 0 #6E4B1B,
+                 0 6px 0 #4C3312, 0 12px 14px rgba(0,0,0,.6);
+}
+.hero-content { transform-style: preserve-3d; }
+
+/* --- 3. Khung phoi canh chung cho cac luoi the --- */
+#home ~ section :is(.exp-timeline, .perks-grid, .story-grid) { perspective: 1300px; }
+#home ~ section :is(.exp-card, .perk-card) {
+    --canh: #C3CFC9;
+    --canh2: #A9B8B1;
+    transform-style: preserve-3d;
+    overflow: visible;
+    box-shadow: 0 2px 0 var(--canh), 0 4px 0 var(--canh), 0 6px 0 var(--canh2), 0 7px 0 var(--canh2),
+                0 26px 34px -16px rgba(32,40,36,.42);
+}
+
+/* --- 4. Ba the trai nghiem: dat vong cung nhu ba o cua toa tau --- */
+#home ~ #experience .exp-card-img { overflow: visible; transform-style: preserve-3d; }
+#home ~ #experience .exp-card-img img { border-radius: calc(var(--radius-xl) - 1px) calc(var(--radius-xl) - 1px) 0 0; }
+#home ~ #experience .exp-card-img img,
+#home ~ #experience .exp-card:hover .exp-card-img img { transform: none; }
+#home ~ #experience .exp-time-badge { transform: translateZ(46px); box-shadow: 0 10px 14px -6px rgba(0,0,0,.55); }
+
+/* --- 5. The dac quyen: icon la dong xu dong co canh day, noi khoi mat the --- */
+#home ~ section .perk-icon {
+    transform: translateZ(34px);
+    box-shadow: inset 0 0 0 2px rgba(255,241,204,.6), inset 0 0 0 4px rgba(138,98,34,.24),
+                0 2px 0 #A67A2C, 0 4px 0 #8A6220, 0 5px 0 #6E4C16, 0 14px 14px -4px rgba(60,40,10,.42);
+    transition: transform .7s var(--ease);
+}
+#home ~ section .perk-badge { transform: translateZ(22px); box-shadow: 0 3px 0 #8E0031; }
+
+/* --- 6. Anh cau chuyen: khung tranh day dung nghieng, bien nam noi han ra ngoai --- */
+#home ~ #story .story-image {
+    overflow: visible;
+    transform-style: preserve-3d;
+    box-shadow: 1px 1px 0 #6B5138, 2px 2px 0 #6B5138, 3px 3px 0 #614931, 4px 4px 0 #614931, 5px 5px 0 #57412B,
+                6px 6px 0 #57412B, 7px 7px 0 #4B3724, 8px 8px 0 #4B3724, 30px 38px 44px -14px rgba(30,20,10,.5);
+}
+#home ~ #story .story-image img { border-radius: inherit; }
+#home ~ #story .story-image:hover img { transform: none; }
+#home ~ #story .story-badge { transform: translateZ(56px); box-shadow: 0 16px 20px -8px rgba(0,0,0,.65); }
+
+/* --- 7. Quyen menu gap: 4 trang noi nhau zic zac, dung tren mat ban.
+   Hai canh cham nhau o cung do sau nen chi can keo lai phan be ngang hut do goc xoay:
+   1 - cos(18deg) = 4,9% be rong moi trang. Hang 4 trang: 7,34 / 2,45%; dien thoai 2 trang: 2,45%. --- */
+#home ~ #menu .menu-preview-grid { gap: 0; perspective: 1500px; perspective-origin: 50% 30%; max-width: 1040px; margin-bottom: 52px; }
+#home ~ #menu .menu-preview-page {
+    --g: 18deg;
+    --bong: linear-gradient(90deg, rgba(255,226,168,.13), rgba(0,0,0,0) 45%, rgba(0,0,0,.5));
+    position: relative;
+    border-radius: 0;
+    transform: translateX(var(--x, 0%)) rotateY(var(--g));
+    box-shadow: 0 2px 0 #20160C, 0 4px 0 #20160C, 0 34px 30px -18px rgba(30,18,6,.62);
+    transition: transform .55s var(--ease);
+}
+#home ~ #menu .menu-preview-page:nth-child(even) {
+    --g: -18deg;
+    --bong: linear-gradient(270deg, rgba(255,226,168,.1), rgba(0,0,0,0) 45%, rgba(0,0,0,.42));
+}
+#home ~ #menu .menu-preview-page::after { content: ""; position: absolute; inset: 0; background: var(--bong); pointer-events: none; transition: opacity .4s; }
+#home ~ #menu .menu-preview-page:nth-child(1) { --x: 7.34%; }
+#home ~ #menu .menu-preview-page:nth-child(2) { --x: 2.45%; }
+#home ~ #menu .menu-preview-page:nth-child(3) { --x: -2.45%; }
+#home ~ #menu .menu-preview-page:nth-child(4) { --x: -7.34%; }
+@media (max-width: 700px) {
+    #home ~ #menu .menu-preview-grid { row-gap: 26px; perspective: 900px; }
+    #home ~ #menu .menu-preview-page:nth-child(odd) { --x: 2.45%; }
+    #home ~ #menu .menu-preview-page:nth-child(even) { --x: -2.45%; }
+}
+#home ~ #menu .menu-preview-page:focus-visible { transform: translateZ(60px); z-index: 2; }
+@media (hover: hover) {
+    #home ~ #menu .menu-preview-page:hover { transform: translateX(var(--x, 0%)) translateZ(70px) rotateY(0deg); z-index: 2; }
+}
+#home ~ #menu .menu-preview-page:is(:hover, :focus-visible)::after { opacity: 0; }
+
+/* --- 8. TikTok: ba chiec dien thoai dung vong cung --- */
+#home ~ #tiktok .tiktok-grid { perspective: 1100px; }
+#home ~ #tiktok .tiktok-item {
+    --s: 1;
+    border: 5px solid #14121B;
+    border-radius: 26px;
+    box-shadow: 0 0 0 1.5px #6C6780, calc(var(--s) * 3px) 2px 0 1px #3B3749, calc(var(--s) * 6px) 3px 0 1px #2A2736,
+                0 40px 40px -18px rgba(0,0,0,.75);
+}
+#home ~ #tiktok .tiktok-item:nth-child(3) { --s: -1; }
+#home ~ #tiktok .tiktok-item:nth-child(2) { --s: 0; }
+
+/* --- 9. The danh gia, khung tau, khung dem, cau hoi: co canh day --- */
+#home ~ #review .review-card {
+    box-shadow: 0 2px 0 #B9B5C4, 0 4px 0 #A29DB0, 0 6px 0 #8A859A, 0 24px 28px -12px rgba(0,0,0,.6);
+}
+#home ~ #faq .faq-item { box-shadow: 0 4px 0 rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.08); }
+
+/* --- 10. May tinh: phoi canh san + nghieng theo chuot --- */
+@media (min-width: 901px) {
+    #home ~ #experience .exp-card { --nen: 0deg; }
+    #home ~ #experience .exp-card:first-child { --nen: 7deg; }
+    #home ~ #experience .exp-card:last-child { --nen: -7deg; }
+    #home ~ #experience .exp-card.visible { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, var(--nen))); }
+    #home ~ #story .story-image { transform: rotateX(var(--rx, 2deg)) rotateY(var(--ry, 13deg)); transition: transform .5s var(--ease); }
+    #home ~ section .perk-card { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+}
+@media (min-width: 769px) {
+    #home ~ #tiktok .tiktok-item { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, var(--nen, 0deg))); }
+    #home ~ #tiktok .tiktok-item:nth-child(1) { --nen: 26deg; }
+    #home ~ #tiktok .tiktok-item:nth-child(2) { translate: 0 0 50px; }
+    #home ~ #tiktok .tiktok-item:nth-child(3) { --nen: -26deg; }
+    #home ~ #review .review-card { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    #home ~ section .perk-card:hover .perk-icon { transform: translateZ(48px) rotateY(360deg); }
+    #home ~ section .nghieng { transition: transform .14s linear, box-shadow .4s, opacity .7s; }
+    #gallery .gallery-item.visible.nghieng { transition: transform .14s linear, rotate .5s, scale .5s, translate .45s; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+    .hero.nghieng .hero-content { transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+    .hero .hero-content { transition: transform .35s ease-out; }
+}
+
+/* --- 11. The do nam xuong ban roi dung day khi hien ra (may tinh) --- */
+@media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
+    #home ~ #experience .exp-card.reveal:not(.visible) { transform: translateY(60px) rotateX(-38deg); }
+    #home ~ #experience .exp-card.reveal { transition: transform .9s cubic-bezier(.16,1,.3,1), opacity .5s; transform-origin: 50% 100%; }
+}
+
+/* --- 12. Dien thoai: chuyen dong theo tay cuon ---
+   Luoi mot cot rat cao: tam phoi canh chung cua luoi nam xa the dang xem lam the meo, nen bo di,
+   moi the mang perspective() cua chinh no. Goc duong (dinh the nga ra sau) de the khong phinh qua mep man. --- */
+@media (max-width: 900px) {
+    #home ~ section :is(.exp-timeline, .perks-grid, .story-grid) { perspective: none; }
+    #home ~ #experience .exp-time-badge { transform: translateZ(12px); }
+    #home ~ section .perk-icon { transform: translateZ(12px); }
+    #home ~ #story .story-badge { transform: translateZ(30px); }
+}
+@supports (animation-timeline: view()) {
+    @media (max-width: 900px) and (prefers-reduced-motion: no-preference) {
+        #home ~ #experience .exp-card.visible,
+        #home ~ section .perk-card,
+        #home ~ #story .story-image {
+            animation: bDung linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 42%;
+            transform-origin: 50% 100%;
+        }
+        #home ~ #story .story-image { animation-name: bXoay; animation-range: cover 0% cover 100%; transform-origin: 50% 50%; }
+    }
+    @media (max-width: 768px) and (prefers-reduced-motion: no-preference) {
+        #home ~ #tiktok .tiktok-item,
+        #home ~ #review .review-card {
+            animation: bVong linear both;
+            animation-timeline: view(inline);
+        }
+    }
+}
+@keyframes bDung { from { transform: perspective(900px) rotateX(34deg); } to { transform: perspective(900px) rotateX(0deg); } }
+@keyframes bXoay { from { transform: perspective(900px) rotateY(-16deg); } to { transform: perspective(900px) rotateY(16deg); } }
+@keyframes bVong {
+    from { transform: perspective(700px) rotateY(-34deg) scale(.9); }
+    28%, 66% { transform: perspective(700px); }
+    to { transform: perspective(700px) rotateY(34deg) scale(.9); }
+}
