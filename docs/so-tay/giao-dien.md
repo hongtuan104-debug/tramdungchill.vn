@@ -148,6 +148,8 @@
    trạng thái "ngủ"; không ai phải push đúng ngày. Khung: **Noel 01/12 → 01/01**, **Tết 15 tháng Chạp → Rằm tháng Giêng** (2027: 22/01 →
    20/02, Mùng 1 = 06/02). Xem trước bất cứ lúc nào: **`?mua=noel` · `?mua=tet` · `?mua=tat`** (giữ trong sessionStorage `tdc-mua`).
    `node scripts/mua-le.js` in lịch 5 năm.
+   - **Năm nay đổi sớm (sếp Tuấn 26/12/2026: "hết noel rồi, qua tết thôi")**: Noel dừng hết 25/12, Tết bật từ 26/12/2026 → 20/02/2027.
+     Khai ở `rieng` trong `data/mua-le.json` (đè ngày cho MỘT năm); các năm sau vẫn theo khung trên.
    - **Nguồn:** `data/mua-le.json` (khung ngày + chữ mùa trên thanh "Đặt bàn online", vi + en) · `scripts/mua-le.js` (âm lịch Hồ Ngọc Đức
      múi +7, sinh đoạn script đầu trang, ghép tàu mùa) · `css/mua-noel.css`, `css/mua-tet.css` · hình thô trong `css/mua/*.svg`.
      ⚠️ **Không chép lịch Tết Trung Quốc**: 2030 Việt Nam Mùng 1 = 02/02, Trung Quốc 03/02. R31 kiểm mốc 2026/2027/2030.

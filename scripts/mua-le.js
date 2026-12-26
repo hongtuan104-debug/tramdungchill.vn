@@ -107,16 +107,21 @@ function amSangDuong(ngay, thang, nam) {
 // ── Bảng mùa ─────────────────────────────────────────────────────
 const soNgay = (d, m, y) => y * 10000 + m * 100 + d;              // 20270206
 const tuMMDD = (s, y) => { const [m, d] = s.split("-").map(Number); return soNgay(d, m, y); };
+/** Ngày riêng của một năm (data/mua-le.json → rieng), không khai thì trả về ngày theo khung thường. */
+function rieng(ten, nam, khoa, macDinh) {
+    const r = ((CAU_HINH.rieng || {})[ten] || {})[nam];
+    return r && r[khoa] ? +r[khoa].replace(/-/g, "") : macDinh;
+}
 function tet(namTet) {
     const c = CAU_HINH.tet;
     // tháng 12 (Chạp) thuộc năm âm TRƯỚC Tết, tháng Giêng thuộc năm Tết
     const am = ([d, m]) => soNgay(...amSangDuong(d, m, m >= 11 ? namTet - 1 : namTet));
-    return ["tet", am(c.tuAm), am(c.loiDenAm), am(c.denAm)];
+    return ["tet", rieng("tet", namTet, "tu", am(c.tuAm)), am(c.loiDenAm), am(c.denAm)];
 }
 function noel(nam) {
     const c = CAU_HINH.noel;
     const qua = (s) => (tuMMDD(s, nam) < tuMMDD(c.tu, nam) ? nam + 1 : nam);  // "01-01" < "12-01" → năm sau
-    return ["noel", tuMMDD(c.tu, nam), tuMMDD(c.loiDen, qua(c.loiDen)), tuMMDD(c.den, qua(c.den))];
+    return ["noel", tuMMDD(c.tu, nam), tuMMDD(c.loiDen, qua(c.loiDen)), rieng("noel", nam, "den", tuMMDD(c.den, qua(c.den)))];
 }
 /** Hàng [tên, từ, hết-chữ-mùa, đến] (số yyyymmdd, gồm cả hai đầu). Chỉ phụ thuộc NĂM build
  *  → build lại trong cùng năm ra y hệt, không làm 141 bài blog đổi vô cớ. */
