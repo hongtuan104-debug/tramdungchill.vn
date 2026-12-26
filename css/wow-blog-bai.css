@@ -100,3 +100,28 @@ a.blog-related-card::after{top:30px;right:30px;width:46px;height:24px;opacity:.5
    keyframes. Hai animation opacity tren cung phan tu thi Chrome khong ghep lop duoc ca hai (compositeFailed),
    chay tren main thread ~16s dung luc khach bat dau doc. Moc % = giay / 15,6s. */
 @keyframes bdDauBai{0%{opacity:0}1.69%{opacity:.6}2.31%{opacity:.08}3.69%{opacity:.85}4.31%{opacity:.35}7.69%{opacity:1;animation-timing-function:ease-in-out}30.77%{opacity:.35;animation-timing-function:ease-in-out}53.85%{opacity:1;animation-timing-function:ease-in-out}76.92%{opacity:.35;animation-timing-function:ease-in-out}to{opacity:1}}
+
+/* LOP 3D (26/12/2026): anh dau bai la khung tranh day, anh trong bai + muc luc + the goi y co canh day.
+   Bai blog khong nap common.min.js nen the goi y nghieng bang :hover thuan CSS. Chu trong bai de phang. */
+.blog-post-cover img { box-shadow: 0 2px 0 #6B5138, 0 4px 0 #614931, 0 6px 0 #57412B, 0 9px 0 #4B3724, 0 34px 38px -16px rgba(30,20,10,.5); }
+.blog-post-body img,
+.blog-post-body .anh-nguon { box-shadow: 0 1px 0 #D5DDD9, 0 3px 0 #BAC6C0, 0 5px 0 #9FADA6, 0 24px 28px -14px #3C281480; }
+.blog-post-body .anh-nguon img { box-shadow: none; }
+.blog-post-body .toc { box-shadow: 0 2px 0 #C3CFC9, 0 4px 0 #A9B8B1, 0 20px 26px -16px #3C281466; }
+a.blog-related-card { box-shadow: 0 1px 0 #D5DDD9, 0 3px 0 #BAC6C0, 0 5px 0 #9FADA6, 0 22px 28px -14px #23120699; }
+.blog-cta-cuoi .btn-golden { box-shadow: inset 0 1px 0 rgba(255,250,230,.85), inset 0 -2px 3px rgba(110,78,18,.25), 0 5px 0 #7A5718, 0 16px 30px -8px #FFB45C8C; }
+.blog-cta-cuoi .btn-golden:active { box-shadow: inset 0 2px 4px rgba(90,60,10,.45), 0 1px 0 #7A5718; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    a.blog-related-card { transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+    a.blog-related-card:hover { transform: perspective(900px) rotateX(5deg) rotateY(-8deg) translateY(-4px); box-shadow: 0 1px 0 #D5DDD9, 0 3px 0 #BAC6C0, 0 6px 0 #9FADA6, 0 32px 36px -14px #231206B3; }
+}
+@supports (animation-timeline: view()) {
+    @media (max-width: 768px) and (prefers-reduced-motion: no-preference) {
+        a.blog-related-card {
+            animation: bDung linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 30%;
+            transform-origin: 50% 100%;
+        }
+    }
+}

@@ -51,9 +51,9 @@ var TRANSLATIONS = {
     'exp.badge.daily': 'Mỗi ngày',
     'exp.occasion.cta': 'Đặt tiệc ngay',
 
-    // Perks - 6 unique services
+    // Perks - 5 unique services
     'perks.tag': 'Đặc quyền dành cho bạn',
-    'perks.title': '6 điều tử tế<br><em>ở Trạm Dừng Chill</em>',
+    'perks.title': '5 điều tử tế<br><em>ở Trạm Dừng Chill</em>',
     'perks.sub': 'Vì khách của Trạm xứng đáng được chăm sóc tận tâm',
     'perks.viral1': 'Viral 251K views',
     'perks.viral2': 'Viral 118K views',
@@ -61,8 +61,6 @@ var TRANSLATIONS = {
     'perks.1.desc': 'Mưa Đà Lạt bất chợt? Đừng lo. Mỗi khách 1 áo mưa free mang về tận nhà.',
     'perks.2.title': 'Mền + lò than sưởi ấm',
     'perks.2.desc': 'Đà Lạt 9 độ? Báo nhân viên, mền tận bàn + lò than sưởi ấm ngay lập tức.',
-    'perks.3.title': 'Trà chờ miễn phí',
-    'perks.3.desc': 'Quán đông phải chờ? Mời bạn ly trà nóng, ngắm hoàng hôn trong lúc đợi bàn.',
     'perks.4.title': 'Phụ để mắt tới bé',
     'perks.4.desc': '"Khách ghé tụi em ăn nướng, con cái để tụi em lo." Nhân viên phụ để mắt tới bé, ba mẹ vẫn là người trông chính. <a href="blog/quan-an-gia-dinh-da-lat.html">Kinh nghiệm đi ăn cùng trẻ nhỏ →</a>',
     'perks.5.title': 'Setup tiệc miễn phí',
@@ -435,9 +433,9 @@ var TRANSLATIONS = {
     'exp.badge.daily': 'Daily',
     'exp.occasion.cta': 'Book a celebration',
 
-    // Perks - 6 unique services
+    // Perks - 5 unique services
     'perks.tag': 'Special perks for you',
-    'perks.title': '6 thoughtful touches<br><em>at Tram Dung Chill</em>',
+    'perks.title': '5 thoughtful touches<br><em>at Tram Dung Chill</em>',
     'perks.sub': 'Because our guests deserve genuine care',
     'perks.viral1': 'Viral 251K views',
     'perks.viral2': 'Viral 118K views',
@@ -445,8 +443,6 @@ var TRANSLATIONS = {
     'perks.1.desc': 'Sudden Da Lat rain? No worries. Each guest gets a free raincoat to take home.',
     'perks.2.title': 'Blankets & charcoal warmers',
     'perks.2.desc': 'Da Lat at 9°C? Just ask — we bring blankets and charcoal warmers right to your table.',
-    'perks.3.title': 'Free welcome tea',
-    'perks.3.desc': 'Restaurant full? Enjoy a hot tea while watching the sunset as you wait for your table.',
     'perks.4.title': 'We help keep an eye on kids',
     'perks.4.desc': '"Come have BBQ, we will look after your kids." Our staff help keep an eye on little ones while parents stay in charge. <a href="blog/quan-an-gia-dinh-da-lat.html">Tips for dining with small children →</a>',
     'perks.5.title': 'Free party setup',

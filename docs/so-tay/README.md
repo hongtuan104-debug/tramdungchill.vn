@@ -84,4 +84,4 @@
 | 61 | Gửi form xong không báo "thành công" nữa, mà báo "Còn một bước: nhắn quán trên Zalo" | [`do-luong-dat-ban.md`](do-luong-dat-ban.md) |
 | 62 | Rà Impeccable lượt 2: phông Be Vietnam Pro, nền "Sương Đà Lạt", bỏ nhãn vé, bớt gạch dài | [`giao-dien.md`](giao-dien.md) |
 | 63 | Bản /en/ mất sạch link tới 2 bài viết gốc tiếng Anh | [`da-ngon-ngu.md`](da-ngon-ngu.md) |
-| 64 | Trang chủ kiểu 3D bằng CSS thuần, nút đồng dày trên toàn site | [`giao-dien.md`](giao-dien.md) |
+| 64 | Giao diện kiểu 3D bằng CSS thuần (trang chủ + trang con); gỡ thẻ "Trà chờ miễn phí" | [`giao-dien.md`](giao-dien.md) |

@@ -31,12 +31,12 @@ const COMMON_FILES = [
     "js/scroll-ui.js",
     "js/fab-contact.js",
     "js/thanh-dat-ban.js",   // thanh đặt bàn + nút lên đầu cho trang con (26/09/2026)
+    "js/lop-3d.js",          // the nghieng theo chuot, moi trang tru bai blog (26/12/2026)
     "js/app.js"
 ];
 
 const INDEX_FILES = [
     "js/hero.js",
-    "js/lop-3d.js",      // the nghieng theo chuot (26/12/2026)
     "js/gallery.js",
     "js/booking.js",
     "js/sticky-tiktok.js"

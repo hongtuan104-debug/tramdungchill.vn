@@ -354,3 +354,12 @@
      thẻ; đặt góc âm hay phối cảnh chung cả lưới là thẻ phình quá mép màn hình.
    - Đo cục bộ bản thử (4G chậm + CPU 4×, 412px, 3 lượt): LCP 2.024ms → 2.004ms, CLS ngang nhau ở 320/412/1366px; `style.min.css` nén
      28,9 → 30,5 KB. Chưa thử Safari / iPhone thật, chưa đo INP.
+   - **Trang con, cùng ngày** (sếp: "làm 3D cho các trang con luôn"): `js/lop-3d.js` chuyển sang `COMMON_FILES`, nghe chuột ở `document` vì thẻ
+     bài trang Blog do JS vẽ sau. Mỗi trang chỉ nạp phần CSS của nó: phần chung (tiêu đề nổi khối, quyển menu có tập giấy dày, FAQ, trang
+     Đường đi) ở mục 14 cuối `style.css` · 4 trang dịp ở cuối `dip-landing.css` · danh sách bài ở `wow-blog-ds.css` · bài viết ở
+     `wow-blog-bai.css` (bài blog không nạp `common.min.js` nên thẻ gợi ý nghiêng bằng `:hover`). Để phẳng: mặt sách menu, chữ trong bài,
+     khung YouTube / bản đồ, mọi form. Đo cục bộ 6 trang × 412/1366px: LCP ngang bản cũ, CLS ≤ 0,003.
+   - ⚠️ Chữ tô màu bằng `background-clip:text` (h1 `em`, dòng giá trang dịp) phải dùng `filter: drop-shadow`; `text-shadow` vẽ đè lên mặt chữ.
+     Thẻ có rule `:hover { transform }` cũ thì rule nghiêng phải đặc hiệu hơn (`.dip-landing .dip-feature.nghieng`).
+   - ⚠️ Thẻ đầu trang Blog không có hiệu ứng dựng lên trên điện thoại: ảnh của nó là phần tử LCP (#46).
+   - **Gỡ thẻ "Trà chờ miễn phí"** khỏi trang chủ (sếp chốt 26/12/2026), mục thành "5 điều tử tế", đủ 7 thứ tiếng. Đừng viết lại lời hứa này.

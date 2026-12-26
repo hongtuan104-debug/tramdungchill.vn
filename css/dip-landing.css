@@ -767,3 +767,71 @@ html {
     margin-left: auto;
     margin-right: 12px;
 }
+
+/* ==========================================================================
+   LOP 3D cho 4 trang dip (26/12/2026, cung bo voi "LOP 3D" cuoi css/style.css; keyframes bDung o do).
+   Form dat ban CO Y de phang. h1 em va dong gia to chu bang background-clip nen dung drop-shadow,
+   text-shadow se ve de len mat chu.
+   ========================================================================== */
+.dip-hero-content h1 { text-shadow: 0 1px 0 #CDBFA8, 0 2px 0 #A8977C, 0 3px 0 #7F6F57, 0 4px 0 #564A39, 0 10px 14px rgba(0,0,0,.6); }
+.dip-hero-content h1 em { text-shadow: none; filter: drop-shadow(0 1.5px 0 #94692A) drop-shadow(0 2px 0 #5A3E16); }
+.dip-pricing-big strong { filter: drop-shadow(0 1.5px 0 #94692A) drop-shadow(0 2px 0 #5A3E16); }
+.dip-feature,
+.dip-step,
+.dip-reviews .review-card {
+    --canh: #C3CFC9;
+    --canh2: #A9B8B1;
+    box-shadow: 0 2px 0 var(--canh), 0 4px 0 var(--canh), 0 6px 0 var(--canh2), 0 7px 0 var(--canh2),
+                0 26px 34px -16px rgba(32,40,36,.42);
+}
+.dip-section-dark .dip-step { --canh: #4A3D2B; --canh2: #33291C; }
+.dip-feature,
+.dip-step { transform-style: preserve-3d; }
+.dip-feature:hover { box-shadow: 0 2px 0 var(--canh), 0 4px 0 var(--canh), 0 6px 0 var(--canh2), 0 7px 0 var(--canh2), 0 34px 40px -16px rgba(32,40,36,.5); }
+.dip-feature-icon {
+    transform: translateZ(34px);
+    box-shadow: inset 0 0 0 2px rgba(255,241,204,.6), inset 0 0 0 4px rgba(138,98,34,.24),
+                0 2px 0 #A67A2C, 0 4px 0 #8A6220, 0 5px 0 #6E4C16, 0 14px 14px -4px rgba(60,40,10,.42);
+    transition: transform .7s var(--ease);
+}
+.dip-step-num { transform: translateZ(30px); text-shadow: 0 1px 0 #C9B07A, 0 2px 0 #B79A5C, 0 8px 10px rgba(60,40,10,.25); }
+.dip-section-dark .dip-step-num { text-shadow: none; }
+.dip-photo img {
+    border: 7px solid #FFFFFF;
+    border-radius: 6px;
+    box-shadow: 0 2px 0 #C3CFC9, 0 4px 0 #C3CFC9, 0 7px 0 #A9B8B1, 0 28px 32px -14px rgba(32,40,36,.5);
+}
+.dip-photo figcaption { margin-top: 18px; }
+@media (min-width: 901px) {
+    :is(.dip-feature, .dip-step, .dip-photo),
+    .dip-reviews .review-card { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, var(--nen, 0deg))); }
+    /* .dip-feature:hover o tren (nhac the 4px) dac hieu hon, phai nhac lai kem .nghieng */
+    .dip-landing .dip-feature.nghieng { transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+    .dip-steps > :first-child { --nen: 7deg; }
+    .dip-steps > :last-child { --nen: -7deg; }
+    .dip-photo:first-child { --nen: 7deg; }
+    .dip-photo:last-child { --nen: -7deg; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .dip-landing .nghieng { transition: transform .14s linear, box-shadow .4s; }
+    .dip-feature.nghieng .dip-feature-icon { transform: translateZ(48px) rotateY(360deg); }
+    .dip-hero-content { transition: transform .35s ease-out; }
+    .dip-hero.nghieng .dip-hero-content { transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+}
+@media (max-width: 900px) {
+    .dip-feature-icon { transform: translateZ(12px); }
+    .dip-step-num { transform: translateZ(12px); }
+}
+@supports (animation-timeline: view()) {
+    @media (max-width: 900px) and (prefers-reduced-motion: no-preference) {
+        .dip-feature,
+        .dip-step,
+        .dip-photo img,
+        .dip-reviews .review-card {
+            animation: bDung linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 42%;
+            transform-origin: 50% 100%;
+        }
+    }
+}

@@ -46,7 +46,6 @@ document.addEventListener('DOMContentLoaded', async function() {
         if (typeof initHeroVideo === 'function') initHeroVideo();
         if (typeof initHeroParticles === 'function') initHeroParticles();
         if (typeof initDemKhiGan === 'function') initDemKhiGan();
-        if (typeof initLop3D === 'function') initLop3D();
         if (typeof initLazyImages === 'function') initLazyImages();
         if (typeof initGalleryLightbox === 'function') initGalleryLightbox();
         if (typeof initBookingForm === 'function') initBookingForm();
@@ -61,6 +60,8 @@ document.addEventListener('DOMContentLoaded', async function() {
     } else if (page === 'menu') {
         if (typeof initMenuFlipbook === 'function') initMenuFlipbook();
     }
+
+    if (typeof initLop3D === 'function') initLop3D();
 
     // Thanh đặt bàn dính đáy + nút lên đầu cho trang con; trang chủ tự có nên hàm tự bỏ qua (26/09/2026)
     if (typeof initThanhDatBan === 'function') initThanhDatBan();

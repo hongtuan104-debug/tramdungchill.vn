@@ -7368,3 +7368,43 @@ body.sticky-bar-active .fab-contact {
     28%, 66% { transform: perspective(700px); }
     to { transform: perspective(700px) rotateY(34deg) scale(.9); }
 }
+
+/* --- 13. Nam dieu tu te: hang cuoi 2 the nam giua (26/12/2026 go the "Tra cho") --- */
+#perks .perks-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+#perks .perk-card { flex: 0 1 calc((100% - 48px) / 3); }
+@media (max-width: 900px) { #perks .perk-card { flex-basis: calc((100% - 16px) / 2); } }
+@media (max-width: 480px) { #perks .perk-card { flex-basis: 100%; } }
+
+/* --- 14. TRANG CON: phan dung chung (Thuc don, Blog, Duong di, 4 trang dip) ---
+   Phan rieng trang dip o cuoi dip-landing.css, danh sach bai o wow-blog-ds.css, bai viet o wow-blog-bai.css.
+   Tieu de dau trang la phan tu LCP: chi them bong khoi, khong hieu ung hien dan (#19). --- */
+.menu-hero-title,
+.blog-hero-title,
+.directions-hero h1 {
+    text-shadow: 0 1px 0 #CDBFA8, 0 2px 0 #A8977C, 0 3px 0 #7F6F57, 0 4px 0 #564A39, 0 10px 14px rgba(0,0,0,.55);
+}
+.menu-hero-title em,
+.blog-hero-title em,
+.directions-hero h1 .accent {
+    text-shadow: 0 1px 0 #B98F40, 0 2px 0 #94692A, 0 3px 0 #6E4B1B, 0 4px 0 #4C3312, 0 10px 14px rgba(0,0,0,.55);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    :is(.menu-hero, .blog-hero, .directions-hero) h1 { transition: transform .35s ease-out; }
+    :is(.menu-hero, .blog-hero, .directions-hero).nghieng h1 { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+}
+/* Quyen menu lat: tap giay day duoi mat sach. Mat sach de phang cho de doc gia. */
+.flipbook-book {
+    box-shadow: 0 2px 0 #C9B48D, 0 3px 0 #8E7A56, 0 5px 0 #C9B48D, 0 6px 0 #8E7A56, 0 8px 0 #B9A37B, 0 11px 0 #3A2615;
+    border-radius: 4px;
+}
+.menu-hero-note { box-shadow: 0 2px 0 #6B5227, 0 4px 0 #4A381A, 0 14px 18px -10px rgba(0,0,0,.7); }
+.faq-section .faq-item { box-shadow: 0 2px 0 #C3CFC9, 0 4px 0 #A9B8B1, 0 14px 18px -12px rgba(32,40,36,.35); }
+/* Trang Duong di: the dia chi, khung video, ban do. Hai khung nhung de phang vi khach phai bam ben trong. */
+.directions-wrap .info-card { box-shadow: 0 2px 0 #C3CFC9, 0 4px 0 #C3CFC9, 0 7px 0 #A9B8B1, 0 26px 34px -16px rgba(32,40,36,.42); }
+.directions-wrap .info-card .ic { box-shadow: 0 2px 0 #C9B07A, 0 4px 0 #A6843F, 0 9px 10px -4px rgba(60,40,10,.35); }
+.directions-wrap .map-wrap { box-shadow: 0 2px 0 #6B5138, 0 4px 0 #5C4530, 0 7px 0 #4B3724, 0 26px 30px -14px rgba(30,20,10,.45); }
+.directions-wrap .video-short {
+    border: 6px solid #14121B;
+    border-radius: 28px;
+    box-shadow: 0 0 0 1.5px #6C6780, 3px 3px 0 1px #3B3749, 6px 5px 0 1px #2A2736, 0 34px 34px -16px rgba(20,16,30,.6);
+}
