@@ -32,28 +32,24 @@
 - **Setup miễn phí (sinh nhật / kỷ niệm / cầu hôn):** bảng chúc mừng / bảng "Marry Me?" + **hoa trang trí — là hoa NHỰA**,
   đừng viết "hoa tươi", đừng hứa bó hoa hồng. **KHÔNG có nến ở setup nào** (sếp chốt 23/09/2026). "Thổi nến" trên bánh kem
   của khách thì vẫn viết được. Luật R8r chặn câu setup nhắc hoa tươi / nến / hoa hồng — xem bug #39.
-- **Menu:** 82 món trong `data/menu-data.js` (45 món ăn + 37 đồ uống) → viết "hơn 70 món".
+- **Menu:** 77 món trong `data/menu-data.js` (đếm 26/12/2026, sau khi bỏ 2 món ngừng bán) → viết "hơn 70 món".
   Đồng bộ theo menu in 26 trang ngày 04/08/2026 — sếp Tuấn xác nhận **bản in là chuẩn** cho tên món; **giá thì theo máy tính tiền** (sếp chốt 17/12/2026).
-  - **GIÁ ĐÚNG — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K ·
-    Ốc Nhồi Thịt 165K VẪN BÁN.** Khớp máy tính tiền (`menu_items` id 8/9/10 = 200/260/160, id 6 Ốc 165K đang bật) + phiếu
-    order giấy (`SLIP_MENU` mã 04/06/07/08) + thực đơn Google Maps. Mục Best Seller 12 món (4 món bò).
+  - **GIÁ ĐÚNG — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K.**
+    (Ốc Nhồi Thịt 165K lúc đó còn bán, NGỪNG từ 26/12/2026.) Khớp máy tính tiền (`menu_items` id 8/9/10 = 200/260/160, id 6 Ốc 165K đang bật) + phiếu
+    order giấy (`SLIP_MENU` mã 04/06/07/08) + thực đơn Google Maps. Mục Best Seller nay 10 món (3 món bò).
   - Giá 3 món này đã LẬT nhiều lần: 11/08 → 200/260/160 · 14/10 → 199/259/158 (theo trang in 4 mới, thêm Gỏi Sứa 159K) ·
     18/10 gỡ Ốc ("ngừng bán") · 19/10 ghi "sếp chốt 199/259/158" — **21/10 sếp trả lời ngược lại cả hai**: web sửa về
     200/260/160 + đưa Ốc lại đúng các chỗ đã gỡ. ⇒ Gặp lệch giá: **hỏi sếp, ghi ngày giờ câu trả lời**, đừng tự chọn bên,
     và so đủ 4 nguồn (ảnh menu · menu-data.js · `menu_items` · `SLIP_MENU`).
-  - **Số trên ảnh trang 4 + 22 đã sửa cho khớp máy tính tiền (17/12/2026, sếp chốt: "Sửa giá theo máy tính tiền là đúng"):** trang 4
-    200/260/160 (bản thợ in 14/10 ghi 199/259/158), trang 22 Sài Gòn Chill 24K (bản cũ 27K; máy tính tiền chỉ còn bán lon lùn 24K;
-    `menu-data.js` đổi theo). Sửa thẳng trên 4 cỡ webp của mỗi trang, file gốc của thợ in VẪN mang giá cũ ⇒ nhận file mới hoặc chạy
-    lại `tao-anh-menu.js` thì soi lại số hai trang này trước khi đưa lên.
-  - ⚠️ **Ảnh menu trang 3 CHƯA khớp chữ** (giữ, chờ thợ in gửi file mới): bản in 18/10 không có Ốc. Có file mới →
-    `node scripts/tao-anh-menu.js` → bundle như mục flipbook.
-    Alt ảnh tả đúng thứ trong ảnh nên alt trang 3 KHÔNG nhắc ốc cho tới khi đổi ảnh. Tên tiếng Anh in trên menu cũ: "Stuffed Snails".
-  - **Trang 2 đổi 14/12/2026 (sếp Tuấn gửi ảnh, chốt "tramdungchill.vn, thay trang 2")**: trang "BÒ / Beef" bản in **Tiệm Nướng &
-    Chill Xóm Lèo**, in hotline **0764 527 336** (số Xóm Lèo — sếp chấp nhận hiện trên web Trạm) — Kobe 209K · Okachi 229K · Ba Chỉ Bò
-    Cuộn Nấm Kim Châm 137K, cả ba Best Seller (khớp `menu-data.js`). Trang 2 cũ (Kobe · Okachi · Ba Chỉ Bò Nướng Muối Tiêu 155K · Vếu
-    Heo Ướp Sate 145K) cất ở `plans/menu-cu/` (gitignore). Từ đây **Ba Chỉ Bò Nướng Muối Tiêu + Vếu Heo Ướp Sate không còn ảnh trang
-    nào**, nhưng `menu-data.js` (JSON-LD + noscript) vẫn khai — chờ sếp nói 2 món còn bán không. Ảnh mới 1087×1447 được đệm đen trên/dưới
-    thành 1087×1536 cho cùng tỉ lệ trang sách (ảnh hẹp hơn 1600 nên không có bản 1600w).
+  - **Thay TRỌN BỘ 26 ảnh menu 26/12/2026** (sếp Tuấn gửi bộ thiết kế lại, ảnh gốc 1000px): giá in trên cả 26 trang khớp
+    `menu-data.js` từng món (trang 4: 200/260/160/159; trang 22: Sài Gòn Chill 24K), nên hết cảnh ảnh gốc mang giá cũ, chạy lại
+    `tao-anh-menu.js` thoải mái. Trang 2 "BÒ" nay in tên Trạm Dừng Chill + hotline 0989 765 070, hết trang mượn của Xóm Lèo (dùng từ
+    14/12). QR trang 26 đã quét thử: về đúng hồ sơ Google Maps của quán. Bộ gốc cũ cất ở `plans/menu-cu/bo-goc-truoc-26-12-2026/`.
+  - ⛔ **26/12/2026 12:35 sếp chốt NGỪNG BÁN 2 món: Ốc Nhồi Thịt 165K · Ba Chỉ Bò Nướng Muối Tiêu 155K. Vếu Heo Ướp Sate 145K VẪN BÁN** (menu in mới không in món này; lật câu
+    "Ốc vẫn bán" 21/10). Đã gỡ khỏi `menu-data.js`, bài blog, FAQ, 6 thứ tiếng; mục Best Seller còn 10 món (3 món bò). Câu nói về ốc bươu
+    nhồi thịt ở chợ / quán ăn vặt Đà Lạt trong 2 bài thì giữ. Máy tính tiền, phiếu order, thực đơn Google Maps sếp tự gỡ.
+  - Còn trong `menu-data.js` mà không trang ảnh nào in (cố ý giữ): Vếu Heo Ướp Sate · Kim Chi · Rau Thêm · Khăn Ướt · Rượu Táo Mèo 350ml. Bìa in
+    "111-113 Huỳnh Tấn Phát", trang 26 in "111": alt không nhắc số nhà ở bìa.
   - Đếm lại giá thì nhớ: "199K VND/person" trong blog-data.js là giá quán K-BBQ khác (không phải món quán), ví dụ `199K`
     trong docs/HOW-TO-UPDATE.md là mẫu. Từ điển `data/ban-dich/*.json` còn khoá câu mang giá cũ — cố ý, xem mục "Đa ngôn ngữ".
   Nếu quán thật có nhiều hơn, bổ sung vào menu-data.js rồi chạy generator, mọi chỗ tự khớp.

@@ -1,7 +1,7 @@
 {
   "menu-quan-nuong-da-lat-01-bia-tram-dung-chill": {
-    "w": 1054,
-    "h": 1492,
+    "w": 1000,
+    "h": 1416,
     "n": 1,
     "sizes": [
       560,
@@ -10,8 +10,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-02-best-seller-bo-kobe-pho-mai-trung-muoi": {
-    "w": 1087,
-    "h": 1536,
+    "w": 1000,
+    "h": 1413,
     "n": 2,
     "sizes": [
       560,
@@ -20,8 +20,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-03-best-seller-veu-heo-uop-chao-ca-tam-luc-lac": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 3,
     "sizes": [
       560,
@@ -30,8 +30,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-04-best-seller-ca-tam-rang-muoi-suon-cay-thai": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 4,
     "sizes": [
       560,
@@ -40,8 +40,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-05-bbq-nuong-tai-ban-bo-nuong-cuc-bo-xien": {
-    "w": 1054,
-    "h": 1492,
+    "w": 1000,
+    "h": 1416,
     "n": 5,
     "sizes": [
       560,
@@ -50,8 +50,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-06-bbq-ba-chi-heo-han-quoc-suon-que-chan-ga": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 6,
     "sizes": [
       560,
@@ -60,8 +60,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-07-hai-san-nuong-ca-tam-tom-bach-tuoc": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 7,
     "sizes": [
       560,
@@ -70,8 +70,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-08-mon-an-kem-cha-ram-tom-dat-khoai-lang-ken": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 8,
     "sizes": [
       560,
@@ -80,8 +80,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-09-com-chien-cao-nguyen-mi-xao-hai-san": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 9,
     "sizes": [
       560,
@@ -90,8 +90,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-10-lau-ga-la-e-lau-hai-san-lau-ca-tam": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 10,
     "sizes": [
       560,
@@ -100,8 +100,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-11-mon-lai-rai-dau-hu-non-bo-luc-lac": {
-    "w": 1054,
-    "h": 1492,
+    "w": 1000,
+    "h": 1416,
     "n": 11,
     "sizes": [
       560,
@@ -110,8 +110,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-12-mon-lai-rai-sun-ga-chien-mam-vu-heo-chay-toi": {
-    "w": 1054,
-    "h": 1492,
+    "w": 1000,
+    "h": 1416,
     "n": 12,
     "sizes": [
       560,
@@ -120,8 +120,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-13-tra-nong-hoa-cuc-tao-do-thao-moc": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 13,
     "sizes": [
       560,
@@ -130,8 +130,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-14-tra-chanh-nong-hat-chia-tra-lipton": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 14,
     "sizes": [
       560,
@@ -140,8 +140,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-15-tra-lanh-tra-vai-hat-chia-tra-dua-dao": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 15,
     "sizes": [
       560,
@@ -150,8 +150,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-16-tra-dao-cam-sa-tra-tac-xi-muoi-tra-oi-hong": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 16,
     "sizes": [
       560,
@@ -160,8 +160,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-17-soda-viet-quoc-soda-chanh-soda-blue": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 17,
     "sizes": [
       560,
@@ -170,8 +170,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-18-soda-dau-tay-soda-dao": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 18,
     "sizes": [
       560,
@@ -180,8 +180,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-19-nuoc-lon-coca-cola-sprite-sting": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 19,
     "sizes": [
       560,
@@ -190,8 +190,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-20-nuoc-lon-strongbow-nuoc-suoi": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 20,
     "sizes": [
       560,
@@ -200,8 +200,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-21-bia-tiger-bac-tiger-nau-sai-gon-xanh": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 21,
     "sizes": [
       560,
@@ -210,8 +210,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-22-bia-sai-gon-chill-lager-heineken-lun": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 22,
     "sizes": [
       560,
@@ -220,8 +220,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-23-ruou-mo-huong-dao-ruou-mo-300ml": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 23,
     "sizes": [
       560,
@@ -230,8 +230,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-24-ruou-mo-500ml-soju-mix-vi-vang-classic": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 24,
     "sizes": [
       560,
@@ -240,8 +240,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-25-ruou-vang-export-ruou-tao-meo-mo-ume": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 25,
     "sizes": [
       560,
@@ -250,8 +250,8 @@
     ]
   },
   "menu-quan-nuong-da-lat-26-dia-chi-gio-mo-cua-danh-gia-google": {
-    "w": 1055,
-    "h": 1491,
+    "w": 1000,
+    "h": 1413,
     "n": 26,
     "sizes": [
       560,

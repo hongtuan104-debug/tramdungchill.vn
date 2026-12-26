@@ -2091,7 +2091,7 @@ const BLOG_ARTICLES = [
         featured: false,
         excerpt: "Tìm <strong>bò nướng Đà Lạt</strong> ngon, thịt tươi, giá hợp lý? Bài này chỉ cách phân biệt các kiểu quán bò nướng ở phố núi, chọn phần thịt nào cho hợp, và nướng thế nào để miếng bò không dai.",
         body: `<h2>Bò nướng ở Trạm Dừng Chill — than hoa, view hoàng hôn</h2>
-<p><a href="/">Trạm Dừng Chill</a> có ba món bò nướng chính: <strong>ba chỉ bò cuộn kim châm 137K, ba chỉ bò nướng muối tiêu 155K và bò tảng nướng phô mai trứng muối 209K</strong>. Ngoài ra còn bò lúc lắc 160K và mì xào bò 135K cho ai muốn ăn no. Thịt thái vừa gắp, nướng trên than hoa ngay tại bàn.</p>
+<p><a href="/">Trạm Dừng Chill</a> có ba món bò nướng chính: <strong>ba chỉ bò cuộn kim châm 137K, bò Kobe nướng tảng phô mai trứng muối 209K và bò Okachi nướng tảng phô mai trứng muối 229K</strong>. Ngoài ra còn bò lúc lắc 160K và mì xào bò 135K cho ai muốn ăn no. Thịt thái vừa gắp, nướng trên than hoa ngay tại bàn.</p>
 <p>Quán gọi món lẻ, <strong>không buffet, không set combo cố định</strong> — nên hai người có thể chỉ lấy một món bò cộng một món ăn kèm, không bắt buộc phải mua nguyên phần lớn. Tính chung khoảng 150.000đ–400.000đ/người đã gồm VAT. Địa chỉ 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00. Xem đủ hơn 70 món ở <a href="menu.html">trang menu</a>.</p>
 <p>👉 <a href="/#booking">Đặt bàn thưởng thức bò nướng</a></p>
 <img src="assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp" alt="Khách ngồi bàn gỗ bên lan can buổi tối, ngay dưới là toa tàu Dalat Plateau Rail Road viền đèn vàng, xa hơn là mái nhà lồng sáng đèn trong thung lũng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
@@ -4824,7 +4824,7 @@ const BLOG_ARTICLES = [
 <p><strong>Đừng kỳ vọng chắc chắn có bàn view.</strong> Nhiều quán, trong đó có Trạm Dừng Chill, không nhận giữ riêng bàn view. Đặt bàn là để chắc có chỗ ngồi, còn vị trí đẹp thì tùy lúc bạn tới.</p>
 
 <h2>Gợi ý gọi món cho bữa Tết đông người</h2>
-<p>Với gia đình 4 đến 6 người ở <a href="/">Trạm Dừng Chill</a>, một cách xếp bữa cân đối: Ba Chỉ Bò Nướng Muối Tiêu 155K, Tôm Nướng Muối Ớt 150K, Chân Gà Nướng Muối Ớt 105K, Rau Thêm 20K, cộng một nồi Lẩu Gà Lá É 300K cho ấm bụng giữa trời lạnh. Quán gọi món lẻ, không buffet và không combo cố định, nên bạn tự cân số lượng theo sức ăn của nhà mình. Muốn thêm không khí sum vầy thì gọi chai Rượu Vang Classic 750ml 190K. Xem <a href="menu.html">menu đầy đủ</a> để chốt trước cho nhanh.</p>
+<p>Với gia đình 4 đến 6 người ở <a href="/">Trạm Dừng Chill</a>, một cách xếp bữa cân đối: Ba Chỉ Bò Cuộn Nấm Kim Châm 137K, Tôm Nướng Muối Ớt 150K, Chân Gà Nướng Muối Ớt 105K, Rau Thêm 20K, cộng một nồi Lẩu Gà Lá É 300K cho ấm bụng giữa trời lạnh. Quán gọi món lẻ, không buffet và không combo cố định, nên bạn tự cân số lượng theo sức ăn của nhà mình. Muốn thêm không khí sum vầy thì gọi chai Rượu Vang Classic 750ml 190K. Xem <a href="menu.html">menu đầy đủ</a> để chốt trước cho nhanh.</p>
 <img src="assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp" alt="Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>Vài lưu ý nhỏ khi đi ăn dịp Tết: mang áo khoác dày vì Đà Lạt lạnh sâu hơn vào đầu năm; đi ô tô thì hỏi trước chỗ đỗ, riêng Trạm Dừng Chill có bãi miễn phí cho xe máy và ô tô con; và mang theo phương án thanh toán chuyển khoản hoặc QR để đỡ phải lo tiền mặt trong mấy ngày Tết.</p>
 
@@ -6815,7 +6815,7 @@ const BLOG_ARTICLES = [
         seoTitle: "Quán Nướng Ngon Đà Lạt: 7 Cách Nhận Biết | Trạm Dừng Chill",
         category: "Quán nướng Đà Lạt",
         date: "2026-11-26",
-        _dateModified: "2026-12-21",
+        _dateModified: "2026-12-26",
         image: "assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
         imageAlt: "Những lát ba chỉ heo sống xếp hình quạt trên thớt gỗ tròn, thớ thịt đỏ hồng xen mỡ trắng, cạnh đó là hoa cà chua tỉa, khúc dưa leo, chén ớt cắt lát và chén nước chấm xanh",
         badge: "Mới",
@@ -6893,7 +6893,7 @@ const BLOG_ARTICLES = [
 <thead><tr><th scope="col">Dấu hiệu</th><th scope="col">Ở Trạm Dừng Chill</th></tr></thead>
 <tbody>
 <tr><td>Nguyên liệu</td><td>Thịt nhập mỗi ngày; món nướng mang ra sống trên khay gỗ để bạn nhìn trước, rồi tự nướng tại bàn.</td></tr>
-<tr><td>Vị ướp</td><td>Có món nướng mộc như Ba Chỉ Bò Nướng Muối Tiêu (155K), có món ướp như Vếu Heo Ướp Sate (145K).</td></tr>
+<tr><td>Vị ướp</td><td>Có món ướp sẵn như Ba Chỉ Heo Nướng Ngũ Vị (132K), có món phủ phô mai trứng muối như Bò Kobe Nướng Tảng (209K).</td></tr>
 <tr><td>Lửa</td><td>Nướng than hoa tại bàn, ngồi ngoài trời.</td></tr>
 <tr><td>Nước chấm, món kèm</td><td>Nước chấm do quán tự pha, món bò hợp chấm muối ớt xanh; món kèm có Kim Chi (30K), Rau Thêm (20K), Salad Trộn Dầu Giấm (95K).</td></tr>
 <tr><td>Giá</td><td>Thực đơn hơn 70 món ghi giá từng món, đã gồm VAT; khách lẻ gọi món lẻ, không có combo hay set cố định.</td></tr>

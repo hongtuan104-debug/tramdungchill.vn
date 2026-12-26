@@ -704,7 +704,7 @@ var TRANSLATIONS = {
     'faq.q9': 'Do you set up birthdays and anniversaries?',
     'faq.a9': 'Yes, and it is free — a congratulations board and a flower-decorated table, with no decoration fee; we take a 200,000 VND deposit and refund it after your meal. Just add a note when booking, or tell us a day ahead on Zalo. <a href="blog/setup-sinh-nhat-mien-phi-da-lat.html">See how we set up birthdays →</a>',
     'faq.q10': 'What should I order at Tram Dung Chill?',
-    'faq.a10': 'Our signature is the beef slab with salted egg cheese — Kobe beef 209,000₫ or Okachi beef 229,000₫ — a best-seller guests often mention. Grilled seafood (chili-salt shrimp, satay squid, grilled octopus, grilled sturgeon) and our three hotpots (chicken with é leaves, seafood, sturgeon) are also very popular. <a href="blog/mon-nuong-ngon-nhat-da-lat.html">See what to order →</a>',
+    'faq.a10': 'Our signature is the beef slab with salted egg cheese — Kobe beef 209,000₫ or Okachi beef 229,000₫ — a best-seller guests often mention. Grilled seafood (chili-salt shrimp, grilled octopus, grilled sturgeon) and our three hotpots (chicken with é leaves, seafood, sturgeon) are also very popular. <a href="blog/mon-nuong-ngon-nhat-da-lat.html">See what to order →</a>',
     'faq.q11': 'Is there an English menu?',
     'faq.a11': 'Yes. The menu is translated into English for international guests, and our staff speak basic English. View the <a href="menu.html">menu online at tramdungchill.vn/menu.html</a>. <a href="blog/da-lat-cho-nguoi-nuoc-ngoai.html">A guide for international guests →</a>',
     'faq.q12': 'Can I bring my pet?',
