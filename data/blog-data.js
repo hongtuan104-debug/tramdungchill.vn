@@ -6923,7 +6923,7 @@ const BLOG_ARTICLES = [
 <ul>
   <li><strong>Bò Kobe Nướng Tảng Phô Mai Trứng Muối (209K):</strong> món đặc trưng của quán.</li>
   <li><strong>Ba Chỉ Bò Cuộn Nấm Kim Châm (137K):</strong> món nằm trong mục Best Seller của thực đơn.</li>
-  <li><strong>Tôm Nướng Muối Ớt (150K)</strong> cho người thích vị đậm.</li>
+  <li><strong>Vếu Heo Ướp Sate (145K)</strong> hoặc <strong>Tôm Nướng Muối Ớt (150K)</strong> cho người thích vị đậm.</li>
   <li><strong>Lẩu Gà Lá É (300K):</strong> cho nhóm đông muốn thêm một nồi nóng giữa bàn.</li>
   <li><strong>Trà Gừng Táo Đỏ Mật Ong (39K):</strong> ấm tay những tối lạnh.</li>
 </ul>
