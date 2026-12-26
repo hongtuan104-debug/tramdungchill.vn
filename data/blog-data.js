@@ -6622,7 +6622,7 @@ const BLOG_ARTICLES = [
         seoTitle: "Hẹn Hò, Cầu Hôn Noel Đà Lạt 2026 | Trạm Dừng Chill",
         category: "Hẹn hò & Sinh nhật",
         date: "2026-11-17",
-        _dateModified: "2026-11-17",
+        _dateModified: "2026-12-26",
         image: "assets/images/blog/coi-xay-gio-xich-du-dem-noel-da-lat.webp",
         imageAlt: "Cối xay gió gỗ viền đèn cam và xích đu gắn chữ Trạm Dừng Chill sáng đèn ban đêm, cô gái mặc váy Noel ngồi trên xích đu giữa hàng thông",
         badge: "Mới",
