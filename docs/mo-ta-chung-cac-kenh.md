@@ -18,7 +18,8 @@
 | Tên hiển thị | **Tiệm Nướng Trạm Dừng Chill** (viết hoa chữ N; không dùng "Trạm Dừng Chill" trần làm tên) |
 | Địa chỉ | **111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng** (gạch nối — "- Đà Lạt" là một phần tên phường) |
 | Địa chỉ tiếng Anh | 111 Huynh Tan Phat, Xuan Truong - Da Lat Ward, Lam Dong |
-| Điện thoại / Zalo | **0989.765.070** (quốc tế: +84 989 765 070) |
+| Điện thoại (để gọi) | **0989.765.070** (quốc tế: +84 989 765 070) |
+| Nhắn tin | Zalo OA của quán: https://zalo.me/4465991983952548662 (không ghi số cạnh chữ "Zalo") |
 | Giờ mở cửa | **15:00 – 23:00 hàng ngày** (bio ngắn viết 15h–23h) |
 | Website | **https://tramdungchill.vn** |
 | Chỉ đường | https://maps.app.goo.gl/LYKSGggSms2nwTWq7 |
@@ -114,7 +115,7 @@ Bàn ngoài trời nhìn thung lũng 180°, khu mái che vẫn thấy toàn cả
 ----------------------------------------
 📍 Địa chỉ: 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng
 🕰 Mở cửa: 15:00 – 23:00 hàng ngày
-☎ Đặt bàn giữ view: Zalo / gọi 0989.765.070
+☎ Đặt bàn giữ view: nhắn Zalo quán, gọi 0989.765.070
 🌐 Đặt bàn online: https://tramdungchill.vn/#booking
 🗺 Chỉ đường: https://maps.app.goo.gl/LYKSGggSms2nwTWq7
 ```
@@ -130,7 +131,7 @@ Tiệm Nướng Trạm Dừng Chill (Tram Dung Chill BBQ) is an outdoor barbecue
 - The vintage Da Lat – Trai Mat train running right below the restaurant, between 4:30 PM and 9:25 PM.
 - From about 6:30 PM, thousands of flower greenhouses light up and the valley glows like a sea of stars.
 Outdoor tables have a 180° valley view; the covered area keeps the view, so rain is no problem. No surcharge for view tables. 70+ menu items: table-grilled BBQ, hot pot and drinks. Open 3–11 PM daily.
-111 Huynh Tan Phat, Xuan Truong - Da Lat Ward, Lam Dong. Book at tramdungchill.vn or Zalo +84 989 765 070.
+111 Huynh Tan Phat, Xuan Truong - Da Lat Ward, Lam Dong. tramdungchill.vn · Call/WhatsApp +84 989 765 070.
 ```
 
 ## 4. Nhờ trang bên ngoài sửa (rà 29/09/2026)
@@ -150,7 +151,7 @@ Mẫu tin nhắn (sửa tên trang cho hợp):
 Chào anh/chị, em bên Tiệm Nướng Trạm Dừng Chill (Đà Lạt). Cảm ơn trang đã giới thiệu quán. Thông tin quán hiện có vài chỗ đã thay đổi, nhờ anh/chị cập nhật giúp:
 - Địa chỉ: 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng
 - Giờ mở cửa: 15:00 – 23:00 hàng ngày
-- Điện thoại / Zalo: 0989.765.070 · Website: tramdungchill.vn
+- Điện thoại: 0989.765.070 · Zalo của quán: https://zalo.me/4465991983952548662 · Website: tramdungchill.vn
 - [dòng riêng cho trang này — xem bảng trên]
 Em cảm ơn!
 ```
