@@ -261,7 +261,7 @@ function showNotification(message, type = 'success', thoiGian = 4000) {
         background: type === 'success' ? '#065F46' : '#991B1B',
         color: '#fff',
         fontSize: '0.95rem',
-        fontFamily: 'Inter, sans-serif',
+        fontFamily: 'var(--font-body)',
         boxShadow: '0 8px 30px rgba(0,0,0,0.25)',
         transform: 'translateX(120%)',
         transition: 'transform 0.4s cubic-bezier(0.4,0,0.2,1)',

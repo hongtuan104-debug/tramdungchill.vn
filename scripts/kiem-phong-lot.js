@@ -110,7 +110,18 @@ function loadFont(file) {
     const hm = tables.hmtx;
     const base = hm.off + (hm.transformed ? 1 : 0);
     const stride = hm.transformed ? 2 : 4;
+    // Số đo dọc: trình duyệt Windows đọc winAscent/winDescent (hoặc typo nếu bật cờ USE_TYPO_METRICS),
+    // macOS/Android đọc hhea. Phông Google thường khai ba bộ bằng nhau — in ra để soát.
+    const hh = tables.hhea.off, os2 = tables["OS/2"] ? tables["OS/2"].off : -1;
+    const doc = {
+        upem,
+        hhea: [data.readInt16BE(hh + 4), -data.readInt16BE(hh + 6), data.readInt16BE(hh + 8)],
+        typo: os2 < 0 ? null : [data.readInt16BE(os2 + 68), -data.readInt16BE(os2 + 70), data.readInt16BE(os2 + 72)],
+        win: os2 < 0 ? null : [data.readUInt16BE(os2 + 74), data.readUInt16BE(os2 + 76), 0],
+        dungTypo: os2 >= 0 && !!(data.readUInt16BE(os2 + 62) & 0x80)
+    };
     return {
+        doc,
         em(cp) {
             const g = map.get(cp);
             if (!g) return null;
@@ -166,9 +177,11 @@ if (!fs.existsSync(arialPath) || !fs.existsSync(georgiaPath)) {
     process.exit(0);
 }
 
-const inter = family([
-    loadFont(path.join(FONTS, "inter-latin.woff2")),
-    loadFont(path.join(FONTS, "inter-vietnamese.woff2"))]);
+// Be Vietnam Pro là phông TĨNH: mỗi độ đậm một file, bề rộng chữ khác nhau theo độ đậm (Inter cũ là
+// phông biến thiên). Bộ số phông lót cân theo 400 (chữ thân bài); dòng hero nào đậm hơn thì đo bằng
+// đúng file của độ đậm đó. File gộp sẵn Latin + tiếng Việt.
+const thanFile = (w) => loadFont(path.join(FONTS, "be-vietnam-pro-" + w + ".woff2"));
+const than = family([thanFile(400)]), than500 = family([thanFile(500)]), than700 = family([thanFile(700)]);
 const dancing = family([
     loadFont(path.join(FONTS, "dancing-script-700-latin.woff2")),
     loadFont(path.join(FONTS, "dancing-script-700-vietnamese.woff2"))]);
@@ -187,7 +200,7 @@ const BRAND = "Trạm Dừng Chill Tiệm Nướng Trạm Dừng Chill";
 // thêm dòng; rộng hơn một chút là đủ đẩy chữ xuống dòng rồi gây nhảy.
 const MARGIN = 0.985;
 const want = {
-    "Inter Fallback": ratio(inter, arial, corpus) * MARGIN,
+    "Be Vietnam Pro Fallback": ratio(than, arial, corpus) * MARGIN,
     "Dancing Script Fallback": ratio(dancing, arial, BRAND) * MARGIN,
     "Playfair Fallback": ratio(playfair, georgia, corpus) * MARGIN
 };
@@ -211,6 +224,26 @@ for (const fam of Object.keys(want)) {
     }
 }
 
+// ── số đo dọc của phông thân bài → ascent/descent-override của phông lót (chia cho size-adjust)
+{
+    const d = thanFile(400).doc, sa = want["Be Vietnam Pro Fallback"];
+    const bo = d.hhea, pct = (v) => +(v / d.upem / sa * 100).toFixed(2);
+    console.log("\n  So do doc Be Vietnam Pro (upem " + d.upem + "): hhea " + d.hhea.join("/") +
+        " · typo " + (d.typo || []).join("/") + " · win " + (d.win || []).join("/") + (d.dungTypo ? " · USE_TYPO" : ""));
+    const nen = { "ascent-override": pct(bo[0]), "descent-override": pct(bo[1]), "line-gap-override": pct(bo[2]) };
+    console.log("  Be Vietnam Pro Fallback  nen khai ascent " + nen["ascent-override"] + "% · descent " +
+        nen["descent-override"] + "% · line-gap " + nen["line-gap-override"] + "%");
+    for (const rel of FILES) {
+        const src = fs.readFileSync(path.join(ROOT, rel), "utf8");
+        const m = src.match(/font-family:\s*'Be Vietnam Pro Fallback';[^}]*/);
+        if (!m) continue;
+        for (const k of Object.keys(nen)) {
+            const v = m[0].match(new RegExp(k + ":\\s*([0-9.]+)%"));
+            if (!v || Math.abs(parseFloat(v[1]) - nen[k]) > 0.5) { console.log("      x " + rel + ": " + k + " dang khai " + (v ? v[1] + "%" : "(thieu)")); bad++; }
+        }
+    }
+}
+
 // ── kiểm chốt: chữ hero có đổi số dòng khi phông đổi không.
 // Moto G Power như Lighthouse mô phỏng: khung nhìn 412px.
 // .hero-content max-width 800 + padding 0 24px → ô chữ rộng 364px.
@@ -218,18 +251,21 @@ for (const fam of Object.keys(want)) {
 console.log("\nSo dong chu hero (khung nhin 412px — phong that vs phong lot):");
 const HERO = [
     ["H1 ten quan", dancing, arial, want["Dancing Script Fallback"], "Trạm Dừng Chill", 51.2, 364],
-    ["badge dia chi", inter, arial, want["Inter Fallback"], "111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt", 12.8, 322],
-    ["mo ta dong 1", inter, arial, want["Inter Fallback"], "Dừng Chill giữa Đà Lạt — nướng BBQ, nghe còi tàu cổ,", 18.4, 364],
-    ["mo ta dong 2", inter, arial, want["Inter Fallback"], "đợi hoàng hôn buông và nhà lồng lên đèn lung linh", 18.4, 364],
+    // badge font-weight 500; mô tả 300 → phông không có 300 nên trình duyệt lấy 400
+    ["badge dia chi", than500, arial, want["Be Vietnam Pro Fallback"], "111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt", 12.8, 322],
+    ["mo ta dong 1", than, arial, want["Be Vietnam Pro Fallback"], "Dừng Chill giữa Đà Lạt: nướng BBQ, nghe còi tàu cổ,", 18.4, 364],
+    ["mo ta dong 2", than, arial, want["Be Vietnam Pro Fallback"], "đợi hoàng hôn buông và nhà lồng lên đèn lung linh", 18.4, 364],
     // .hero-trust ≤480px ép 2 dòng (.trust-line nowrap) — mỗi dòng phải lọt ô chữ HẸP NHẤT:
     // màn 320px → 320 − padding hero 32 − padding badge 24 − viền 2 − 5 sao ~58 − gap 8 = 196px.
     // Thiếu 2 dòng này, 13/09/2026 lọt một cú xô 0,013 mỗi lượt tải (chuỗi cũ tự ngắt:
-    // Inter 2 dòng, phông lót 1 dòng). Số 7.060 đổi thì sửa luôn ở đây.
-    ["trust dong 1", inter, arial, want["Inter Fallback"], "4.8/5 · 7.060 đánh giá Google", 12, 196],
-    ["trust dong 2", inter, arial, want["Inter Fallback"], "13M+ views viral", 12, 196]
+    // Inter 2 dòng, phông lót 1 dòng). Số đánh giá đổi thì sửa luôn ở đây. Phần <strong> đậm 700.
+    ["trust dong 1", [["4.8/5", than700], [" · ", than], ["7.344", than700], [" đánh giá Google", than]], arial, want["Be Vietnam Pro Fallback"], null, 12, 196],
+    ["trust dong 2", [["13M+", than700], [" views viral", than]], arial, want["Be Vietnam Pro Fallback"], null, 12, 196]
 ];
 for (const [label, real, fb, sa, text, px, avail] of HERO) {
-    const wReal = widthEm(real, text) * px, wFb = widthEm(fb, text) * px * sa;
+    const doan = Array.isArray(real) ? real : [[text, real]];
+    const wReal = doan.reduce((t, [c, h]) => t + widthEm(h, c), 0) * px;
+    const wFb = doan.reduce((t, [c]) => t + widthEm(fb, c), 0) * px * sa;
     const lines = (w) => Math.max(1, Math.ceil(w / avail));
     const ok = lines(wReal) === lines(wFb);
     if (!ok) bad++;

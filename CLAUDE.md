@@ -4,7 +4,7 @@
 > Tệp này chỉ giữ luật lúc nào cũng cần. Lý do, số đo và từng lỗi đã gặp nằm ở `docs/so-tay/`:
 > **đọc đúng tệp theo bảng dưới TRƯỚC khi sửa vùng đó.**
 > Chú thích trong mã ghi «CLAUDE.md bug #24» hay «#24» ⇒ tra số trong `docs/so-tay/README.md`.
-> Lỗi mới sửa xong ⇒ ghi vào sổ tay đúng chủ đề (số kế tiếp là #62); ở đây chỉ thêm 1 dòng nếu nó thành luật luôn cần.
+> Lỗi mới sửa xong ⇒ ghi vào sổ tay đúng chủ đề (số kế tiếp là #64); ở đây chỉ thêm 1 dòng nếu nó thành luật luôn cần.
 
 ## Sắp đụng gì → đọc gì trước
 
@@ -17,7 +17,7 @@
 | Schema, meta, sitemap, lập chỉ mục, AI Search | `schema-seo.md` | 11–15 32 33 36 52 54 58 59 |
 | Footer, nav, menu ảnh, vân tay, service worker | `trang-tu-sinh.md` | 1 2 |
 | Trang nước ngoài, bản dịch, hreflang | `da-ngon-ngu.md` | |
-| Phông chữ, phông lót | `phong-chu.md` | 5 18 27 |
+| Phông chữ, phông lót | `phong-chu.md` | 5 18 27 62 |
 | Việc còn dở, lệnh tạm dừng SEO | `viec-dang-do.md` | |
 
 ## Nói chuyện
@@ -97,7 +97,7 @@ trang chủ (#44) · đoạn trả lời ngay dưới mỗi `<h2>` (#54) · `_da
 - Apps Script nhận đơn là bản `AKfycbz46uJ…`; đừng dán mã khác vào dự án đó (#4, #53).
 - Quán chỉ có một thực thể schema: `https://tramdungchill.vn/#restaurant`, trong generator dùng `QUAN()` (#11). Schema viết sẵn
   trong HTML, không sinh bằng JS lúc chạy (#12). `hreflang` chỉ khai trong sitemap. Đừng thêm `twitter:title` / `description` (#58).
-- Link không gạch chân (#43). Giữ 3 phông, tông đồng thau, biểu tượng SVG tự vẽ, không thêm thư viện (#51).
+- Link không gạch chân (#43). Giữ 3 phông (thân bài là Be Vietnam Pro), nền sáng dùng `--suong` chứ không `--cream` (#62), tông đồng thau, biểu tượng SVG tự vẽ, không thêm thư viện (#51).
 - Đừng viết `<body>` hay `<script>` trong chú thích HTML (#7); đừng dán ký tự điều khiển vào tệp (#17).
 - Đừng kết luận tốc độ từ 1 lượt PageSpeed hay Lighthouse trên máy này; chỉ lấy số khách thật p75 (#18, #31).
 

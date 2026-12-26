@@ -386,9 +386,8 @@ var UI = {
         ctaSub: "Nướng BBQ view hoàng hôn + xe lửa — trải nghiệm chỉ có tại Đà Lạt",
         ctaBtn: "Đặt bàn ngay →",
         ctaTrust: DIEM_VI + " sao · " + SO_DANH_GIA_VI + " lượt đánh giá trên Google",
-        ctaTrustAria: "Xem đánh giá của khách",
         byline: "Đội ngũ Trạm Dừng Chill · Tiệm Nướng Trạm Dừng Chill",
-        updated: "Cập nhật", prev: "Bài trước", next: "Bài sau",
+        updated: "Cập nhật", prev: "Bài trước", next: "Bài sau", prevNext: "Bài trước và bài sau",
         toc: "Nội dung bài viết"
     },
     en: {
@@ -398,9 +397,8 @@ var UI = {
         ctaSub: "Grilled BBQ with sunset and vintage train views in Da Lat",
         ctaBtn: "Book now →",
         ctaTrust: FACTS.diemDanhGiaGoogle + " stars · " + SO_DANH_GIA_EN + " Google reviews",
-        ctaTrustAria: "Read guest reviews",
         byline: "The Trạm Dừng Chill team · Tiệm Nướng Trạm Dừng Chill",
-        updated: "Updated", prev: "Previous", next: "Next",
+        updated: "Updated", prev: "Previous", next: "Next", prevNext: "Previous and next posts",
         toc: "In this article"
     }
 };
@@ -1099,7 +1097,7 @@ try {
                 // trỏ về đó: bài tiếng Anh trỏ mục "How to book" ngay trong bài, vì trang chủ luôn mở tiếng Việt.
                 .replace(/{{BOOK_HREF}}/g, article._bookHref || "/#booking")
                 .replace(/{{T_CTA_TRUST}}/g, ui(article).ctaTrust)
-                .replace(/{{T_CTA_TRUST_ARIA}}/g, ui(article).ctaTrustAria)
+                .replace(/{{T_PREV_NEXT}}/g, ui(article).prevNext)
                 .replace(/{{CSS_VER}}/g, CSS_VER)
                 .replace(/{{CSS_BAI_VER}}/g, CSS_BAI_VER)
                 .replace(/{{JS_LAZY_VER}}/g, JS_LAZY_VER)

@@ -167,7 +167,7 @@
         const options = document.createElement('div');
         options.className = 'fab-options';
         options.id = 'fabOptions';
-        options.setAttribute('role', 'group');
+        options.setAttribute('role', 'region');   // region: người dùng trình đọc màn hình nhảy thẳng tới được (17/12/2026)
         options.setAttribute('aria-label', tt('fab.group', 'Liên hệ nhanh'));
 
         taoLienKet('fab').forEach(function (a) { options.appendChild(a); });

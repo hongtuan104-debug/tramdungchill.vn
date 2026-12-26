@@ -168,7 +168,21 @@ giờ Việt Nam), áp cho mọi ngôn ngữ, "có thể mất tới 2 tuần" �
 | | Kỳ | Ghi chú |
 |---|---|---|
 | Tuần trước | **03/11 – 09/11/2026** (thứ Ba → thứ Hai) | Đã gồm các thay đổi 02/11 (đoạn mở 6 bài, trang chính sách, nghỉ Tết). Nội dung web lúc đó = commit `cb0c94db`. |
-| Tuần sau | 7 ngày, bắt đầu **≥ 7 ngày sau khi Google báo xong** trên trang trạng thái. Xong 24/11 → **01/12 – 07/12** | GSC có đủ số sau ~2 ngày → đọc từ ~10/12. |
+| Tuần sau | **24/11 – 30/11/2026** (thứ Ba → thứ Hai) | Đợt 11 xong 24/11, đợt 12 phát hành 02/12 → đây là tuần trọn duy nhất nằm giữa hai đợt mà cùng thứ với tuần trước. GSC đã đủ số, đọc được ngay. |
+
+⚠️ **Sửa 17/12/2026 — mốc cũ "01/12 – 07/12, đọc ~10/12" bỏ**, vì Google phát hành tiếp một core update ngay sau đó. Lịch đọc thẳng
+từ `status.search.google.com/incidents.json` (giờ Thái Bình Dương):
+
+| Đợt | Bắt đầu | Xong |
+|---|---|---|
+| November 2026 core update | 10/11 10:06 | 24/11 06:03 |
+| **December 2026 core update** | **02/12** (theo lời Google; dòng thông báo lại đăng ngày 16/12), "có thể mất tới 3 tuần" | **chưa báo xong** (17/12) |
+| December 2026 spam update | 08/12 00:29 | 09/12 04:43 |
+| January 2027 core update | báo trước 16/12, "phát hành trong tháng 1/2027" | — |
+
+- **Hạn chế của tuần 24–30/11:** Google khuyên chờ trọn một tuần sau khi xong mới đọc, ở đây không có đủ chỗ. Coi kết quả là sơ bộ.
+- **Đọc đợt 12:** so 24/11 – 30/11 với 7 ngày bắt đầu ≥ 7 ngày sau khi Google báo xong, chọn cùng thứ (Ba → Hai). Spam update 08–09/12 nằm
+  lọt trong đợt này nên không tách riêng được; tuần so cũng rơi vào Noel / Tết Dương lịch → đọc **vị trí**, đừng đọc lượt nhấp.
 
 GSC giữ số 16 tháng nên tuần mốc không mất, không cần xuất gấp. Đến ngày so: Hiệu suất → Kết quả tìm kiếm →
 Ngày → **So sánh** → Tuỳ chỉnh (2 kỳ trên), loại tìm kiếm Web, bật đủ 4 chỉ số → Xuất → Google Sheets. Một file
@@ -213,7 +227,8 @@ CLS 0,00; trang Thực đơn điện thoại INP 309ms ❌; máy tính đạt. C
 4. Không tên quán giảm, tên quán đứng yên → nghiêng về core update. Cả hai cùng giảm → nghiêng về mùa / nhu cầu.
    Trùng thời điểm chỉ là manh mối để điều tra, chưa phải bằng chứng bị phạt.
 
-**Tạm dừng tới khi đọc xong số (~10/12):**
+**Tạm dừng tới khi Google báo xong đợt 12 + đọc xong số** (gia hạn 17/12; 🟡 báo xong khoảng 23/12 nếu tính 3 tuần từ 02/12, có thể
+muộn hơn). Đợt 01/2027 chưa có ngày: khi Google phát hành thì hỏi lại sếp, đừng tự gia hạn lần nữa.
 - Không đổi trạng thái **123 bài noindex** (mở lập chỉ mục, xoá, gộp).
 - Không sửa hàng loạt title / meta / H1 / URL / link nội bộ (bảng bậc ý định #34, mục Cẩm nang).
 - Dời việc đổi số đánh giá (`normalize-review-count.js` đổi chữ nhiều trang một lượt) trừ khi số lệch nhiều.

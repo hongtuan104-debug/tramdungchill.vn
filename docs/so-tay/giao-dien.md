@@ -170,7 +170,9 @@
    - **Bản 2 (27/09/2026, sếp: "chưa đẹp, cần tuyết nhiều hơn, ông già Noel nữa")**:
      · ~~Tuyết rơi khắp mọi trang~~ → **ĐÃ BỎ khỏi mùa Noel 14/12/2026** (sếp Tuấn: "bỏ luôn cái tuyết rơi ở tất cả các trang của trạm";
        bản cũ ở commit da59244b, file `css/mua/noel-tuyet-*.svg` còn trên đĩa). Tuyết nhỏ trong ẢNH đầu trang chủ (`.particle`) vẫn giữ.
-       **Cánh mai mùa Tết vẫn rơi khắp trang** theo cơ chế dưới đây. Cơ chế: `body::before` (lớp xa, bông nhỏ) + `body::after` (lớp gần, bông to + tinh thể, đung đưa),
+       **Hoa rơi mùa Tết cũng ĐÃ BỎ 26/12/2026** (sếp Tuấn: "bỏ nền hoa rơi nha"), gồm cả hoa bay trong ảnh đầu trang chủ (`.particle` về hạt
+       sáng thường) và khối nâng nội dung 991; bản cũ ở commit 011dcc44. Cơ chế + mục "Cánh hoa rơi SAU nội dung" dưới đây chỉ còn để tham khảo
+       nếu bật lại. Cơ chế: `body::before` (lớp xa, bông nhỏ) + `body::after` (lớp gần, bông to + tinh thể, đung đưa),
        `position:fixed`, z-index 990 (dưới nav / thanh đặt bàn / nút nổi 1000), cao hơn màn hình đúng 1 ô lặp và trượt đúng 1 ô →
        lặp liền. Chỉ có khi cho phép chuyển động. Mùa Tết cùng cơ chế với **cánh mai vàng + mai anh đào**. Ô lặp sinh bằng
        `plans/cong-cu-mua/tao-svg-2.js` (hạt giống cố định). ⚠️ `body::before/::after` nay là của giao diện mùa — đừng dùng chỗ khác.
@@ -297,3 +299,45 @@
      Kèm lợi khả năng tiếp cận: Tab không còn lọt vào nút đang ẩn ngoài màn hình. Đã kiểm 4 loại trang (chủ, thực đơn, dịp,
      bài blog): đầu trang ẩn + không Tab được · cuộn xuống hiện + Tab được · tới khối đặt bàn ẩn · về đầu ẩn.
      ⚠️ **Ẩn phần tử cố định bằng transform ra ngoài màn hình thì kèm `visibility: hidden`** — số lẻ DPR để lòi 1px là bị tính CLS.
+
+62. **Rà Impeccable (impeccable.style) lượt 2: phông Be Vietnam Pro · nền "Sương Đà Lạt" · bỏ nhãn vé trên tiêu đề · bớt gạch dài**
+   (15/12/2026 — sếp dán báo cáo 8 mục, chọn "làm hết, kể cả A+C", phông Be Vietnam Pro, nền Sương Đà Lạt). Lên web 26/12/2026. Lượt 1 cùng ngày 15/12 (36 mục,
+   commit cd10ee7b) chỉ sửa lỗi chất lượng, không đụng A+C. Lượt này ĐÈ một phần quyết định #45/#51:
+   - **Phông thân bài Inter → Be Vietnam Pro** (OFL, Google Fonts), 4 file TĨNH 400/500/600/700, mỗi file phủ Latin + Việt
+     (không tách unicode-range). `_goc/` dựng từ TTF bằng subset-font giữ dải Latin/Việt/dấu câu/ký hiệu, `noHinting` + chỉ
+     `ccmp locl mark mkmk` (bỏ kern/liga — CSS đã tắt, bug #24) → bản phục vụ 7,8–8,3 KB/file, cả bộ **32,6 KB** (Inter 2 file
+     38,9 KB). Script: `plans/cong-cu-phong/tao-goc-bvp.js` (gitignore). Inter `_goc` vốn cũng không hinting nên nét chữ không thua.
+     Trang không có độ đậm 300 nữa: `.hero-description`, `.hero-title-sub` khai 300 → trình duyệt dùng 400 (cố ý, đỡ thêm 1 file).
+     Phông lót `Be Vietnam Pro Fallback` = Arial `size-adjust 105,24%` + **`ascent-override 95,02% · descent-override 25,18% ·
+     line-gap-override 0%`** (BVP cao dòng khác Arial nhiều hơn Inter) — 6 bản critical CSS chép y hệt; `kiem-phong-lot.js` nay đọc
+     BVP 400/500/700, tính và đối chiếu cả 3 override. Preload: trang nào trước preload Inter nay preload 4 file BVP.
+     **Trang /en/ có phông lót riêng** `Be Vietnam Pro Fallback En` (Arial 107,2%, ascent 93,28% · descent 24,72%) do `cssPhong('en')`
+     trong `scripts/ngon-ngu.js` chèn: bộ số Việt cân theo chữ Việt, chữ Anh BVP rộng hơn thêm ~2% → mô tả hero /en/ đổi số dòng khi
+     phông về. Override dọc bị `size-adjust` nhân theo nên = số đo phông ÷ size-adjust. `so-dong-phong.js` trên /en/: bằng/ít chỗ lệch hơn bản Inter.
+     ⚠️ BVP rộng hơn Inter ~2%: vài nút xuống 2 dòng ở 360–390px → `.btn { text-wrap: balance }`; nav trang dịp thu gọn tới 440px
+     (trước chỉ ≤374px — tên quán vốn đã gãy 2 dòng ở 375–390px từ khi thêm ô chọn ngôn ngữ 21/10), trang dịch ≤400px nút gọi chỉ
+     còn biểu tượng (số +84 dài). Thêm chữ/nút ở màn hẹp thì đo lại bằng `plans/cong-cu-phong/ab-nav.js`.
+   - **Nền sáng "Sương Đà Lạt"**: Impeccable bắt nền kem `#FDF8F3` (r≥g≥b, r−b 6–48) là dấu AI. Nay `--suong #F1F4F2` (nền trang),
+     `--linen #E8EDEA`, `--parchment #DDE4E0`, `--border #D2DAD6`, thẻ/giấy vé trắng; `--cream` CHỈ còn là màu CHỮ trên nền tối.
+     `--text-muted #6E6253`, `--gold-on-light #7A611F` (≥ 4,5:1 trên mọi nền sương). Dải chiều → hoàng hôn → đêm khi cuộn trang chủ giữ
+     nguyên (#story → #menu → #gallery vẫn ấm dần). ⚠️ **Đừng đặt `background: var(--cream)` cho khối sáng mới** — dùng `--suong`.
+   - **Bỏ 12 nhãn vé `.section-tag` trên tiêu đề trang chủ** (Impeccable: "kicker" nhỏ viết hoa trên h2). Class + CSS còn dùng ở trang khác.
+   - **Sọc `repeating-*-gradient`**: đường ray, tà vẹt thanh tiến độ, vạch hero, đường cắt vé → vẽ bằng SVG data URI; băng keo Noel
+     gallery trơn. Còn 2 chỗ ở ô trống sách menu (trang Thực đơn). **Quầng sáng toả tròn ở #review/#booking/#faq** → gradient thẳng.
+   - **Bóng "phát sáng"** (Impeccable bắt bóng có màu, độ sắc max−min ≥ 30, mờ > 4px, nằm trên nền tối): bóng ngoài của `--dong-bong`
+     (mọi nút đồng) đổi `rgba(70,46,10,.55)` → `rgba(36,26,12,.5)`; nút "Đặt Bàn" thanh đáy bỏ quầng vàng khi rê chuột. Bản critical
+     CSS index.html (`.btn-golden`, `.sticky-book-btn`) chép theo. Nền 3 khối tối giờ là màu đặc nên công cụ đọc được nền → bóng nâu cũ
+     sẽ bị bắt ở mọi nút đồng trong khối tối. Biểu tượng Zalo của nút nổi/thanh đáy: 9,6px → 11px, viết "Zalo" như logo (chữ hoa sát mép).
+     Quét gần đúng các luật này: `plans/cong-cu-phong/quet-slop.js <url> [rộng]`.
+   - Báo cáo quét sâu (32 mục) thêm: **thẻ lồng thẻ** trong form đặt bàn → `.form-urgency` bỏ khung vàng thành 1 dòng chữ cam đậm
+     #9A4508, `.booking-mini-review` bỏ khung bo góc thành đoạn kẹp 2 đường đứt (luật: hộp bo góc/có bóng + viền/bóng rõ, chữ ≥ 10 ký tự,
+     nằm trong hộp "thẻ" khác; viền/nền quá mờ như `.night-item` không tính — `plans/cong-cu-phong/quet-the-long.js`) · **băng rôn dịp**:
+     đinh 4 góc (radial-gradient vàng) chuyển sang `::before` — để ở lớp nền đầu thì công cụ lấy màu đinh làm nền, báo chữ trắng 2:1
+     · **hiệu ứng nảy** `cubic-bezier(.2,.9,.3,1.2)` (bưu thiếp gallery, thẻ trang Blog) → `cubic-bezier(.16,1,.3,1)` · **chữ gợi ý ô
+     nhập** mặc định #757575 (4,2:1 trên nền sương) → `--text-muted`, `opacity:1`.
+   - **Gạch dài (—)**: trang chủ 31 → 10 (Impeccable bắt khi ≥ 8 VÀ chữ ≤ số gạch × 500). Giữ: H1 ẩn "… — Tiệm Nướng…", "— Quyên
+     Quyên · Google", 8 nhãn giờ trong ô chọn. 21 câu (`index.html` + `translations.js` vi/en + footer) viết lại bằng `:` `,` `.` `( )`.
+     Từ điển 6 thứ tiếng: script thêm KHOÁ MỚI mang lại bản dịch cũ (EN sửa dấu theo), không phải dịch lại — `plans/cong-cu-phong/sua-gach.js`.
+     Đếm: `plans/cong-cu-phong/dem-gach.js <url> [rộng]`. Viết câu mới trên trang chủ thì tránh "—", dùng dấu khác.
+   - Bot đóng dấu "Cập nhật" cho trang chủ 7 thứ tiếng (chữ đổi thật) — đúng. ⚠️ Chạy `cap-nhat-lastmod.js` tay mà quên `--kiem-tra` là nó
+     GHI `sitemap.xml` + `data/dau-van-noi-dung.json` (đã lỡ một lần, hoàn tác bằng `git checkout` 2 file đó).

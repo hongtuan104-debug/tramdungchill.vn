@@ -38,10 +38,10 @@ function maTuLang(lang) {
     return THEO_MA[m] ? m : 'vi';
 }
 
-/* Phông cho chữ không phải Latin. Phông tự chứa (Inter/Playfair/Dancing Script) chỉ có Latin + tiếng
+/* Phông cho chữ không phải Latin. Phông tự chứa (Be Vietnam Pro/Playfair/Dancing Script) chỉ có Latin + tiếng
    Việt, nên chữ Hán/Hàn/Thái rơi về phông máy. Phải chọn phông theo ĐÚNG thứ tiếng: cùng một chữ Hán,
    tiếng Trung và tiếng Nhật vẽ khác nhau. Khai bằng :root:lang(…) (độ đặc hiệu 0,2,0) để thắng :root của
-   style.css bất kể thứ tự nạp. Tiếng Nga dùng Arial/Roboto có sẵn chữ Kirin qua 'Inter Fallback'. */
+   style.css bất kể thứ tự nạp. Tiếng Nga dùng Arial/Roboto có sẵn chữ Kirin qua 'Be Vietnam Pro Fallback'. */
 const PHONG = {
     zh: { than: '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC"',
         tieuDe: '"Songti SC", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "PingFang SC", "Microsoft YaHei"' },
@@ -52,11 +52,21 @@ const PHONG = {
     th: { than: '"Sukhumvit Set", Thonburi, "Leelawadee UI", Leelawadee, "Noto Sans Thai", Tahoma',
         tieuDe: '"Sukhumvit Set", Thonburi, "Leelawadee UI", Leelawadee, "Noto Sans Thai", Tahoma' }
 };
+/* Phông lót riêng cho trang tiếng Anh (15/12/2026, #62). 'Be Vietnam Pro Fallback' (Arial 105,24%) cân theo tần suất
+   chữ VIỆT; chữ Anh đo ra Be Vietnam Pro rộng hơn Arial 107,20% (tính bằng cách của kiem-phong-lot.js trên en/index,
+   en/menu, en/blog + bài gốc tiếng Anh, đã nhân 0,985). Dùng chung bộ số Việt thì phông lót hẹp hơn ~2% → mô tả hero
+   /en/ ở 320/430px 2 dòng lúc chờ phông, 3 dòng khi phông về (so-dong-phong.js bắt). ascent/descent-override bị
+   size-adjust nhân theo (CSS Fonts 5) nên = số đo dọc của phông ÷ 1,072: 1000/1072 = 93,28% · 265/1072 = 24,72%. */
+const PHONG_LOT_EN = '@font-face{font-family:"Be Vietnam Pro Fallback En";src:local("Arial");size-adjust:107.2%;' +
+    'ascent-override:93.28%;descent-override:24.72%;line-gap-override:0%}' +
+    ':root:lang(en){--font-body:"Be Vietnam Pro","Be Vietnam Pro Fallback En",-apple-system,sans-serif}';
+
 function cssPhong(ma) {
+    if (ma === 'en') return '<style id="phong-ngon-ngu">' + PHONG_LOT_EN + '</style>';
     const p = PHONG[ma];
     if (!p) return '';
     const sel = ':root:lang(' + ma + ')';
-    let css = sel + '{--font-body:"Inter","Inter Fallback",' + p.than + ',sans-serif;' +
+    let css = sel + '{--font-body:"Be Vietnam Pro","Be Vietnam Pro Fallback",' + p.than + ',sans-serif;' +
         '--font-display:"Playfair Display","Playfair Fallback",' + p.tieuDe + ',serif;' +
         '--font-accent:"Dancing Script","Dancing Script Fallback",' + p.tieuDe + ',cursive}';
     // Chữ nghiêng giả của chữ Hán/Hàn/Thái rất xấu (trình duyệt tự nghiêng hình) → giữ đứng.
@@ -111,13 +121,14 @@ const GLOBE = '<svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="c
 function hopChonNgonNgu(maHienTai, lienKet) {
     const ht = THEO_MA[maHienTai] || THEO_MA.vi;
     const nhan = ht.chuNgonNgu + (ht.ma === 'en' ? '' : ' / Language') + ': ' + ht.ten;
+    const nhanDoc = ht.ngan + ' · ' + nhan;   // tên đọc phải chứa chữ khách thấy trên nút ("VI") — WCAG 2.5.3, 17/12/2026
     const li = NGON_NGU.filter((n) => n.ma === ht.ma || lienKet[n.ma] !== null).map((n) => {
         // null = thứ tiếng đó chưa có trang nào (đang dịch dở) → không hiện, khỏi dẫn khách vào trang 404
         const href = lienKet[n.ma] || (n.ma === 'vi' ? '/' : '/' + n.ma + '/');
         const ht2 = n.ma === ht.ma ? ' aria-current="true"' : '';
         return '<li><a href="' + href + '" hreflang="' + n.hreflang + '" lang="' + n.html + '"' + ht2 + '>' + n.ten + '</a></li>';
     }).join('');
-    return MOC_DAU + '<details class="chon-ngon-ngu" translate="no"><summary class="lang-toggle" aria-label="' + nhan +
+    return MOC_DAU + '<details class="chon-ngon-ngu" translate="no"><summary class="lang-toggle" aria-label="' + nhanDoc +
         '" title="' + nhan + '">' + GLOBE + '<span class="lang-text">' + ht.ngan + '</span></summary><ul class="ds-ngon-ngu">' +
         li + '</ul></details>' + MOC_CUOI;
 }

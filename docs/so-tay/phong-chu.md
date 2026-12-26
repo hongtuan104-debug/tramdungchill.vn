@@ -5,7 +5,7 @@
 
 ## Phông đã cắt nhỏ — bản gốc nằm ở `assets/fonts/_goc/`
 `scripts/cat-phong.js` (bundle-js.js gọi sẵn, chạy CUỐI cùng) cắt 8 file .woff2
-xuống đúng những ký tự site thật sự dùng: **160,2 KB → 109,0 KB**. Bộ ký tự gom
+xuống đúng những ký tự site thật sự dùng: **160,2 KB → 109,0 KB** (15/12/2026 đổi Inter → Be Vietnam Pro: 114,6 → **109,2 KB**, #62). Bộ ký tự gom
 từ chính nội dung — mọi trang .html + cả 2 ngôn ngữ trong `data/translations.js`
 — nên thêm chữ mới rồi build lại là tự khớp.
 - ⚠️ **Luôn cắt TỪ `_goc/`, không bao giờ cắt từ file đã cắt.** Cắt lại từ bản đã
@@ -36,7 +36,7 @@ từ chính nội dung — mọi trang .html + cả 2 ngôn ngữ trong `data/tr
 - **Sau khi đổi phông hay đổi nhiều chữ → chạy `node scripts/kiem-phong-lot.js`.**
 
 ## Phông lót chống CLS — sửa thì sửa cả 6 chỗ
-`css/style.css` khai 3 `@font-face` tên `*Fallback` (Inter / Dancing Script /
+`css/style.css` khai 3 `@font-face` tên `*Fallback` (Be Vietnam Pro — Inter tới 15/12/2026, #62 / Dancing Script /
 Playfair) trỏ vào phông máy sẵn có kèm `size-adjust`, để lúc phông thật chưa về
 chữ vẫn chiếm đúng bề rộng → **không đổi số dòng → không nhảy layout**.
 Đây mới là thứ chữa CLS; tự chứa phông (31/07) chỉ bỏ được chặng gstatic.

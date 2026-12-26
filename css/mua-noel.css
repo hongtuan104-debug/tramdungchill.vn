@@ -206,10 +206,10 @@
     background: url("mua/noel-nav.svg") 0 0 / 120px 18px repeat-x;
 }
 
-/* --- Ảnh bưu thiếp mục Không gian: băng keo sọc kẹo đỏ trắng --- */
+/* --- Ảnh bưu thiếp mục Không gian: băng keo đỏ Noel (trơn — 15/12/2026 bỏ sọc kẹo repeating-gradient) --- */
 .mua-noel #gallery .gallery-item::before {
     background: linear-gradient(#FFF5, #0000 45%, #785A281A),
-                repeating-linear-gradient(-50deg, #C7372FE6 0 6px, #FBF4E8E6 0 12px);
+                linear-gradient(#C7372FE6, #B02E27E6);
 }
 
 /* --- Trời đêm mục TikTok: ngôi sao thay trăng (tĩnh khi chưa cuộn tới / giảm chuyển động) --- */

@@ -9,7 +9,7 @@
    bỏ qua dòng này, giữ như trước. */
 body.dip-landing {
     margin: 0;
-    background: var(--cream);
+    background: var(--suong);
     color: var(--wood);
     font-family: var(--font-body);
     overflow-x: clip;
@@ -172,7 +172,7 @@ html {
 .dip-section {
     /* Cùng thang khoảng cách với trang chủ (mục B22, biến khai trong style.css) */
     padding: var(--section-y) 0;
-    background: var(--cream);
+    background: var(--suong);
 }
 .dip-section-cream {
     background: var(--linen);
@@ -258,11 +258,11 @@ html {
 .dip-features-5 > .dip-feature {
     flex: 0 1 calc((100% - 48px) / 3);
 }
-/* Thẻ đặc quyền: giấy ngà + huy hiệu đồng thau, cùng bộ với "6 điều tử tế" ở trang chủ (perk-card).
+/* Thẻ đặc quyền: giấy trắng + huy hiệu đồng thau, cùng bộ với "6 điều tử tế" ở trang chủ (perk-card).
    Icon là SVG nét bộ Lucide — trước 05/10/2026 là emoji màu (tím, đen) lạc tông với cả site. */
 .dip-feature {
-    background: var(--giay, #FFFCF6);
-    border: 1px solid #E9D8BA;
+    background: var(--giay, #FFFFFF);
+    border: 1px solid #DCE3DF;
     border-radius: var(--radius-lg);
     padding: 32px 24px;
     text-align: center;
@@ -583,7 +583,7 @@ html {
    một viên riêng trong danh sách, không bao giờ gãy giữa chừng. Không dùng nowrap: viên
    dài ở màn 360px sẽ tràn ngang. Không gạch chân (CLAUDE.md #43), hover đổi viền. */
 .dip-related {
-    background: #f7f2ea;
+    background: var(--linen);
     padding: 36px 20px;
     text-align: center;
 }
@@ -696,14 +696,23 @@ html {
 /* Màn 320-374px (04/10/2026): iPhone SE đời 1, iPhone SE/mini bật Phóng to màn hình, Android chỉnh cỡ
    hiển thị lớn. Nút gọi khoảng 162px + tên quán khoảng 145px vượt ô 280px nên tên quán gãy 2 dòng, thanh
    nav dính cao 105px (155px ở màn 280px). Thu nút gọi + tên quán cho vừa một dòng. */
-@media (max-width: 374px) {
+/* 15/12/2026: mo rong toi 440px. Tu khi them o chon ngon ngu (21/10/2026) ten quan da gay 2 dong o
+   375-390px; doi phong Be Vietnam Pro (so rong hon Inter) keo them 412px. Ten quan 142 + o ngon ngu 55
+   + nut goi 167 = 376px > 372px cho phep o man 412. Ban thu gon: 127 + 55 + 8 + 145 = 335px, vua tu 375px. */
+@media (max-width: 440px) {
     .dip-logo-main { font-size: 1.25rem; white-space: nowrap; }
     .dip-nav-phone { padding: 8px 12px; gap: 6px; font-size: 0.85rem; }
+    .dip-nav .chon-ngon-ngu { margin-right: 8px; }
 }
 /* Dưới 330px (Galaxy Fold gập): nút gọi chỉ còn biểu tượng 48x48. Số điện thoại vẫn là chữ trong
    link (cỡ 0) nên trình đọc màn hình vẫn đọc được tên nút. */
 @media (max-width: 329px) {
     .dip-nav-phone { width: 48px; padding: 0; gap: 0; justify-content: center; font-size: 0; }
+}
+/* Trang dich (15/12/2026): so "+84 989 765 070" dai hon "0989.765.070" nen o 375-400px nut goi gay 2 dong
+   (nav cao 83px). Duoi 400px chi con bieu tuong — thanh dat ban day trang van co nut goi. */
+@media (max-width: 400px) {
+    html:not([lang="vi"]) .dip-nav-phone { width: 48px; padding: 0; gap: 0; justify-content: center; font-size: 0; }
 }
 /* Màn rộng từ 1440px: .container đổi lề sang 40px, nav đổi theo cho thẳng hàng. */
 @media (min-width: 1440px) {

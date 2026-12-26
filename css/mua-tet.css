@@ -28,17 +28,6 @@
     .mua-tet .hero-overlay::after { animation-name: mBat; }
     .mua-tet .hero-particles::before { animation-name: mBat; }
 
-    /* Hạt sáng trong hero thành cánh mai anh đào hồng + mai vàng bay */
-    .mua-tet .particle {
-        background: #FFB3C7;
-        border-radius: 80% 0 80% 0;
-        box-shadow: none;
-        scale: 2.3;
-        animation-name: mCanh;
-        animation-timing-function: linear;
-    }
-    .mua-tet .particle:nth-child(3n) { background: #FFD24D; }
-
     /* Trời đêm: pháo hoa nở chậm thay trăng, chỉ khi khách cuộn tới */
     .mua-tet #tiktok.dem-chay > .container::after { animation: mPhao 4.4s ease-out infinite; }
 }
@@ -46,46 +35,8 @@
     .mua-tet .hero-scroll-hint { animation-name: mNhD; }
 }
 
-/* --- Cánh mai vàng (lớp xa) + mai anh đào hồng (lớp gần) rơi khắp trang — cùng cách làm với tuyết mùa Noel
-   (xem mua-noel.css): 2 lớp cố định, trượt đúng 1 ô lặp, chỉ khi cho phép chuyển động, z-index dưới nav. --- */
-@media (prefers-reduced-motion: no-preference) {
-    .mua-tet body::before,
-    .mua-tet body::after {
-        content: "";
-        position: fixed;
-        left: 0;
-        right: 0;
-        z-index: 990;
-        pointer-events: none;
-    }
-    .mua-tet body::before {
-        top: -240px;
-        height: calc(100vh + 240px);
-        background: url("mua/tet-canh-xa.svg") 0 0 / 240px 240px;
-        animation: mRoiXa 14s linear infinite, mLac 4.2s ease-in-out infinite alternate;
-    }
-    .mua-tet body::after {
-        top: -320px;
-        height: calc(100vh + 320px);
-        background: url("mua/tet-canh-gan.svg") 90px 0 / 320px 320px;
-        animation: mRoiGan 10s linear infinite, mLac 3.1s ease-in-out -1.5s infinite alternate;
-    }
-}
-
-/* Cánh hoa rơi sau nội dung (sếp Tuấn 14/12/2026): mọi .container lên 991, cánh hoa ở 990. Ngoại lệ = container mang
-   ::before/::after absolute bám theo cả mục (không đổi container, nâng con trực tiếp); #tiktok bỏ isolation + sao về 0.
-   Giải thích đủ + cách kiểm: CLAUDE.md mục 48. (Mùa Noel đã bỏ tuyết khắp trang 14/12/2026 nên khối này chỉ còn ở đây.) */
-@media (prefers-reduced-motion: no-preference) {
-    .mua-tet .container:not(:is(#gallery, #tiktok, #review, #booking, .blog-hero) > .container),
-    .mua-tet :is(#gallery, #tiktok, #review, #booking) > .container > * { position: relative; z-index: 991; }
-    .mua-tet :is(.hero-content, .hero-scroll-hint, .dip-hero-content, .blog-hero, .trang-404 .error-main) { z-index: 991; }
-    .mua-tet .trang-404 .footer { z-index: auto; }
-    .mua-tet .dip-nav { z-index: 1000; }
-    .mua-tet #tiktok { isolation: auto; }
-    .mua-tet #tiktok::before,
-    .mua-tet #tiktok::after,
-    .mua-tet #tiktok > .container::after { z-index: 0; }
-}
+/* --- Hoa rơi khắp trang (body::before/::after) + hoa bay trong ảnh đầu trang chủ (.particle): đã bỏ 26/12/2026 — sếp Tuấn:
+   "bỏ nền hoa rơi". Bản cũ nằm trong git (commit 011dcc44). --- */
 
 /* --- Cành mai anh đào treo 2 lồng đèn vươn từ mép phải ảnh đầu trang chủ, đè lên đầu dây lồng đèn.
    Cao ~84px (điện thoại) nên không chạm dòng địa chỉ. Đung đưa nhẹ quanh gốc cành ở mép phải. --- */
@@ -224,15 +175,6 @@
 @keyframes mNh { 0%, 6%, 40%, to { opacity: 1; } 9%, 36.5% { opacity: 0; } }
 @keyframes mNhD { 0%, 10%, 33%, to { opacity: 1; } 12.5%, 30.5% { opacity: 0; } }
 @keyframes mBat { 0% { opacity: 0; } 22% { opacity: .6; } 30% { opacity: .08; } 48% { opacity: .85; } 56% { opacity: .35; } to { opacity: 1; } }
-@keyframes mCanh {
-    0% { opacity: 0; transform: translate(0, -60px) rotate(0deg); }
-    15% { opacity: .95; }
-    80% { opacity: .8; }
-    to { opacity: 0; transform: translate(var(--dx), 140px) rotate(300deg); }
-}
-@keyframes mRoiXa { from { transform: none; } to { transform: translateY(240px); } }
-@keyframes mRoiGan { from { transform: none; } to { transform: translateY(320px); } }
-@keyframes mLac { from { translate: -12px 0; } to { translate: 12px 0; } }
 @keyframes mDu { from { transform: rotate(-2.5deg); } to { transform: rotate(1.5deg); } }
 @keyframes mPhao {
     0% { opacity: 0; transform: scale(.25); }

@@ -3087,6 +3087,8 @@ const CAU_AEO = (() => {
 // (f) link nội bộ tuyệt đối, trỏ file có thật; trang đích có bản dịch cùng tiếng thì phải trỏ bản dịch
 // (g) sitemap: số trang dịch trong sitemap = số file trang dịch trên đĩa
 // (h) bài viết GỐC tiếng Anh ở /blog/: WhatsApp thay Zalo, số +84, link nội bộ trỏ bản /en/ nếu có
+// (i) trang gốc có link tới bài viết gốc tiếng Anh thì MỌI bản dịch phải còn link đó (17/12/2026: bản /en/ từng mất
+//     sạch 8 link vì bộ sinh coi bài không có bản /en/ là "chưa dịch" rồi gỡ thẻ <a>)
 {
     const loi = [];
     const MA = ["en", "zh", "ko", "ja", "ru", "th"];
@@ -3119,9 +3121,20 @@ const CAU_AEO = (() => {
             "111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng", "Huỳnh Tấn Phát", "Phường Xuân Trường", "Xuân Trường",
             "Đà Lạt", "Lâm Đồng", "Trại Mát", "Hồ Xuân Hương", "Xóm Lèo"];
         const VN = /[ạảãàáâậầấẩẫăắằặẳẵóòọõỏôộổỗồốơờớợởỡéèẻẹẽêếềệểễúùủũụưứừựửữíìỉĩịýỳỷỹỵđ]/i;
+        const baiGocEn = N.trangNguon().filter((t) => t.lang === "en").map((t) => t.duongDan);
         for (const f of trangDich) {
             const r = rel(f);
             const ma = r.split("/")[0];
+            // (i)
+            const boChuThich = (p) => fs.readFileSync(p, "utf8").replace(/<!-- NGON-NGU:START[\s\S]*?NGON-NGU:END -->/, " ").replace(/<!--[\s\S]*?-->/g, " ");
+            const fGoc = path.join(ROOT, r.slice(ma.length + 1));
+            if (fs.existsSync(fGoc)) {
+                const sGoc = boChuThich(fGoc), sDich = boChuThich(f);
+                for (const p of baiGocEn) {
+                    const re = new RegExp('<a\\s[^>]*?\\bhref="[^"]*' + path.posix.basename(p).replace(/\./g, "\\.") + '[#"?]');
+                    if (re.test(sGoc) && !re.test(sDich)) loi.push(r + ": mất link tới " + p + " (trang gốc có)");
+                }
+            }
             const NG = N.THEO_MA[ma];
             const s = fs.readFileSync(f, "utf8");
             const urlTu = N.urlTuDuongDan(r);
