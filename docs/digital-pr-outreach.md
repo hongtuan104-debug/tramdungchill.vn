@@ -49,7 +49,8 @@ gửi đi** — sai lệch giữa các nơi làm hỏng tính nhất quán NAP.
 | ⛔ Lưu ý khi điền form | **KHÔNG khai "Tiệm Nướng & Chill Xóm Lèo" hay "Xóm Lèo" làm tên khác của quán này.** Đó là quán riêng ở **113** Huỳnh Tấn Phát (hồ sơ Google Maps riêng, web xomleo.vn riêng). Khai gộp là tự tay trộn hai hồ sơ doanh nghiệp cách nhau 2 số nhà, cùng ngành — Google rất dễ hiểu là hồ sơ trùng lặp và ẩn bớt một cái. Khớp đúng `alternateName` trong schema (đã gỡ ngày 31/07). |
 | Địa chỉ | 111 Huỳnh Tấn Phát, Phường Xuân Trường, Đà Lạt, Lâm Đồng |
 | Ghi chú địa chỉ | Phường 11 cũ — khu Trại Mát. **Luôn dùng tên mới "Phường Xuân Trường"** |
-| Điện thoại / Zalo | 0989.765.070 |
+| Điện thoại | 0989.765.070 |
+| Zalo của quán (Zalo OA) | https://zalo.me/4465991983952548662 |
 | Website | https://tramdungchill.vn |
 | Giờ mở cửa | 15:00 – 23:00, tất cả các ngày |
 | Mức giá | 95.000đ – 300.000đ / người (đã gồm VAT) |

@@ -220,8 +220,10 @@ file này 21/10/2026 — repo công khai). ⚠️ Mật mã cũ đã lộ trong 
    - Nhãn chân trang "Zalo Trạm Dừng Chill" do `generate-footer.js` sinh; `lienHeNuocNgoai()` đổi NGUYÊN CỤM đó thành "WhatsApp +84 989 765
      070". Đổi nhãn mà quên `NHAN_ZALO_CHAN_TRANG` là chân trang nước ngoài mất số.
    - 4 trang dịp: `dich-trang.js` đổi đúng chuỗi `'https://zalo.me/<mã OA>'` trong script thành link WhatsApp kèm tin → đừng viết kiểu khác.
-   - Cố ý KHÔNG đổi: câu chữ "nhắn Zalo 0989.765.070" trong bài viết / FAQ / chính sách dữ liệu (số đó vẫn trả lời Zalo) ·
-     `SITE_CONFIG.contact.zaloNumber` (máy khách còn lưu JS cũ vẫn đọc) · nút chia sẻ `zalo.me/share`.
+   - **26/12/2026: câu chữ cũng về OA** (sếp chốt 20/12, đợi hết đợt Google tháng 12 mới sửa). Bài viết, FAQ (chữ + JSON-LD), 4 trang
+     dịp, chính sách dữ liệu, `llms.txt`: "nhắn Zalo 0989.765.070" → "nhắn **Zalo của quán** (link OA) hoặc gọi 0989.765.070". Viết bài
+     mới thì đừng ghép chữ "Zalo" với số điện thoại: khách tìm số đó trên Zalo là ra số cá nhân.
+   - Cố ý KHÔNG đổi: `SITE_CONFIG.contact.zaloNumber` (máy khách còn lưu JS cũ vẫn đọc) · nút chia sẻ `zalo.me/share`.
    - Máy tính chưa cài Zalo: link số cá nhân bắt đăng nhập mới nhắn được; link OA ra trang công khai có mã QR + nút Nhắn tin.
    → Máy canh: **R25(f)** (trang Việt + js + dist), **R33(d)(h)** (trang nước ngoài, soi cả script), `kiem-do-luong-live.js` (nút + tab mở
      đúng link; nay chọn nút Zalo bằng cách dò đúng chỗ bấm được — trước bấm nhầm cụm nút nổi đang ẩn, trang dịp báo trượt oan).
