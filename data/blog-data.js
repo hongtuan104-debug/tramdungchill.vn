@@ -6815,7 +6815,7 @@ const BLOG_ARTICLES = [
         seoTitle: "Quán Nướng Ngon Đà Lạt: 7 Cách Nhận Biết | Trạm Dừng Chill",
         category: "Quán nướng Đà Lạt",
         date: "2026-11-26",
-        _dateModified: "2026-12-21",
+        _dateModified: "2026-12-26",
         image: "assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
         imageAlt: "Những lát ba chỉ heo sống xếp hình quạt trên thớt gỗ tròn, thớ thịt đỏ hồng xen mỡ trắng, cạnh đó là hoa cà chua tỉa, khúc dưa leo, chén ớt cắt lát và chén nước chấm xanh",
         badge: "Mới",

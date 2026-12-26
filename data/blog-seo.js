@@ -76,7 +76,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "quan-nuong-da-lat-view-nha-long": {
@@ -114,7 +114,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "setup-sinh-nhat-mien-phi-da-lat": {
@@ -153,7 +153,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "hen-ho-da-lat": {
@@ -229,7 +229,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "lau-nuong-da-lat-mua-lanh": {
@@ -267,7 +267,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "mon-nuong-ngon-nhat-da-lat": {
@@ -306,7 +306,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "lich-trinh-da-lat-3-ngay-2-dem": {
@@ -343,7 +343,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "da-lat-mua-nao-dep-nhat": {
@@ -381,7 +381,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "da-lat-cho-nguoi-nuoc-ngoai": {
@@ -419,7 +419,7 @@ const BLOG_SEO = {
           "a": "Yes — free parking for both motorbikes and cars right at the restaurant. At weekend peak hours you may need to park about 100–200m further away. We open at 15:00, so arriving early makes parking easier; Grab and taxis can drive right up to the door."
         }
       ],
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-26",
       "lang": "en",
       "category": "English"
     },
@@ -471,7 +471,7 @@ const BLOG_SEO = {
           "a": "Yes — free parking for both motorbikes and cars right at the restaurant. At weekend peak hours you may need to park about 100–200m further away. We open at 15:00, so arriving early makes parking easier; Grab and taxis can drive right up to the door."
         }
       ],
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-26",
       "lang": "en",
       "bookHref": "#how-to-book-a-table",
       "category": "English",
@@ -517,7 +517,7 @@ const BLOG_SEO = {
           "a": "Trạm Dừng Chill có bãi đỗ miễn phí cho cả xe máy và ô tô con ngay tại quán. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, đi xe khoảng 20 phút theo hướng Trại Mát. Giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200m. Quán mở từ 15:00 nên đến sớm sẽ đỗ dễ hơn; Grab và taxi vào được tận nơi."
         }
       ],
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-26",
       "lang": "vi"
     },
     "quan-an-gia-dinh-da-lat": {
