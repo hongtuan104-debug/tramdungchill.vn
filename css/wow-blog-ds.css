@@ -51,7 +51,7 @@
 .author-cta{padding-top:40px}
 @media (max-width:768px){.blog-section{padding-top:40px}}
 /* The bai = anh in: giay nga, bang keo, nghieng so le */
-.blog-grid>.blog-card{--r:-.9deg;--k:.85;--gold-on-light:#74591B;--text-muted:#655848;overflow:visible;padding:10px 10px 0;border-radius:3px;background:linear-gradient(172deg,#FFFDF7,#F7F0E1);box-shadow:0 1px 2px #2812084D,0 16px 28px -14px #28120899;rotate:calc(var(--r)*var(--k))}
+.blog-grid>.blog-card{--r:-.9deg;--k:.85;--gold-on-light:#74591B;--text-muted:#655848;overflow:visible;padding:10px 10px 0;border-radius:3px;background:linear-gradient(172deg,#FFFFFF,#EBF0ED);box-shadow:0 1px 2px #2812084D,0 16px 28px -14px #28120899;rotate:calc(var(--r)*var(--k))}
 .blog-grid>.blog-card:nth-child(2n){--r:1.1deg}
 .blog-grid>.blog-card:nth-child(4n+3){--r:.6deg}
 .blog-grid>.blog-card:nth-child(4n){--r:-.7deg}
@@ -66,7 +66,7 @@
 .blog-grid .blog-share{border-top:1.5px dashed var(--seam)}
 @media (hover:hover){.blog-grid>.blog-card:hover{rotate:0deg;z-index:2;box-shadow:0 2px 3px #28120833,0 26px 38px -16px #281208A6}}
 /* Chuyen muc = tem + dau buu dien */
-.blog-grid .blog-category{padding:4px 11px;border-radius:0;background:#F4E2BE;color:#4A3516;box-shadow:inset 0 0 0 3px #F4E2BE,inset 0 0 0 4px #9C7A4666;rotate:-1.5deg;--m:radial-gradient(2.2px,#0000 96%,#000) round -3px -3px/6px 6px,linear-gradient(#000 0 0) 50%/calc(100% - 6px) calc(100% - 6px) no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.blog-grid .blog-category{padding:4px 11px;border-radius:0;background:#E6ECE9;color:#4A3516;box-shadow:inset 0 0 0 3px #E6ECE9,inset 0 0 0 4px #9C7A4666;rotate:-1.5deg;--m:radial-gradient(2.2px,#0000 96%,#000) round -3px -3px/6px 6px,linear-gradient(#000 0 0) 50%/calc(100% - 6px) calc(100% - 6px) no-repeat;-webkit-mask:var(--m);mask:var(--m)}
 .blog-grid .blog-meta::after{content:"";flex:none;width:36px;height:24px;margin-left:-19px;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 24' fill='none' stroke='%237A5A34' stroke-width='1.1'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M22 7q3.5-2 7 0t7 0M22 12q3.5-2 7 0t7 0M22 17q3.5-2 7 0t7 0'/%3E%3C/svg%3E")}
 @media (max-width:768px){.blog-grid>.blog-card{--k:.6}.blog-grid .blog-card-content{padding:18px 12px 10px}}
 @media (max-width:480px){.blog-grid .blog-card-content{padding:16px 8px 8px}.author-posts .blog-card:nth-child(n+3){padding:10px}.author-posts .blog-card:nth-child(n+3) .blog-card-img{border-radius:2px}.blog-grid>.blog-card:nth-child(3n+2)::before{left:-10px}.blog-grid>.blog-card:nth-child(3n)::before{left:calc(100% - 60px)}.author-posts .blog-card:nth-child(n+3)::before{top:-8px;left:28px;width:52px;height:18px;rotate:-6deg}.author-posts .blog-card:nth-child(n+3) .blog-meta::after{display:none}}
@@ -76,7 +76,7 @@
 .blog-search .blog-search-icon{color:#7A5C22}
 .blog-search .blog-search-input:focus{box-shadow:inset 0 0 0 1px var(--ve-vien),inset 0 0 0 3px #7A5A1E}
 .blog-filters .blog-filter-btn{--k:radial-gradient(circle 5px at 5px 50%,#0000 94%,#000) -5px 0/100% 100%;border:0;border-radius:3px;color:var(--ve-chu);background:var(--ve-giay);box-shadow:inset 0 0 0 1px var(--ve-vien);-webkit-mask:var(--k);mask:var(--k)}
-.blog-filters .blog-filter-btn:hover{color:var(--ve-chu);background:linear-gradient(#FBF1DC,#F3E4C3)}
+.blog-filters .blog-filter-btn:hover{color:var(--ve-chu);background:linear-gradient(#FFFFFF,#E8EDEA)}
 .blog-filters .blog-filter-btn.active{--l:radial-gradient(circle 3.4px at 12px 50%,#0000 92%,#000);color:#F0D48A;background:linear-gradient(#2E2620,#221B16);box-shadow:inset 0 0 0 1px #F0D48A6B;-webkit-mask:var(--k),var(--l);-webkit-mask-composite:source-in;mask:var(--k),var(--l);mask-composite:intersect}
 .blog-filters .blog-filter-btn:focus-visible{outline:2px solid var(--ve-chu);outline-offset:-6px}
 .blog-filters .blog-filter-btn.active:focus-visible{outline-color:#F0D48A}
@@ -95,5 +95,5 @@
 .blog-section .blog-cta::after{animation:tdcDen 4.4s ease-in-out -2.2s infinite alternate}
 /* Xoay nay + chip nhich len: chi khi khach khong bat giam chuyen dong (the bai co transition
    transform/box-shadow goc trong style.css; giam chuyen dong thi rotate doi tuc thi). */
-.blog-grid>.blog-card{transition:transform .4s var(--ease),box-shadow .4s var(--ease),rotate .7s cubic-bezier(.2,.9,.3,1.2)}
+.blog-grid>.blog-card{transition:transform .4s var(--ease),box-shadow .4s var(--ease),rotate .7s cubic-bezier(.16,1,.3,1)}
 .blog-filters .blog-filter-btn:hover{translate:0 -2px}}

@@ -91,13 +91,14 @@ function initGalleryLightbox() {
     /* Mở được bằng bàn phím (Tab tới ô ảnh rồi Enter/Space) — trước đây ô gallery
        chỉ là <figure> nhận click chuột. Chỉ GHI thuộc tính lúc khởi tạo, không đọc
        số đo bố cục nào (bug #26). Tên cho trình đọc màn hình trỏ vào chính
-       figcaption (aria-labelledby) nên đổi ngôn ngữ là tên đổi theo. */
+       .gallery-caption (aria-labelledby) nên đổi ngôn ngữ là tên đổi theo.
+       Ô ảnh là <div>, không phải <figure>: chuẩn ARIA không cho <figure> mang role="button". */
     items.forEach(function (item, i) {
         const imgEl = item.querySelector('img');
         if (imgEl) {
             // Use data-src (original URL) if available, otherwise fall back to src
             const fullSrc = imgEl.dataset.src || imgEl.src;
-            const cap = item.querySelector('figcaption');
+            const cap = item.querySelector('.gallery-caption');
             images.push({ src: fullSrc, alt: imgEl.alt || t('gallery.alt', 'Ảnh tại Trạm Dừng Chill'), cap: cap });
             item.tabIndex = 0;
             item.setAttribute('role', 'button');

@@ -106,3 +106,27 @@ Trước đó: nút EN đổi chữ giao diện bằng JS trên cùng URL ở 5 
   `check-facts.js` (21/10/2026): điểm aggregateRating chỉ xét khi khoá "…Rating" gần nhất là aggregateRating — JSON-LD
   trang dịch in giãn dòng nên điểm 5 của review lẻ từng bị báo nhầm. `generate-menu.js` ghi cứng "Hơn 70 món" (trước tự
   tính "hơn 80 món" từ 81 món, lệch chữ trên trang + lệch quy ước, build còn ghi đè chỗ sửa tay).
+
+63. **Bản /en/ mất sạch link tới 2 bài viết gốc tiếng Anh** (17/12/2026, lộ ra khi chấm Lighthouse "Agentic Browsing" theo bộ claude-seo.md).
+   `vietLaiUrl()` trong dich-trang.js gỡ thẻ `<a>` khi trang đích chưa có bản dịch; hai bài `da-lat-restaurant-train-view-en` (trang đích
+   QC Google tiếng Anh) + `da-lat-cho-nguoi-nuoc-ngoai` không có bản /en/ vì VỐN là tiếng Anh → 0 link trên cả bản /en/ (8 chỗ / 6 trang, các
+   thứ tiếng khác đủ), từ 21/10. Dấu hiệu nhìn thấy: mục Cẩm nang trang chủ /en/ có một dòng chữ nâu trên nền tối (1,39:1) vì màu chỉ khai
+   cho `<a>`. → Trang gốc cùng thứ tiếng thì trỏ thẳng `/blog/…`. Máy canh: **R33 mục (i)** (đã chạy trên bản hỏng, bắt đủ 8).
+   - Ô ảnh gallery trang chủ đổi `<figure>/<figcaption>` → `<div>`: chuẩn ARIA không cho `<figure>` mang `role="button"` mà gallery.js gắn
+     (trượt `agent-accessibility-tree`). Bố cục 6/6 ô y hệt. ⚠️ Thêm phần tử bấm được thì đừng gắn role="button" lên `<figure>`.
+   - Khuôn bài blog còn 2 chỗ ghi cứng #7D7160 (nhãn "Bài trước/tiếp", dòng ký tên) → 4,3:1 trên nền sương của #62; nay #6E6253 =
+     `--text-muted`. Đổi màu nền/chữ chung thì grep cả mã màu ghi cứng trong `templates/blog-post.html`.
+   - Đo sau sửa (Lighthouse 13.8.0, bản cục bộ, 10 trang): agentic 3/3 + trợ năng đủ điểm ở cả 10.
+   - **Quét trợ năng CẢ site** (sếp "fix tiếp" cùng ngày): `plans/cong-cu-do-hieu-nang/quet-axe2.js` (gitignore) chạy axe-core trên 217 trang ×
+     412/1366px. Lighthouse 10 trang ĐỦ ĐIỂM mà vẫn lọt 6 loại lỗi (nó bỏ qua luật best-practice, chỉ chấm trang đại diện). Đã sửa hết, lượt cuối
+     434/434 sạch:
+     · cụm nút nổi `#fabOptions` nằm ngoài mọi vùng → `role="region"` ·
+     · `aria-label` không chứa chữ đang hiện (ô chọn ngôn ngữ, thẻ tàu trang chủ, link đánh giá cuối bài, nút gọi tiếng Hàn): người điều khiển bằng
+       giọng nói đọc đúng chữ trên nút mà máy không nhận. ⚠️ **Nút đã có chữ thì đừng thêm `aria-label`; buộc phải thêm thì chép nguyên chữ đang
+       hiện vào trong nó**, ở cả bản dịch ·
+     · `<nav>` bài trước/sau trùng loại với nav chính, không tên → `aria-label` (khoá `prevNext` trong `ui()` của generate-blog-pages.js) ·
+     · màu ghi cứng ở trang chính sách (`.cap-nhat`) và trang săn tàu (#8C6F23) thiếu tương phản trên nền sương (#62) → dùng biến ·
+     · link trong câu trả lời FAQ trang chủ sát màu chữ, không gạch chân (#43) → đậm 600.
+   - ⚠️ **`git fetch` TRƯỚC khi sửa hàng loạt và trước khi xin push.** Đợt này bản trong máy trễ 7 commit (PR #37–#40 làm ở phiên khác), trùng 343
+     file máy sinh. Cách gộp: bỏ `?v=` ở cả ba bản rồi `git merge-file`, còn đúng 1 xung đột thật (số thứ tự mục trong file này), build lại,
+     đối chiếu từng dòng thêm của cả hai bên.

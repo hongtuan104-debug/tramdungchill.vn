@@ -81,7 +81,7 @@ Ký hiệu người làm: **[Sếp]** cần tài khoản của sếp · **[Em]**
 **Tuần 2 (02/11 – 08/11)**
 - [ ] **[Em]** Đọc số GSC → đặt 2 mục tiêu ở mục 2; soi từng URL chưa lập chỉ mục; đem quyết định **123 bài noindex**
       (phương án A/B/C để chờ số T9 từ 14/09, nay đã quá hạn) ra hỏi sếp kèm số.
-      → **Dời sau ~10/12** (11/11: core update 11/2026 đang triển khai — xem mục 5).
+      → **Dời tới khi core update 12/2026 xong** và đọc xong số (sửa 17/12; trước ghi ~10/12 — xem mục 5).
 - [ ] **[Sếp, ~10 phút]** Bing Webmaster Tools → **Import từ Google Search Console** → gửi `sitemap.xml`.
       (Bing là nguồn dữ liệu của ChatGPT Search và Copilot.)
 - [ ] **[Sếp, ~10 phút]** GSC → thêm **Domain property** `tramdungchill.vn`. ⚠️ Từ 10/10 DNS nằm ở **Cloudflare**
@@ -112,7 +112,7 @@ Ký hiệu người làm: **[Sếp]** cần tài khoản của sếp · **[Em]**
       **ChatGPT (cửa sổ ẩn danh)** và **Google (AI Overviews / AI Mode)**, chụp màn hình → em chấm và ghi nhật ký.
 - [ ] **Mốc tháng 1 (~23/11):** em chạy `kiem-crux.js`, đọc `/quan-tri/`, so với mốc xuất phát.
       ⚠️ Lúc này core update 11/2026 có thể còn đang triển khai → số GSC mốc này **không** dùng để đánh giá tác động
-      của nó; đánh giá ở ~10/12 theo `docs/search-console.md` mục 2.7.
+      của nó; so 24–30/11 với 03–09/11 theo `docs/search-console.md` mục 2.7.
 
 ### Giai đoạn 2 — Mùa Noel (23/11 → 20/12)
 
@@ -124,6 +124,7 @@ Ký hiệu người làm: **[Sếp]** cần tài khoản của sếp · **[Em]**
       từ trang Thực đơn và các trang dịp (những trang Google ghé thường xuyên).
 - [ ] **[Em]** Tháng 12 Singapore mở đường bay thẳng → kiểm `/en/` đã lập chỉ mục chưa; chưa thì nhờ sếp Yêu cầu lập chỉ mục.
 - [ ] **Mốc tháng 2 (~21/12):** GSC + `/quan-tri/` + CrUX (INP đã sửa ở tuần 3 bắt đầu hiện) + đo AI lần 2.
+      ⚠️ Core update 12/2026 phát hành 02/12, tới 3 tuần → số GSC từ 02/12 chưa dùng để kết luận SEO lên hay xuống.
 
 ### Giai đoạn 3 — Tết và Valentine (21/12 → 24/01)
 
@@ -158,7 +159,7 @@ Ba bẫy khi đọc số:
 | Thêm thứ tiếng thứ 7 | 148 URL dịch còn chưa được lập chỉ mục. |
 | Chuyển sang GTM, thêm pixel / widget chat | INP đang trượt; thêm script lúc tải là đẩy nó tệ thêm. |
 | Bật proxy Cloudflare (mây cam) từ 01/12 tới hết Tết | Đổi hạ tầng giữa mùa đông khách thì rủi ro lớn hơn lợi. Lợi chính của nó là TTFB, mà TTFB không được tính vào Core Web Vitals. Để sau Tết. |
-| Sửa hàng loạt trang cũ / đổi trạng thái 123 bài noindex từ 10/11 tới ~10/12 | Google đang triển khai core update 11/2026 (bắt đầu 10/11, tới 2 tuần). Sửa lúc thứ hạng đang biến động thì không tách được tác động của mình khỏi tác động của Google. Mốc so + cách đọc: `docs/search-console.md` mục 2.7. |
+| Sửa hàng loạt trang cũ / đổi trạng thái 123 bài noindex từ 10/11 tới khi core update 12/2026 xong và đọc xong số (sửa 17/12) | Google chạy hai core update liền nhau: 10/11 → 24/11, rồi 02/12 → chưa xong (tới 3 tuần); đợt 01/2027 đã báo trước. Sửa lúc thứ hạng đang biến động thì không tách được tác động của mình khỏi tác động của Google. Mốc so + cách đọc: `docs/search-console.md` mục 2.7. |
 | Mua backlink, trả thêm bài PR chỉ để có link | Đo trước hiệu quả 5 bài PR tháng 9 (nguồn `referral`, chiến dịch `pr_*` trong GA4). |
 | Sửa `lastmod` để "giục" Google | Khai man tín hiệu; máy đóng dấu ngày chỉ đổi ngày khi chữ thật sự đổi. |
 

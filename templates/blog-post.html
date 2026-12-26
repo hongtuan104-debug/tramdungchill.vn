@@ -34,8 +34,10 @@
     <meta name="theme-color" content="#D4A853">
     <link rel="stylesheet" href="../dist/style.min.css?v={{CSS_VER}}">
     <link rel="stylesheet" href="../dist/wow-blog-bai.min.css?v={{CSS_BAI_VER}}">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-latin.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/inter-vietnamese.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/be-vietnam-pro-400.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/be-vietnam-pro-500.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/be-vietnam-pro-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/be-vietnam-pro-700.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/dancing-script-700-latin.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/dancing-script-700-vietnamese.woff2">
     <script type="application/ld+json">
@@ -89,8 +91,8 @@
     <section class="blog-post-hero" style="padding-top:100px;"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">{{T_HOME}}</a> › <a href="../blog.html">{{T_BLOG}}</a> › <span>{{TITLE_SHORT}}</span></nav><div class="blog-post-meta" style="margin:16px 0;"><span class="blog-category">{{CATEGORY}}</span> <time datetime="{{DATE}}">{{DATE_VI}}</time>{{UPDATED}} <span class="reading-time">{{READING_TIME}} {{T_READ}}</span>{{BYLINE}}</div><h1 class="blog-post-title">{{TITLE}}</h1><p style="font-size:1.1rem;color:var(--text-muted);max-width:720px;">{{EXCERPT_CLEAN}}</p></div></section>
     <div class="container blog-post-cover" style="margin:24px auto 32px;"><img src="../{{IMAGE}}" srcset="../{{IMAGE_400W}} 400w, ../{{IMAGE_800W}} 800w, ../{{IMAGE}} 1200w" sizes="(max-width:480px) 400px, (max-width:768px) 800px, 752px" alt="{{IMAGE_ALT}}" style="width:100%;max-height:500px;object-fit:cover;border-radius:20px;" loading="eager" fetchpriority="high"></div>
     <article class="blog-post-body container">{{BODY}}</article>
-    <nav class="blog-post-nav container">{{PREV_LINK}}{{NEXT_LINK}}</nav>
-    <style>.blog-post-nav{max-width:800px;margin:0 auto 40px;display:flex;justify-content:space-between;align-items:stretch;gap:16px}.blog-nav-prev,.blog-nav-next{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid rgba(212,168,83,0.25);border-radius:12px;color:#3D3229;text-decoration:none;font-size:0.9rem;transition:all .3s;max-width:48%;flex:1}.blog-nav-prev:hover,.blog-nav-next:hover{border-color:#D4A853;background:rgba(212,168,83,0.06)}.blog-nav-prev .nav-label,.blog-nav-next .nav-label{font-size:0.78rem;color:#7D7160;text-transform:uppercase;letter-spacing:0.5px}.blog-nav-prev .nav-title,.blog-nav-next .nav-title{font-family:'Playfair Display',Georgia,serif;font-size:0.95rem;font-weight:600;color:#2C2420;line-height:1.4;text-wrap:balance}.blog-nav-next{text-align:right;margin-left:auto}@media(max-width:600px){.blog-post-nav{flex-direction:column}.blog-nav-prev,.blog-nav-next{max-width:100%}.blog-nav-next{text-align:left;margin-left:0}.blog-nav-prev .nav-title,.blog-nav-next .nav-title{font-size:1rem;line-height:1.45}}
+    <nav class="blog-post-nav container" aria-label="{{T_PREV_NEXT}}">{{PREV_LINK}}{{NEXT_LINK}}</nav>
+    <style>.blog-post-nav{max-width:800px;margin:0 auto 40px;display:flex;justify-content:space-between;align-items:stretch;gap:16px}.blog-nav-prev,.blog-nav-next{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid rgba(212,168,83,0.25);border-radius:12px;color:#3D3229;text-decoration:none;font-size:0.9rem;transition:all .3s;max-width:48%;flex:1}.blog-nav-prev:hover,.blog-nav-next:hover{border-color:#D4A853;background:rgba(212,168,83,0.06)}.blog-nav-prev .nav-label,.blog-nav-next .nav-label{font-size:0.78rem;color:#6E6253;text-transform:uppercase;letter-spacing:0.5px}.blog-nav-prev .nav-title,.blog-nav-next .nav-title{font-family:'Playfair Display',Georgia,serif;font-size:0.95rem;font-weight:600;color:#2C2420;line-height:1.4;text-wrap:balance}.blog-nav-next{text-align:right;margin-left:auto}@media(max-width:600px){.blog-post-nav{flex-direction:column}.blog-nav-prev,.blog-nav-next{max-width:100%}.blog-nav-next{text-align:left;margin-left:0}.blog-nav-prev .nav-title,.blog-nav-next .nav-title{font-size:1rem;line-height:1.45}}
     .blog-related { padding:48px 0; background:var(--linen); }
     .blog-related h2 { text-align:center; font-family:var(--font-display); font-size:clamp(1.5rem,3vw,1.9rem); color:var(--night); margin-bottom:32px; }
     .blog-related-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; max-width:1000px; margin:0 auto; }
@@ -113,7 +115,7 @@
        thiếu nó thì chữ câu hỏi thụt vào 14px so với câu trả lời bên dưới. */
     .blog-faq-item h3 { font-size:1.05rem; color:var(--night); margin:0 0 8px -14px; line-height:1.4; }
     .blog-faq-item p { margin:0; color:var(--charcoal); line-height:1.7; }
-    .blog-byline { color:#7D7160; font-size:0.85rem; }
+    .blog-byline { color:#6E6253; font-size:0.85rem; }
     .blog-byline a { color:inherit; font-weight:600; text-decoration:none; text-underline-offset:2px; }
     .blog-byline a:hover, .blog-byline a:focus-visible, a[href="/#review"]:hover, a[href="/#review"]:focus-visible { text-decoration:underline; }
     </style>
@@ -125,7 +127,7 @@
             </div>
         </div>
     </section>
-    <section class="blog-cta-cuoi"><div class="container"><div class="blog-cta"><h2>{{T_CTA_TITLE}}</h2><p>{{T_CTA_SUB}}</p><a href="{{BOOK_HREF}}" class="btn btn-golden btn-lg">{{T_CTA_BTN}}</a><p class="blog-cta-trust"><a href="/#review" aria-label="{{T_CTA_TRUST_ARIA}}">{{T_CTA_TRUST}}</a></p></div></div></section>
+    <section class="blog-cta-cuoi"><div class="container"><div class="blog-cta"><h2>{{T_CTA_TITLE}}</h2><p>{{T_CTA_SUB}}</p><a href="{{BOOK_HREF}}" class="btn btn-golden btn-lg">{{T_CTA_BTN}}</a><p class="blog-cta-trust"><a href="/#review">{{T_CTA_TRUST}}</a></p></div></div></section>
     </main>
 
     <!-- FOOTER:START — sinh bởi scripts/generate-footer.js, ĐỪNG sửa tay -->

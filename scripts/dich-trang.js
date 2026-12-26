@@ -313,7 +313,10 @@ function dangThuMuc(p) {
 }
 const KHONG_DOI = /^(#|mailto:|tel:|sms:|javascript:|data:|whatsapp:|about:)/i;
 
-/** Trả { url } hoặc { goLink: true } (link tới trang chưa có bản dịch → bỏ thẻ <a>, giữ chữ). */
+/* Trả { url } hoặc { goLink: true } (link tới trang chưa có bản dịch → bỏ thẻ <a>, giữ chữ).
+   Trang đích VIẾT GỐC bằng chính thứ tiếng này (2 bài tiếng Anh ở /blog/) không có bản /en/ nhưng khách đọc được
+   → trỏ thẳng bản gốc. Trước 17/12/2026 thiếu nhánh này nên cả bản /en/ có 0 link tới 2 bài đó (8 chỗ, 6 trang),
+   riêng trang chủ còn lòi chữ nâu trên nền tối ở mục Cẩm nang vì màu chữ chỉ khai cho thẻ <a>. */
 function vietLaiUrl(url, ngC, kieu) {
     if (url === undefined || url === null) return null;
     const goc = url.trim();
@@ -335,7 +338,8 @@ function vietLaiUrl(url, ngC, kieu) {
         return { url: kieu === 'tuyetDoi' ? MIEN + moi : moi };
     }
     const laTrang = /\.html$/.test(p);
-    if (laTrang && kieu === 'link') return { goLink: true };
+    const gocCungTieng = !!(ngC.langCua && ngC.langCua(p) === ngC.ma);
+    if (laTrang && kieu === 'link' && !gocCungTieng) return { goLink: true };
     const moi = '/' + dangThuMuc(p) + duoi;
     return { url: kieu === 'tuyetDoi' ? MIEN + moi : moi };
 }
@@ -689,7 +693,7 @@ function chay(cheDo) {
             if (!duocDich.has(t.duongDan)) { baoCao[ma].chua++; continue; }
             const ngC = {
                 ma, duongDan: t.duongDan, urlNguon: t.url, urlDich: N.urlTuDuongDan(N.duongDanDich(ma, t.duongDan)),
-                coBanDich, vChu, vBai, lienKet: lienKetCua(t.duongDan, t.lang, trangDaCo, tapNguon)
+                coBanDich, langCua, vChu, vBai, lienKet: lienKetCua(t.duongDan, t.lang, trangDaCo, tapNguon)
             };
             const r = sinhTrang(t, ma, ngC, chuan.get(t.duongDan));
             if (r.loiRap.length) r.loiRap.forEach((l) => { baoCao[ma].cauThieu.add(l.khoa); console.error('  ✗ ' + ma + ' ' + t.duongDan + ': ' + l.loi + ' — ' + l.khoa.slice(0, 80)); });
