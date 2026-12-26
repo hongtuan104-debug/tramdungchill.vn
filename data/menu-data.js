@@ -31,12 +31,9 @@ const MENU_CATEGORIES = [
 const MENU_ITEMS = {
     bestseller: [
         { name: 'Ba Chỉ Bò Cuộn Nấm Kim Châm', price: '137K', badge: 'Best Seller' },
-        { name: 'Ba Chỉ Bò Nướng Muối Tiêu', price: '155K' },
         { name: 'Bò Kobe Nướng Tảng Phô Mai Trứng Muối', price: '209K', badge: 'Best Seller' },
         { name: 'Bò Okachi Nướng Tảng Phô Mai Trứng Muối', price: '229K' },
-        { name: 'Vếu Heo Ướp Sate', price: '145K' },
         { name: 'Vếu Heo Ướp Chao', price: '145K' },
-        { name: 'Ốc Nhồi Thịt', price: '165K' },
         { name: 'Cá Tầm Lúc Lắc', price: '165K' },
         { name: 'Cá Tầm Rang Muối', price: '200K' },
         { name: 'Sườn Cay Thái Lan', price: '260K', badge: 'Hot' },
