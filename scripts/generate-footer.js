@@ -123,6 +123,7 @@ function buildFooter(opts) {
         // Chính sách dữ liệu (02/11/2026, CLAUDE.md #55): link tuyệt đối để navItem giữ nguyên trên mọi trang;
         // dich-trang.js tự trỏ sang bản /<mã>/chinh-sach-du-lieu/ ở trang dịch.
         navItem("/chinh-sach-du-lieu/", "footer.policy", { prefix: prefix, mode: mode }),
+        opts.home ? '                    <!-- CHI-VI:START --><li><a href="/tuyen-dung/">Tuyển dụng</a></li><!-- CHI-VI:END -->' : null,
         "                </ul>",
         "            </div>",
         '            <div class="footer-nav">',
@@ -150,7 +151,7 @@ function buildFooter(opts) {
         "        </div>",
         "    </div>",
         "</footer>"
-    ].join("\n");
+    ].filter((d) => d !== null).join("\n");
 }
 
 // ── Đích ghi ─────────────────────────────────────────────────

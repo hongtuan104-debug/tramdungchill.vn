@@ -339,10 +339,11 @@
      chèn vào; nút gọi của quán trên nav ẩn bằng CSS riêng của trang; không gắn Meta / TikTok Pixel; GA4 đếm bằng tên riêng `tuyen_dung_goi`,
      `tuyen_dung_zalo` thay cho `click_phone`, `click_zalo`.
    - **Không dịch** (`KHONG_DICH` trong `scripts/ngon-ngu.js`): sitemap chỉ khai vi + x-default. Bỏ dòng đó là R33 đòi dịch đủ 6 thứ tiếng.
-   - **Đổi lương / giờ / hạn**: sửa thẻ việc trên trang VÀ khối `JOB_JSONLD` viết tay (R37 so từng câu); sửa câu hỏi thì chạy `sync-faq-schema.js`.
-     Chỉ ghi điều chủ quán đã duyệt; không ghi số ngày nghỉ mỗi tháng, bảo hiểm.
-   - ⚠️ **Google chỉ cho gắn JobPosting ở trang có ĐÚNG một việc** ("must only be used on pages that contain a single job posting"), trang này đang mang
-     3 khối. Search Console nhắc lỗi thì xoá cả đoạn `JOB_JSONLD:START … END` (không phải sửa script nào), hoặc tách mỗi việc một trang.
-   - **Hạn 31/01/2027**: tuyển tiếp thì đổi cả `<time>` lẫn `validThrough`; tuyển đủ thì xoá khối `JOB_JSONLD` và ghi ngay đầu trang là đã đủ người.
+   - **Đổi lương / giờ**: sửa thẻ việc trên trang + ngày «Cập nhật»; sửa câu hỏi thì chạy `sync-faq-schema.js`. Chỉ ghi điều chủ quán đã duyệt;
+     không ghi số ngày nghỉ mỗi tháng, bảo hiểm, hạn nộp.
+   - ⚠️ **Cố ý KHÔNG gắn JobPosting**: Google chỉ cho gắn ở trang có ĐÚNG một việc ("must only be used on pages that contain a single job posting"),
+     trang này có 3 việc. Muốn lên mục Việc làm của Google thì tách mỗi việc một trang rồi mới gắn; R37 có sẵn phần so chữ.
+   - **Tuyển đủ người** thì ghi ngay đầu trang là đã đủ, hoặc gỡ trang + link ở chân trang chủ (`CHI-VI` trong `scripts/generate-footer.js`).
+   - Link vào trang chỉ có ở chân TRANG CHỦ tiếng Việt, bọc trong mốc `CHI-VI` để `dich-trang.js` bỏ qua khi dựng 6 thứ tiếng.
    - Trang mới kiểu này đăng ký ở: generate-nav · generate-footer · generate-blog-pages (`staticPages`) · sync-faq-schema · kiem-phong-lot (`FILES`) ·
      seo-geo-verify (`FAQ_PAGES`, `EXPECTED`).
