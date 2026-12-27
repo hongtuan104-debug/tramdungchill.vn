@@ -175,7 +175,8 @@ const targets = [
     { file: "menu.html",           prefix: "",     mode: "i18n", baked: true },
     { file: "blog.html",           prefix: "",     mode: "i18n", baked: true },
     { file: "duong-di/index.html", prefix: "../",  mode: "i18n", baked: true },
-    { file: "chinh-sach-du-lieu/index.html", prefix: "../", mode: "i18n", baked: true }
+    { file: "chinh-sach-du-lieu/index.html", prefix: "../", mode: "i18n", baked: true },
+    { file: "tuyen-dung/index.html", prefix: "../", mode: "i18n", baked: true }
 ];
 
 for (const name of fs.readdirSync(path.join(ROOT, "dip"))) {
