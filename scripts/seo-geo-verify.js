@@ -3390,6 +3390,9 @@ const CAU_AEO = (() => {
         if (chu(the) !== chu(theViec(thanChung, ma))) bad.push(p + ": thẻ việc khác thẻ cùng tên ở trang chung /tuyen-dung/");
         if (!thanChung.includes('href="' + p + '"')) bad.push("index.html: không có link sang " + p);
         if (j.url !== "https://tramdungchill.vn/tuyen-dung/" + p) bad.push(p + ": url trong JobPosting là " + j.url);
+        // Google loại cả tin nếu nơi tuyển chỉ khai Restaurant (thử máy Google 29/12/2026); validator.schema.org không bắt được lỗi này.
+        const noi = j.hiringOrganization || {}, loaiNoi = [].concat(noi["@type"] || []);
+        if (!loaiNoi.includes("Organization") || !loaiNoi.includes("Restaurant") || noi["@id"] !== "https://tramdungchill.vn/#restaurant") bad.push(p + ": hiringOrganization phải khai @type [\"Organization\", \"Restaurant\"] và @id #restaurant (đang " + JSON.stringify(noi["@type"]) + ")");
         if (!chu((the.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1]).startsWith(j.title)) bad.push(p + ": title \"" + j.title + "\" khác tên việc trên trang");
         const muc = trieu(v.minValue) + "–" + trieu(v.maxValue) + " triệu đồng/tháng";
         if (v.unitText !== "MONTH" || (j.baseSalary || {}).currency !== "VND" || !chu(the).includes(muc)) bad.push(p + ": lương \"" + muc + "\" không có trong thẻ việc");

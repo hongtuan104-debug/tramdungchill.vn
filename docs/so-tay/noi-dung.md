@@ -347,6 +347,10 @@
      bảo hiểm, hạn nộp.
    - ⚠️ **Trang chung KHÔNG gắn JobPosting**: Google chỉ cho gắn ở trang có ĐÚNG một việc ("must only be used on pages that contain a single job posting").
      Không ghi `validThrough` vì chủ quán chưa đặt hạn (Google: không biết hạn thì bỏ trống).
+   - ⚠️ **`hiringOrganization` phải khai `"@type": ["Organization", "Restaurant"]`** kèm `@id` `#restaurant`. Lên mạng 29/12/2026 chỉ khai `Restaurant`:
+     `seo-geo-verify` và `kiem-schema-live.js` đều 0 lỗi, nhưng máy thử của Google báo «Loại đối tượng cho trường hiringOrganization không hợp lệ», loại cả
+     3 tin. Khai hai loại thì Google nhận mà quán vẫn chỉ có một thực thể (#11); chỉ khai `Organization` là trái #11. R37 canh.
+     Bài học: đổi schema thì dán HTML vào ô «Mã» ở https://search.google.com/test/rich-results TRƯỚC khi gộp, đừng đợi trang lên mới thử.
    - **Tuyển đủ người ở việc nào** thì gỡ trang việc đó (hoặc ít nhất gỡ khối `JOB_JSONLD` và ghi đầu trang là đã đủ): để tin hết hạn nằm lại là vi phạm
      quy định của Google. Đủ hết thì gỡ cả bốn trang + link ở chân trang chủ (`CHI-VI` trong `scripts/generate-footer.js`).
    - Link vào trang chỉ có ở chân TRANG CHỦ tiếng Việt, bọc trong mốc `CHI-VI` để `dich-trang.js` bỏ qua khi dựng 6 thứ tiếng.
