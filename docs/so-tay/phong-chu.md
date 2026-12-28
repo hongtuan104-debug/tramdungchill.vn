@@ -41,14 +41,14 @@ Playfair) trỏ vào phông máy sẵn có kèm `size-adjust`, để lúc phông
 chữ vẫn chiếm đúng bề rộng → **không đổi số dòng → không nhảy layout**.
 Đây mới là thứ chữa CLS; tự chứa phông (31/07) chỉ bỏ được chặng gstatic.
 - Cả 3 khối này **được chép vào critical CSS inline** của `index/menu/blog/404/
-  duong-di/chinh-sach-du-lieu` (6 file từ 02/11/2026, #55) — vì lúc dễ nhảy nhất là lúc CSS async chưa về. Sửa `style.css` mà
-  quên 5 file kia là công cốc. (13/09–21/10/2026 có thêm file thứ 6 là trang tác giả, nay đã gỡ.)
+  duong-di/chinh-sach-du-lieu/tuyen-dung` (7 file từ 28/12/2026, #65) — vì lúc dễ nhảy nhất là lúc CSS async chưa về. Sửa `style.css` mà
+  quên 6 file kia là công cốc. (13/09–21/10/2026 có thêm file thứ 6 là trang tác giả, nay đã gỡ.)
 - Bộ số **không được tự nghĩ**: tính từ bảng `cmap`+`hmtx` trong chính file
   `.woff2`, cân theo tần suất ký tự thật của trang (tiếng Việt lệch hẳn tiếng Anh).
 - Đổi phông / đổi subset / đổi nhiều chữ hero → chạy `node scripts/kiem-phong-lot.js`
   (chạy tay, cần Arial+Georgia của Windows, KHÔNG nằm trong build).
-- Cùng 6 file đó còn giữ rule **dựng chữ nhanh** (mốc `CHU-NHANH`, tắt kerning + ligature — bug #24).
-  Gỡ hay đổi rule trong `style.css` thì đổi cả 6 bản inline, không thì chữ phông lót bị dựng lại lúc
+- Cùng 7 file đó còn giữ rule **dựng chữ nhanh** (mốc `CHU-NHANH`, tắt kerning + ligature — bug #24).
+  Gỡ hay đổi rule trong `style.css` thì đổi cả 7 bản inline, không thì chữ phông lót bị dựng lại lúc
   CSS async về. R8q canh.
 
 ## Lỗi đã sửa — đừng làm lại

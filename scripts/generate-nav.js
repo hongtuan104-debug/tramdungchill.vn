@@ -39,7 +39,9 @@ const targets = [
     { file: "blog.html",           page: "blog",     prefix: "" },
     { file: "duong-di/index.html", page: "duong-di", prefix: "../" },
     // Chính sách dữ liệu (02/11/2026, CLAUDE.md #55): khuôn duong-di, không mục nào trên nav trỏ tới.
-    { file: "chinh-sach-du-lieu/index.html", page: "chinh-sach-du-lieu", prefix: "../" }
+    { file: "chinh-sach-du-lieu/index.html", page: "chinh-sach-du-lieu", prefix: "../" },
+    // trang tuyển dụng (28/12/2026, sổ tay #65)
+    { file: "tuyen-dung/index.html", page: "tuyen-dung", prefix: "../" }
 ];
 
 // Trang tác giả (13/09/2026, tac-gia/<slug>.html): vỏ viết tay như duong-di, nav

@@ -330,3 +330,20 @@
      YouTube công khai (tiêu đề, ngày đăng, `PT0M42S`, ảnh bìa oEmbed). Thay video thì đọc lại. JSON-LD tính vào dấu vân lastmod.
    - Chưa có lời thoại / lộ trình bằng chữ (việc treo từ #25): phụ đề chỉ có bản tự động, không tải được một cách chính đáng —
      **chờ sếp gửi lộ trình**. Mô tả video trên YouTube còn ghi "Phường 11 … 67000" (địa chỉ cũ) — sếp tự sửa trong YouTube Studio.
+
+65. **Trang tuyển dụng `/tuyen-dung/`** (28/12/2026). Gõ "tuyển phục vụ quán nướng đà lạt" thì quán khác lên trang đầu nhờ có trang tuyển dụng
+   riêng, web mình chưa có trang nào. Khuôn chép từ `chinh-sach-du-lieu/`; màn đầu điện thoại 390px phải thấy đủ lương, chỗ ở, nút gọi.
+   - **Số 0982 713 149 chỉ dùng cho tuyển dụng và chỉ nằm ở trang này.** Đây là ngoại lệ duy nhất của luật nút Zalo mở OA (#60): R25(f) tha đúng
+     trang đó + đúng số đó, số này lọt sang trang khác là báo đỏ. R37 canh chiều ngược lại: thân trang không được lẫn số đặt bàn hay OA.
+   - **Người xin việc không tính là khách.** Trang tự mang hai id `stickyBookBar` + `fabContact` để thanh "Đặt bàn" và cụm nút nổi dùng chung không
+     chèn vào; nút gọi của quán trên nav ẩn bằng CSS riêng của trang; không gắn Meta / TikTok Pixel; GA4 đếm bằng tên riêng `tuyen_dung_goi`,
+     `tuyen_dung_zalo` thay cho `click_phone`, `click_zalo`.
+   - **Không dịch** (`KHONG_DICH` trong `scripts/ngon-ngu.js`): sitemap chỉ khai vi + x-default. Bỏ dòng đó là R33 đòi dịch đủ 6 thứ tiếng.
+   - **Đổi lương / giờ**: sửa thẻ việc trên trang + ngày «Cập nhật»; sửa câu hỏi thì chạy `sync-faq-schema.js`. Chỉ ghi điều chủ quán đã duyệt;
+     không ghi số ngày nghỉ mỗi tháng, bảo hiểm, hạn nộp.
+   - ⚠️ **Cố ý KHÔNG gắn JobPosting**: Google chỉ cho gắn ở trang có ĐÚNG một việc ("must only be used on pages that contain a single job posting"),
+     trang này có 3 việc. Muốn lên mục Việc làm của Google thì tách mỗi việc một trang rồi mới gắn; R37 có sẵn phần so chữ.
+   - **Tuyển đủ người** thì ghi ngay đầu trang là đã đủ, hoặc gỡ trang + link ở chân trang chủ (`CHI-VI` trong `scripts/generate-footer.js`).
+   - Link vào trang chỉ có ở chân TRANG CHỦ tiếng Việt, bọc trong mốc `CHI-VI` để `dich-trang.js` bỏ qua khi dựng 6 thứ tiếng.
+   - Trang mới kiểu này đăng ký ở: generate-nav · generate-footer · generate-blog-pages (`staticPages`) · sync-faq-schema · kiem-phong-lot (`FILES`) ·
+     seo-geo-verify (`FAQ_PAGES`, `EXPECTED`).

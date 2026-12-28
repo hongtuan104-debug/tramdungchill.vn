@@ -167,6 +167,7 @@ function chuanBiNguon(html, lang) {
 function chuanBiNguon0(html, lang) {
     let s = html
         .replace(N.RE_HOP, '<!--NGON-NGU-->')
+        .replace(/\s*<!-- CHI-VI:START -->[\s\S]*?<!-- CHI-VI:END -->/g, '')
         .replace(/<!-- MUA:START[^>]*-->[\s\S]*?<!-- MUA:END -->/, '<!--MUA-->')
         // ngắt dòng h1 đo riêng cho chữ tiếng Việt (bug #29) — bản dịch dài ngắn khác hẳn
         .replace(/<br class="ngat-h1[^"]*">/g, '');

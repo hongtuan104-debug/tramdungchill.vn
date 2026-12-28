@@ -1,7 +1,7 @@
 # Sổ tay web tramdungchill.vn
 
 > Mục lục: luật luôn cần ở `CLAUDE.md`, còn lý do + số đo + từng lỗi nằm trong các tệp dưới. Thêm lỗi mới: chọn tệp đúng chủ đề,
-> đánh số kế tiếp (#65…), thêm 1 dòng vào bảng này. Repo công khai ⇒ không ghi thông tin cá nhân, IP, mật mã.
+> đánh số kế tiếp (#66…), thêm 1 dòng vào bảng này. Repo công khai ⇒ không ghi thông tin cá nhân, IP, mật mã.
 
 | Tệp | Nội dung |
 |---|---|
@@ -85,3 +85,4 @@
 | 62 | Rà Impeccable lượt 2: phông Be Vietnam Pro, nền "Sương Đà Lạt", bỏ nhãn vé, bớt gạch dài | [`giao-dien.md`](giao-dien.md) |
 | 63 | Bản /en/ mất sạch link tới 2 bài viết gốc tiếng Anh | [`da-ngon-ngu.md`](da-ngon-ngu.md) |
 | 64 | Giao diện kiểu 3D bằng CSS thuần (trang chủ + trang con); gỡ thẻ "Trà chờ miễn phí" | [`giao-dien.md`](giao-dien.md) |
+| 65 | Trang tuyển dụng `/tuyen-dung/`: số riêng cho người xin việc, vì sao không gắn JobPosting | [`noi-dung.md`](noi-dung.md) |
