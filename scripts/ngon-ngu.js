@@ -93,7 +93,7 @@ function laTrangDich(p) { return RE_THU_MUC_DICH.test(p.replace(/\\/g, '/').repl
 /** Danh sách trang nguồn (tiếng Việt + 2 bài viết gốc tiếng Anh), đọc từ sitemap.xml. */
 /* Trang chỉ có tiếng Việt, cố ý không dịch (28/12/2026, sổ tay #65): tuyển dụng chỉ tuyển người nói tiếng Việt. Vẫn nằm trong
    sitemap (chỉ khai vi + x-default); ô chọn ngôn ngữ trên trang trỏ về trang chủ các thứ tiếng. */
-const KHONG_DICH = new Set(['tuyen-dung/index.html']);
+const KHONG_DICH = new Set(['tuyen-dung/index.html', 'tuyen-dung/phuc-vu.html', 'tuyen-dung/bep-chinh.html', 'tuyen-dung/phu-bep.html']);
 function trangNguon() {
     const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
     const ds = [];

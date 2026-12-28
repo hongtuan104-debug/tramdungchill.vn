@@ -255,6 +255,9 @@ const add = (name, ok, detail) => results.push({ name, ok, detail });
         "duong-di/index.html": ["WebPage", "BreadcrumbList", "FAQPage"],
         "chinh-sach-du-lieu/index.html": ["WebPage", "BreadcrumbList"],
         "tuyen-dung/index.html": ["WebPage", "BreadcrumbList", "FAQPage"],   // JobPosting: R37
+        "tuyen-dung/phuc-vu.html": ["WebPage", "BreadcrumbList", "JobPosting"],
+        "tuyen-dung/bep-chinh.html": ["WebPage", "BreadcrumbList", "JobPosting"],
+        "tuyen-dung/phu-bep.html": ["WebPage", "BreadcrumbList", "JobPosting"],
         "dip/san-tau-da-lat.html": ["WebPage", "BreadcrumbList", "FAQPage"],
         "dip/sinh-nhat.html": ["WebPage", "BreadcrumbList", "Service", "FAQPage"],
         "dip/team-building.html": ["WebPage", "BreadcrumbList", "FAQPage"],
@@ -2676,9 +2679,9 @@ const CAU_AEO = (() => {
     let soOa = 0;
     {
         const N = require("./ngon-ngu");
-        /* Ngoại lệ DUY NHẤT (28/12/2026, sổ tay #65): trang tuyển dụng dùng số riêng cho người xin việc. Tha đúng trang đó +
-           đúng số đó; số này lọt sang trang khác là khách đặt bàn gọi nhầm chỗ tuyển người. */
-        const TUYEN_DUNG = "tuyen-dung/index.html", SO_TUYEN_DUNG = "0982713149";
+        /* Ngoại lệ DUY NHẤT (28/12/2026, sổ tay #65): các trang tuyển dụng dùng số riêng cho người xin việc. Tha đúng các trang
+           trong tuyen-dung/ + đúng số đó; số này lọt sang trang khác là khách đặt bàn gọi nhầm chỗ tuyển người. */
+        const laTuyenDung = (f) => /^tuyen-dung\/[a-z-]+\.html$/.test(rel(f)), SO_TUYEN_DUNG = "0982713149";
         const cfg = (fs.readFileSync(path.join(ROOT, "data", "site-config.js"), "utf8").match(/zaloOa:\s*'(\d+)'/) || [])[1];
         if (cfg !== N.ZALO_OA) pham.push("mã Zalo OA lệch: data/site-config.js " + cfg + " ≠ scripts/ngon-ngu.js " + N.ZALO_OA);
         const ds = files.filter((f) => !N.laTrangDich(rel(f)));
@@ -2688,14 +2691,14 @@ const CAU_AEO = (() => {
             for (const m of s.matchAll(/zalo\.me\/([^"'`\s<>)]*)/g)) {
                 if (m[1] === N.ZALO_OA) { soOa++; continue; }
                 if (m[1] === "" || /^share\b/.test(m[1])) continue;      // "" = JS ghép mã từ SITE_CONFIG, xét ở dòng dưới
-                if (m[1] === SO_TUYEN_DUNG && rel(f) === TUYEN_DUNG) continue;
+                if (m[1] === SO_TUYEN_DUNG && laTuyenDung(f)) continue;
                 pham.push(rel(f) + ": link zalo.me/" + m[1] + " — nút Zalo phải mở Zalo OA, link trơn");
                 break;
             }
             for (const m of s.matchAll(/zaloOa\s*(?:\|\||=)\s*["'](\d+)["']/g)) if (m[1] !== N.ZALO_OA) pham.push(rel(f) + ": mã Zalo OA dự phòng " + m[1] + " ≠ " + N.ZALO_OA);
             if (/zalo\.me\/["'`]\s*\+[^;,\n]{0,80}\?text=/.test(s)) pham.push(rel(f) + ": JS ghép ?text= vào link Zalo — Zalo không điền sẵn tin, để link trơn");
             if (/\.zaloNumber\b/.test(s)) pham.push(rel(f) + ": còn đọc SITE_CONFIG.contact.zaloNumber (số cá nhân) — dùng zaloOa");
-            if (rel(f) !== TUYEN_DUNG && /0982[.\s]?713[.\s]?149/.test(s)) pham.push(rel(f) + ": có số tuyển dụng 0982 713 149 — số này chỉ dùng ở " + TUYEN_DUNG);
+            if (!laTuyenDung(f) && /0982[.\s]?713[.\s]?149/.test(s)) pham.push(rel(f) + ": có số tuyển dụng 0982 713 149 — số này chỉ dùng ở các trang trong tuyen-dung/");
             // Câu chữ cũng vậy (26/12/2026): "nhắn Zalo 0989…" đưa khách về số cá nhân. Viết "nhắn Zalo của quán hoặc gọi 0989…".
             const cauSo = s.match(/Zalo(?:\s|&nbsp;|<(?!\/a\b)[^>]+>|số|qua|:)*0989[.\s]?765[.\s]?070/i);
             if (cauSo) pham.push(rel(f) + ": \"" + cauSo[0].replace(/<[^>]+>|\s+/g, " ").trim() + "\" — ghép Zalo với số điện thoại, khách sẽ nhắn vào số cá nhân");
@@ -3361,36 +3364,43 @@ const CAU_AEO = (() => {
                    : bai.length + " bài index · " + soTruCot + " trụ cột + " + soThuong + " bài thường đều có ô ngày");
 }
 
-// ── R37. Trang tuyển dụng: JobPosting khớp chữ hiện trên trang (28/12/2026, sổ tay #65) ──
-// Lương, giờ làm, hạn nằm ở HAI chỗ (thẻ việc + khối JOB_JSONLD viết tay), sửa một chỗ quên chỗ kia là Google thấy tin khác người đọc.
-// Không bắt buộc phải có JobPosting: Google chỉ cho gắn ở trang có đúng một việc, gỡ cả khối JOB_JSONLD là hợp lệ.
+// ── R37. Các trang tuyển dụng: JobPosting khớp chữ hiện trên trang (28/12/2026, sổ tay #65) ──
+// Google chỉ cho gắn JobPosting ở trang có ĐÚNG một việc ⇒ trang chung /tuyen-dung/ (3 việc) không được có, mỗi trang việc có đúng một khối.
+// Lương, giờ làm nằm ở BA chỗ (thẻ ở trang chung · thẻ ở trang việc · khối JOB_JSONLD), sửa một chỗ quên chỗ kia là Google thấy tin khác người đọc.
 // Kèm: trong thân trang chỉ có số tuyển dụng, không lẫn số đặt bàn của quán.
 {
-    const s = fs.readFileSync(path.join(ROOT, "tuyen-dung", "index.html"), "utf8");
-    const than = (s.match(/<main[\s\S]*<\/main>/) || [""])[0].replace(/<!--[\s\S]*?-->/g, " ");
+    const TRANG_VIEC = ["phuc-vu", "bep-chinh", "phu-bep"];
+    const doc = (p) => fs.readFileSync(path.join(ROOT, "tuyen-dung", p), "utf8");
+    const thanCua = (s) => (s.match(/<main[\s\S]*<\/main>/) || [""])[0].replace(/<!--[\s\S]*?-->/g, " ");
     const chu = (x) => String(x).replace(/<\/?(?:span|strong|a|time)\b[^>]*>/g, "").replace(/<[^>]+>/g, " ")
         .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+    const theViec = (than, ma) => (than.match(new RegExp('<article[^>]*\\bid="' + ma + '"[\\s\\S]*?</article>')) || [""])[0];
+    const viecTrong = (s) => [...s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map((m) => { try { return JSON.parse(m[1]); } catch (e) { return {}; } })   // hỏng thì R6 đã báo
+        .filter((j) => j["@type"] === "JobPosting");
     const trieu = (n) => String(n / 1e6).replace(".", ",");
     const bad = [];
-    let soViec = 0;
-    for (const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
-        let j;
-        try { j = JSON.parse(m[1]); } catch (e) { continue; }   // R6 đã báo
-        if (j["@type"] !== "JobPosting") continue;
-        soViec++;
-        const ma = String(j["@id"]).split("#")[1];
-        const the = (than.match(new RegExp('<article[^>]*\\bid="' + ma + '"[\\s\\S]*?</article>')) || [""])[0];
-        if (!the) { bad.push(j.title + ": không có thẻ việc id=" + ma); continue; }
-        if (!chu((the.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1]).startsWith(j.title)) bad.push(ma + ": title \"" + j.title + "\" khác tên việc trên trang");
-        const v = (j.baseSalary || {}).value || {};
+    const chung = doc("index.html"), thanChung = thanCua(chung);
+    if (viecTrong(chung).length) bad.push("index.html: có JobPosting — trang này có 3 việc, Google chỉ cho gắn ở trang có đúng một việc");
+    for (const ma of TRANG_VIEC) {
+        const p = ma + ".html", s = doc(p), than = thanCua(s), ds = viecTrong(s), the = theViec(than, ma);
+        if (ds.length !== 1 || (than.match(/<article\b/g) || []).length !== 1) { bad.push(p + ": phải có đúng một thẻ việc và một khối JobPosting (đang " + ds.length + " khối)"); continue; }
+        if (!the) { bad.push(p + ": không có thẻ việc id=" + ma); continue; }
+        const j = ds[0], v = (j.baseSalary || {}).value || {};
+        if (chu(the) !== chu(theViec(thanChung, ma))) bad.push(p + ": thẻ việc khác thẻ cùng tên ở trang chung /tuyen-dung/");
+        if (!thanChung.includes('href="' + p + '"')) bad.push("index.html: không có link sang " + p);
+        if (j.url !== "https://tramdungchill.vn/tuyen-dung/" + p) bad.push(p + ": url trong JobPosting là " + j.url);
+        if (!chu((the.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1]).startsWith(j.title)) bad.push(p + ": title \"" + j.title + "\" khác tên việc trên trang");
         const muc = trieu(v.minValue) + "–" + trieu(v.maxValue) + " triệu đồng/tháng";
-        if (v.unitText !== "MONTH" || (j.baseSalary || {}).currency !== "VND" || !chu(the).includes(muc)) bad.push(ma + ": lương \"" + muc + "\" không có trong thẻ việc");
-        for (const k of ["datePosted", "validThrough"]) if (!than.includes('<time datetime="' + j[k] + '">')) bad.push(ma + ": " + k + " " + j[k] + " không hiện trên trang");
-        for (const cau of String(j.description).split(/<[^>]+>/).map(chu).filter(Boolean)) if (!chu(than).includes(cau)) bad.push(ma + ": mô tả có \"" + cau.slice(0, 50) + "\" mà trang không có");
+        if (v.unitText !== "MONTH" || (j.baseSalary || {}).currency !== "VND" || !chu(the).includes(muc)) bad.push(p + ": lương \"" + muc + "\" không có trong thẻ việc");
+        for (const k of ["datePosted", "validThrough"]) if ((k === "datePosted" || j[k]) && !than.includes('<time datetime="' + j[k] + '">')) bad.push(p + ": " + k + " " + j[k] + " không hiện trên trang");
+        for (const cau of String(j.description).split(/<[^>]+>/).map(chu).filter(Boolean)) if (!chu(than).includes(cau)) bad.push(p + ": mô tả có \"" + cau.slice(0, 50) + "\" mà trang không có");
     }
-    for (const m of than.matchAll(/href="(?:tel:|https:\/\/zalo\.me\/)([^"]+)"/g)) if (m[1] !== "0982713149") bad.push("thân trang có nút gọi / Zalo tới " + m[1] + " — chỉ dùng số tuyển dụng");
-    add("Trang tuyển dụng: JobPosting khớp chữ hiện trên trang, chỉ một số liên hệ", bad.length === 0,
-        bad.length ? bad.slice(0, 4).join(" | ") : soViec ? soViec + " việc khớp tên, lương, ngày đăng, hạn và từng câu mô tả" : "không gắn JobPosting");
+    for (const p of ["index.html"].concat(TRANG_VIEC.map((x) => x + ".html"))) {
+        for (const m of thanCua(doc(p)).matchAll(/href="(?:tel:|https:\/\/zalo\.me\/)([^"]+)"/g)) if (m[1] !== "0982713149") bad.push(p + ": thân trang có nút gọi / Zalo tới " + m[1] + " — chỉ dùng số tuyển dụng");
+    }
+    add("Trang tuyển dụng: mỗi việc một trang, JobPosting khớp chữ hiện trên trang, chỉ một số liên hệ", bad.length === 0,
+        bad.length ? bad.slice(0, 4).join(" | ") : TRANG_VIEC.length + " việc khớp tên, lương, ngày đăng và từng câu mô tả; trang chung không gắn JobPosting");
 }
 
 // ── In kết quả ───────────────────────────────────────────────────────────
