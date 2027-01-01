@@ -73,6 +73,18 @@ const BLOG_ARTICLES = [
     "tags": []
   },
   {
+    "id": "lau-ga-la-e-da-lat",
+    "title": "Lẩu Gà Lá É Đà Lạt: Lá É Là Gì, Giá Bao Nhiêu, Ăn Ở Đâu?",
+    "category": "Ẩm thực Đà Lạt",
+    "date": "2026-09-03",
+    "image": "assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+    "imageAlt": "Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán",
+    "badge": "Mới",
+    "featured": false,
+    "excerpt": "<strong>Lẩu gà lá é Đà Lạt</strong>: lá é là lá gì, một nồi giá bao nhiêu, mấy người ăn, nhúng lá lúc nào cho thơm, và nên ăn ở quán chuyên trung tâm hay vừa lẩu vừa nướng ở Trại Mát. Kèm những món khách hay gọi chung, lấy từ hóa đơn của quán.",
+    "tags": []
+  },
+  {
     "id": "an-vat-da-lat-buoi-toi",
     "title": "Ăn Vặt Đà Lạt Buổi Tối — 15 Món Chợ Đêm Nên Thử Và Cách Đi Cho Trọn Tối",
     "category": "Ẩm thực Đà Lạt",

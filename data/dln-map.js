@@ -56,6 +56,8 @@ const DICH = {
   "quan-an-gia-dinh-da-lat":        { bac: "P", trongSo: 1.25, tag: ["gia-dinh", "nuong", "dat-ban"] },
   "quan-nuong-da-lat-view-nha-long":{ bac: "P", trongSo: 1.25, tag: ["nuong", "nha-long", "hoang-hon", "tau", "ban-dem"] },
   "da-lat-restaurant-train-view-en":{ bac: "P", trongSo: 1.00, lang: "en", tag: ["nuoc-ngoai", "nuong", "tau"] },
+  // 01/01/2027: viết lại và hiện lại. Khách gõ tên món là đã chọn món, chỉ còn cần giá, cách ăn, chỗ ăn → bậc P.
+  "lau-ga-la-e-da-lat":             { bac: "P", trongSo: 1.25, tag: ["nuong", "chi-phi", "tau", "du-lich"] },
 
   // ── Bậc C — đang chọn giữa các lựa chọn
   "hen-ho-da-lat":                  { bac: "C", trongSo: 1.25, tag: ["hen-ho", "nuong", "tau", "nha-long", "ban-dem"] },

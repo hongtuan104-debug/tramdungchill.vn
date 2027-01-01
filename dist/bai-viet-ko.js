@@ -73,6 +73,18 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "lau-ga-la-e-da-lat",
+  "title": "달랏 레몬바질 닭 전골: lá é는 어떤 잎? 가격은? 어디서 먹을까?",
+  "category": "달랏 음식",
+  "date": "2026-09-03",
+  "image": "/assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+  "imageAlt": "Trạm Dừng Chill에서 전골, 고기 접시, 해산물, 샐러드를 차린 나무 테이블에 앉은 커플, 뒤로 가게 안 포토존의 둥근 창 기차 객차",
+  "badge": "새 글",
+  "featured": false,
+  "excerpt": "<strong>달랏 레몬바질 닭 전골</strong>: 레몬바질(lá é)은 어떤 잎인지, 한 냄비에 얼마이고 몇 명이 먹는지, 잎은 언제 넣어야 향긋한지, 그리고 시내 전문점이 좋을지 짜이맛에서 전골과 바비큐를 함께 즐기는 게 좋을지 알려 드려요. 손님들이 자주 함께 주문하는 메뉴도 저희 가게 영수증을 바탕으로 정리했어요.",
+  "tags": []
+ },
+ {
   "id": "an-vat-da-lat-buoi-toi",
   "title": "달랏 저녁 길거리 음식 — 야시장에서 꼭 먹어 볼 15가지와 알찬 저녁 동선",
   "category": "달랏 음식",

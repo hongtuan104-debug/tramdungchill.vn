@@ -73,6 +73,18 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "lau-ga-la-e-da-lat",
+  "title": "大叻 é 叶鸡肉火锅：é 叶是什么、多少钱、去哪吃？",
+  "category": "大叻美食",
+  "date": "2026-09-03",
+  "image": "/assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+  "imageAlt": "情侣坐在 Trạm Dừng Chill 的木桌旁，桌上摆着火锅、肉盘、海鲜和沙拉，身后是店内打卡区的圆角车窗车厢",
+  "badge": "新",
+  "featured": false,
+  "excerpt": "<strong>大叻 é 叶鸡肉火锅</strong>：é 叶是什么叶子，一锅多少钱、够几个人吃，叶子什么时候下锅才香，该去市中心的专门店，还是去斋玛边吃火锅边烧烤。文中还列出客人常一起点的菜，数据取自本店账单。",
+  "tags": []
+ },
+ {
   "id": "an-vat-da-lat-buoi-toi",
   "title": "大叻夜间小吃——15 种夜市必尝美食，以及如何玩转整晚",
   "category": "大叻美食",

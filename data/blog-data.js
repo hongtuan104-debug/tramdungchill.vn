@@ -1662,7 +1662,7 @@ const BLOG_ARTICLES = [
 
 
                                                         <h2>Thứ 7 Trưa — Đặc sản phải thử</h2>
-                            <p><strong>11:30 - Lẩu gà lá é:</strong> Đặc sản vùng Langbiang, gà thả vườn nấu lẩu lá é thơm phức. Giá 180-250K/nồi cho 2-3 người.</p>
+                            <p><strong>11:30 - <a href="lau-ga-la-e-da-lat.html">Lẩu gà lá é</a>:</strong> Món gốc Phú Yên, lên Đà Lạt nấu thanh hơn, ít cay và nhiều nấm. Một nồi thường 200-400K tùy số người.</p>
 
 
 
@@ -2482,7 +2482,7 @@ const BLOG_ARTICLES = [
 
 
                                                         <h2>Ngày 3: Langbiang và thác Datanla</h2>
-                            <p>Buổi sáng chinh phục đỉnh Langbiang, ngắm toàn cảnh Đà Lạt từ trên cao. Chiều chơi trượt máng, zipline tại thác Datanla. Tối ăn lẩu gà lá é — đặc sản vùng Langbiang.</p>
+                            <p>Buổi sáng chinh phục đỉnh Langbiang, ngắm toàn cảnh Đà Lạt từ trên cao. Chiều chơi trượt máng, zipline tại thác Datanla. Tối ăn <a href="lau-ga-la-e-da-lat.html">lẩu gà lá é</a> cho ấm bụng.</p>
 
 
 
@@ -3551,53 +3551,127 @@ const BLOG_ARTICLES = [
     },
     {
         id: "lau-ga-la-e-da-lat",
-        title: "Lẩu Gà Lá É Đà Lạt — 5 Quán Lẩu Gà Ta Thả Vườn Ngon Nhất 2026",
+        title: "Lẩu Gà Lá É Đà Lạt: Lá É Là Gì, Giá Bao Nhiêu, Ăn Ở Đâu?",
+        seoTitle: "Lẩu Gà Lá É Đà Lạt: Giá, Ăn Ở Đâu? | Trạm Dừng Chill",
         category: "Ẩm thực Đà Lạt",
         date: "2026-09-03",
-        image: "assets/images/blog/cong-tron-hoang-hon-da-lat.webp",
-        imageAlt: "Cô gái đứng giữa cổng tròn gắn chữ đèn trạm dừng chill, hai bên là luống hoa đỏ và cẩm tú cầu, trời hoàng hôn tím hồng phía sau",
-        badge: "",
+        _dateModified: "2027-01-01",
+        image: "assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+        imageAlt: "Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán",
+        badge: "Mới",
         featured: false,
-        excerpt: "<strong>Lẩu gà lá é Đà Lạt</strong> — đặc sản phải thử! Gà ta thả vườn Langbiang, nước lèo thơm lá é — ăn giữa trời lạnh Đà Lạt ngon tuyệt!",
-        body: `<h2>Lẩu gà lá é — Đặc sản vùng Langbiang</h2>
-                            <p><strong>Lẩu gà lá é</strong> là món đặc sản nổi tiếng nhất Đà Lạt. Gà ta thả vườn vùng Langbiang, thịt chắc ngọt. Nước lèo nấu từ xương gà, cho lá é (húng lũi) thơm đặc trưng. Ăn kèm rau rừng, bún hoặc mì. Giữa tiết trời lạnh Đà Lạt, một nồi lẩu nóng hổi — ấm bụng, ấm lòng!</p>
+        excerpt: "<strong>Lẩu gà lá é Đà Lạt</strong>: lá é là lá gì, một nồi giá bao nhiêu, mấy người ăn, nhúng lá lúc nào cho thơm, và nên ăn ở quán chuyên trung tâm hay vừa lẩu vừa nướng ở Trại Mát. Kèm những món khách hay gọi chung, lấy từ hóa đơn của quán.",
+        metaDescription: "Lẩu gà lá é Đà Lạt giá bao nhiêu một nồi, mấy người ăn, lá é là lá gì và ăn ở đâu: quán chuyên ở trung tâm hay vừa lẩu vừa nướng ngắm tàu ở Trại Mát.",
+        body: `<p><strong>Trả lời nhanh:</strong> Lẩu gà lá é là nồi gà nấu với măng, nấm, sả và lá é, một loại húng lá có lông, mùi thơm the gần giống sả. Món này gốc Phú Yên, lên Đà Lạt được nấu thanh và ít cay hơn. Ở Đà Lạt, một nồi thường từ 200.000đ đến 400.000đ tùy số người ăn. Muốn ăn đúng kiểu quán chuyên thì tìm quán ở trung tâm; muốn vừa ăn lẩu vừa nướng than và ngắm tàu chạy qua thì ra Trạm Dừng Chill ở Trại Mát, nồi Lẩu Gà Lá É giá 310.000đ đã gồm VAT. Trạm Dừng Chill là quán của chúng tôi, nên bài này nói rõ cả lúc bạn nên chọn chỗ khác.</p>
 
-                            <h3>1. Trạm Dừng Chill — Lẩu gà + nướng BBQ</h3>
-                            <p><a href="/">Trạm Dừng Chill</a> có menu <strong>lẩu gà lá é + nướng BBQ</strong> — vừa nhúng lẩu vừa nướng thịt, ấm bụng giữa trời Đà Lạt lạnh. Nồi lẩu gà ta ngọt nước, lá é thơm phức. Ăn kèm rau tươi Đà Lạt giòn ngọt.</p>
-<img src="assets/images/blog/quan-nuong-da-lat-dong-khach-ve-dem.webp" alt="Khu bàn gỗ đông khách buổi tối dưới chữ đèn trạm dừng chill trên vách gỗ, khách giơ điện thoại chụp toa tàu sáng đèn ngay sát lan can" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
+<h2>Lá é là lá gì, khác húng quế chỗ nào?</h2>
 
+<p>Lá é là lá của cây é trắng, một loại húng cùng họ với húng quế nhưng là cây khác. Vò nhẹ một lá, bạn sẽ ngửi thấy mùi gần giống sả; cắn vào thấy the và hơi cay. Có nơi gọi là húng lông hoặc trà tiên.</p>
 
+<table>
+<thead><tr><th scope="col">So sánh</th><th scope="col">Lá é</th><th scope="col">Húng quế</th></tr></thead>
+<tbody>
+<tr><td>Thân cây</td><td>Xanh nhạt, có lông</td><td>Tím, trơn</td></tr>
+<tr><td>Mùi khi vò lá</td><td>Gần giống sả, the</td><td>Mùi húng quế quen thuộc, không giống sả</td></tr>
+<tr><td>Hay dùng để</td><td>Nhúng lẩu gà, giã muối chấm</td><td>Ăn sống kèm phở, bún</td></tr>
+</tbody>
+</table>
 
+<p>Hạt của cây này chính là hạt é, ngâm nước thì nở, hay thả vào đồ uống. Phần tả cây lấy theo trang dược liệu của Trung Tâm Thuốc và Hello Bacsi. Lá é cũng không phải húng lũi, dù hai tên này hay bị gọi lẫn.</p>
 
+<h2>Lẩu gà lá é gốc ở đâu, sao thành món Đà Lạt?</h2>
 
+<p>Theo <a href="https://vnexpress.net/lau-ga-la-e-4545655.html" target="_blank" rel="noopener">VnExpress</a>, món này gốc ở Phú Yên rồi mới lan lên Đà Lạt. Phú Yên nay thuộc tỉnh Đắk Lắk. Gọi là đặc sản Đà Lạt thì chưa đúng gốc; nói Đà Lạt có kiểu nấu riêng thì đúng hơn.</p>
 
-                                                        <p>👉 <a href="/#booking">Đặt bàn ăn lẩu + nướng</a></p>
-<img src="assets/images/blog/ban-tiec-trang-tri-hoang-hon-da-lat.webp" alt="Cô gái áo đỏ ngồi bàn ăn ngoài trời lúc hoàng hôn, trên bàn có nồi lẩu, bảng chữ viết tay và bình hoa vàng, phía sau là thung lũng nhà lồng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
+<p>Khác nhau ở nồi nước. Cẩm nang du lịch của Vietnam Airlines tả bản Đà Lạt thanh hơn, ít cay hơn và nhiều nấm hơn. Ai từng ăn ở Phú Yên mà thấy nồi Đà Lạt nhẹ vị thì không phải quán nấu thiếu, mà do kiểu nấu.</p>
 
+<h2>Một nồi lẩu gà lá é có gì, ăn sao cho đúng điệu?</h2>
 
+<p>Một nồi thường có gà, măng, nấm, sả, rổ lá é để riêng, bún hoặc mì, và chén muối giã với lá é, ớt xiêm xanh để chấm. Mẹo nằm ở lá: nhúng từng ít một lúc đang ăn, đừng đổ cả rổ vào nồi.</p>
 
+<ol>
+  <li><strong>Cho gà, măng và nấm vào trước</strong>, đợi nước sôi lại và thịt chín hẳn.</li>
+  <li><strong>Vò nhẹ một nắm lá é</strong> cho dậy mùi rồi thả vào nồi, lá vừa tái thì vớt ra ăn liền với thịt gà. Nấu lâu, lá ngả màu và mất mùi.</li>
+  <li><strong>Chấm muối lá é ớt xiêm xanh</strong>, cuối bữa thả bún hoặc mì vào phần nước còn lại.</li>
+</ol>
 
+<p>Ở Trạm Dừng Chill, nồi lẩu bưng ra cùng khay gà, nấm, rổ lá é và chén muối chấm, bếp nhỏ đặt ngay trên bàn để bạn tự nhúng.</p>
 
+<figure class="anh-doc"><img src="assets/images/blog/lau-ga-nong-ban-nuong-da-lat-800w.webp" srcset="assets/images/blog/lau-ga-nong-ban-nuong-da-lat-400w.webp 400w, assets/images/blog/lau-ga-nong-ban-nuong-da-lat-800w.webp 800w" sizes="(max-width:500px) calc(100vw - 48px), 420px" alt="Nồi lẩu gà nóng với ớt xanh và rau thơm đặt trên bếp, một chiếc vá múc miếng gà lên" loading="lazy"><figcaption>Lẩu gà nấu tại bàn ở Trạm Dừng Chill: gà chín rồi mới nhúng lá.</figcaption></figure>
 
+<h2>Lẩu gà lá é Đà Lạt bao nhiêu tiền một nồi, mấy người ăn?</h2>
 
-                                                        <h3>2. Lẩu Gà Langbiang</h3>
-                            <p>Quán chuyên lẩu gà trên đường đi Langbiang, gà nuôi tại chỗ nên cực tươi. Nồi lẩu lớn, đủ cho 4-6 người. Giá 250-400K/nồi.</p>
+<p>Ở Đà Lạt, một nồi thường từ 200.000đ đến 400.000đ tùy số người, theo cẩm nang của Vietnam Airlines. Trạm Dừng Chill bán một cỡ nồi, giá 310.000đ đã gồm VAT; bàn gọi một nồi ở quán thường có khoảng 4 người và gọi thêm vài món nướng.</p>
 
+<table>
+<thead><tr><th scope="col">Bàn mấy người</th><th scope="col">Gợi ý gọi món ở Trạm Dừng Chill</th><th scope="col">Tổng</th><th scope="col">Chia đầu người</th></tr></thead>
+<tbody>
+<tr><td>2 người</td><td>Lẩu Gà Lá É, Ba Chỉ Heo Nướng Ngũ Vị</td><td>445.000đ</td><td>khoảng 223.000đ</td></tr>
+<tr><td>4 người</td><td>Lẩu Gà Lá É, Bò Kobe Nướng Tảng Phô Mai Trứng Muối, Ba Chỉ Bò Cuộn Nấm Kim Châm, Salad Trộn Dầu Giấm</td><td>765.000đ</td><td>khoảng 191.000đ</td></tr>
+<tr><td>6 người</td><td>Lẩu Gà Lá É, Bò Kobe Nướng Tảng Phô Mai Trứng Muối, Ba Chỉ Bò Cuộn Nấm Kim Châm, Ba Chỉ Heo Nướng Ngũ Vị, Vếu Heo Ướp Chao, Cơm Chiên Hải Sản</td><td>1.075.000đ</td><td>khoảng 179.000đ</td></tr>
+</tbody>
+</table>
 
+<p>Bảng tính theo giá <a href="../menu.html">thực đơn</a> từ 01/01/2027, đã gồm VAT, chưa tính nước uống. Muốn tính cho bàn đông hơn thì xem bài <a href="an-nuong-da-lat-bao-nhieu-tien.html">ăn nướng Đà Lạt bao nhiêu tiền</a>.</p>
 
+<h2>Ăn lẩu gà lá é ở đâu: quán chuyên ở trung tâm hay Trại Mát?</h2>
 
+<p>Ăn buổi trưa, hoặc chỉ thèm đúng một nồi lẩu gần chỗ nghỉ, thì chọn quán chuyên ở trung tâm. Muốn bữa tối có thêm đồ nướng than và cảnh để ngắm thì ra Trại Mát.</p>
 
+<table>
+<thead><tr><th scope="col">Bạn cần</th><th scope="col">Nên chọn</th><th scope="col">Vì sao</th></tr></thead>
+<tbody>
+<tr><td>Ăn trưa</td><td>Quán chuyên ở trung tâm</td><td>Trạm Dừng Chill mở từ 15:00, nhiều quán chuyên mở từ sáng</td></tr>
+<tr><td>Chỉ ăn lẩu, không nướng</td><td>Quán chuyên ở trung tâm</td><td>Nồi chia theo số người ăn</td></tr>
+<tr><td>Ngại chạy xe buổi tối</td><td>Quán chuyên gần chỗ nghỉ</td><td>Trại Mát cách trung tâm khoảng 7 km</td></tr>
+<tr><td>Vừa ăn lẩu vừa nướng than</td><td>Trạm Dừng Chill ở Trại Mát</td><td>Bếp than và nồi lẩu chung một bàn</td></tr>
+<tr><td>Muốn có cảnh để ngắm</td><td>Trạm Dừng Chill ở Trại Mát</td><td>Tàu chạy qua quán trong khung 16:30 – 21:25, nhà lồng lên đèn từ khoảng 18:30</td></tr>
+</tbody>
+</table>
 
+<p>Cũng theo cẩm nang của Vietnam Airlines, các quán chuyên lẩu gà lá é nằm nhiều ở những đường như Hai Bà Trưng, Chu Văn An, Hùng Vương, Phan Chu Trinh và Bùi Thị Xuân, phần lớn mở từ 7:00–10:00 tới 21:00–23:00. Đi vào giờ trưa hay khuya thì gọi hỏi trước một câu.</p>
 
+<figure class="anh-ngang"><img src="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp" srcset="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan-400w.webp 400w, assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan-800w.webp 800w, assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng" loading="lazy"><figcaption>Tàu Đà Lạt – Trại Mát trên đường ray dưới lan can Trạm Dừng Chill.</figcaption></figure>
 
-                                                        <h2>3-4. Quán Gà Đồi và Lẩu Gà Bà Năm</h2>
-                            <p>Hai quán lẩu gà bình dân, đông khách địa phương. Gà tươi, nước lèo đậm đà, giá rẻ. 200-350K/nồi, phù hợp cho gia đình.</p>
+<h2>Khách ở Trạm Dừng Chill gọi lẩu gà lá é kèm món gì?</h2>
 
-                            <h3>5. Premium Chicken Hot Pot</h3>
-                            <p>Quán cao cấp, lẩu gà organic, rau thủy canh. Phong cách hiện đại, phù hợp cho dịp đặc biệt. Giá từ 400K/nồi.</p>
+<p>Gần như bàn nào cũng gọi thêm đồ nướng: trong tháng 11 và tháng 12/2026, khoảng 90% hóa đơn có Lẩu Gà Lá É ở quán chúng tôi có kèm ít nhất một món nướng. Món đi kèm nhiều là Bò Kobe Nướng Tảng Phô Mai Trứng Muối.</p>
 
-                            <h2>Kết luận</h2>
-                            <p><strong>Lẩu gà lá é</strong> — đặc sản phải thử ở Đà Lạt! Lẩu + nướng tại <a href="/">Trạm Dừng Chill</a> là sự kết hợp hoàn hảo. <a href="/#booking">Đặt bàn ngay</a>!</p>`
+<table>
+<thead><tr><th scope="col">Món gọi kèm</th><th scope="col">Hóa đơn có Lẩu Gà Lá É</th><th scope="col">Giá từ 01/01/2027</th></tr></thead>
+<tbody>
+<tr><td>Bò Kobe Nướng Tảng Phô Mai Trứng Muối</td><td>39,5%</td><td>219.000đ</td></tr>
+<tr><td>Ba Chỉ Bò Cuộn Nấm Kim Châm</td><td>36,4%</td><td>139.000đ</td></tr>
+<tr><td>Ba Chỉ Heo Nướng Ngũ Vị</td><td>29,7%</td><td>135.000đ</td></tr>
+<tr><td>Salad Trộn Dầu Giấm</td><td>29,6%</td><td>97.000đ</td></tr>
+<tr><td>Vếu Heo Ướp Chao</td><td>27,8%</td><td>147.000đ</td></tr>
+<tr><td>Cơm Chiên Hải Sản</td><td>22,5%</td><td>125.000đ</td></tr>
+</tbody>
+</table>
+
+<p>Nói thật một điều: ở quán chúng tôi, Lẩu Cá Tầm (340.000đ) được gọi nhiều hơn. Trong các bàn có ăn lẩu, khoảng 47% gọi cá tầm, 29% gọi hải sản và 26% gọi gà lá é; có bàn gọi hai loại nên cộng lại hơn 100%. Thích vị lá thơm và nước thanh thì chọn gà, thích cá thì chọn cá tầm. Số liệu lấy từ hóa đơn đã thanh toán của quán, từ 01/11/2026 đến 31/12/2026. Thêm gợi ý ghép món có ở bài <a href="lau-nuong-da-lat-mua-lanh.html">lẩu nướng Đà Lạt mùa lạnh</a>.</p>
+
+<h2>Đi giờ nào, đặt bàn sao?</h2>
+
+<p>Tới trước 17:30 hoặc từ 19:30 là dễ có bàn; khung 17:30–19:00 ở Trạm Dừng Chill thường kín và không nhận đặt bàn mới. Trời lạnh, ăn lẩu sau 19:30 còn được ngắm nhà lồng sáng đèn dưới thung lũng.</p>
+
+<ul>
+  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Từ chợ Đà Lạt ra khoảng 7 km, chạy xe khoảng 20 phút; xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
+  <li><strong>Giờ mở cửa:</strong> 15:00–23:00.</li>
+  <li><strong>Mức chi:</strong> phổ biến 150.000–400.000đ một người, đã gồm VAT.</li>
+  <li><strong>Đỗ xe:</strong> bãi đỗ xe miễn phí cho xe máy và ô tô con; giờ cao điểm có thể phải đỗ xa hơn khoảng 100–200 m.</li>
+  <li><strong>Đặt bàn:</strong> <a href="/#booking">đặt trên website</a>, nhắn <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a> hoặc gọi <a href="tel:0989765070">0989.765.070</a>; bàn ăn bình thường không cần cọc.</li>
+</ul>
+
+<p>Chưa chắc tối nay muốn ăn lẩu hay nướng thì xem bài <a href="toi-nay-an-gi-da-lat.html">tối nay ăn gì ở Đà Lạt</a>. Còn nếu đã thèm nồi lẩu gà, nhớ một điều thôi: gà chín rồi hãy nhúng lá.</p>`,
+        _faq: [
+            { q: "Lá é là lá gì?", a: "Lá é là lá của cây é trắng, một loại húng lá có lông, vò ra có mùi gần giống sả, ăn thấy the và hơi cay. Cây này cùng họ với húng quế nhưng là cây khác, và hạt của nó chính là hạt é." },
+            { q: "Lẩu gà lá é Đà Lạt giá bao nhiêu một nồi?", a: "Thường từ 200.000đ đến 400.000đ một nồi tùy số người, theo cẩm nang của Vietnam Airlines. Ở Trạm Dừng Chill, một nồi Lẩu Gà Lá É là 310.000đ, đã gồm VAT." },
+            { q: "Một nồi lẩu gà lá é mấy người ăn?", a: "Ở Trạm Dừng Chill, bàn gọi một nồi thường có khoảng 4 người và gọi thêm vài món nướng. Đi hai người thì một nồi kèm một món nướng là đủ no." },
+            { q: "Lẩu gà lá é có cay không?", a: "Nồi nấu ở Đà Lạt thường ít cay hơn kiểu gốc Phú Yên. Phần cay nằm nhiều ở chén muối lá é giã ớt xiêm xanh để chấm; đi với trẻ nhỏ thì dặn quán bớt ớt trong nồi." },
+            { q: "Lẩu gà lá é là đặc sản Đà Lạt hay Phú Yên?", a: "Gốc là món Phú Yên, sau lan lên Đà Lạt và được nấu thanh hơn, ít cay hơn, nhiều nấm hơn. Vì vậy hai nơi cùng tên món mà vị nồi nước khác nhau." },
+            { q: "Buổi trưa có ăn lẩu gà lá é ở Trạm Dừng Chill được không?", a: "Chưa được, vì quán mở cửa 15:00–23:00. Ăn trưa thì chọn một quán chuyên ở trung tâm, còn muốn ăn lẩu kèm đồ nướng và ngắm cảnh thì để bữa chiều tối." }
+        ]
     },
     {
         id: "du-lich-da-lat-thang-12",
@@ -4253,7 +4327,7 @@ const BLOG_ARTICLES = [
 
 
                                                         <h2>Ngày 2 — Sáng: Thiên nhiên Đà Lạt</h2>
-                            <p><strong>7:30 - Phở gà Đà Lạt</strong> (40K). <strong>9:00 - Thung lũng Tình Yêu</strong> hoặc <strong>Đồi chè Cầu Đất</strong> — check-in cả sáng. <strong>11:30 - Lẩu gà lá é</strong> (180K/nồi cho 2 người) — đặc sản vùng cao.</p>
+                            <p><strong>7:30 - Phở gà Đà Lạt</strong> (40K). <strong>9:00 - Thung lũng Tình Yêu</strong> hoặc <strong>Đồi chè Cầu Đất</strong> — check-in cả sáng. <strong>11:30 - <a href="lau-ga-la-e-da-lat.html">Lẩu gà lá é</a></strong> (thường từ 200K/nồi, tùy số người).</p>
 
 
 
@@ -6336,8 +6410,8 @@ const BLOG_ARTICLES = [
         body: `<h2>1. Nướng BBQ ngoài trời ngắm hoàng hôn</h2>
                             <p>Trải nghiệm mọi du khách nên thử: ngồi ngoài trời se lạnh, tự tay nướng thịt bò, hải sản trên than hoa, vừa ăn vừa ngắm hoàng hôn buông xuống thung lũng. Đây là trải nghiệm "signature" của Đà Lạt mà không thành phố nào có được.</p>
 
-                            <h3>2. Lẩu gà lá é — Đặc sản chỉ Đà Lạt mới ngon</h3>
-                            <p>Gà ta thả vườn nấu cùng lá é (húng quế Đà Lạt), nước lẩu trong ngọt thanh, thơm mùi lá é đặc trưng. Ăn kèm bún, rau sống Đà Lạt giòn ngọt. Đây là món "phải ăn" khi đến phố núi — đặc biệt ngon trong tiết trời se lạnh.</p>
+                            <h3>2. Lẩu gà lá é kiểu Đà Lạt</h3>
+                            <p>Món gốc Phú Yên, lên Đà Lạt được nấu thanh hơn và nhiều nấm. Lá é là một loại húng lá có lông, mùi thơm gần giống sả. Gà chín rồi mới nhúng lá, ăn nóng với bún lúc trời se lạnh. Xem thêm <a href="lau-ga-la-e-da-lat.html">lẩu gà lá é: giá và cách ăn</a>.</p>
 
                             <h3>3. Bánh tráng nướng chợ đêm — "Pizza Đà Lạt"</h3>
                             <p>Bánh tráng nướng giòn rụm, phết trứng cút, pate, mỡ hành, phô mai — chỉ 15-20K/chiếc. Ăn nóng giữa đêm lạnh Đà Lạt, đi dạo chợ đêm — trải nghiệm ẩm thực đường phố không thể thiếu.</p>
@@ -6997,11 +7071,11 @@ const BLOG_ARTICLES = [
   <li><strong>21:25:</strong> hết khung tàu chạy qua. Quán vẫn mở tới 23:00.</li>
 </ul>
 
-<p>Theo <a href="https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html" target="_blank" rel="noopener">VnExpress</a>, vé tàu đêm Đà Lạt – Trại Mát bán từ 14/4/2024, lúc đó giá 72.000–100.000đ một lượt, quãng đường gần 7 km. Có hai cách để gặp đoàn tàu này: mua vé ở ga Đà Lạt để ngồi trên tàu, hoặc ngồi ở bàn ăn chờ tàu chạy qua. Giá vé và giờ tàu có thể đã đổi, nên muốn đi tàu thì hỏi ga trước. Còn muốn ngắm tàu từ bàn ăn thì ngồi thong thả trong khung giờ trên, đừng canh sát một phút nào. Ở quán chúng tôi, dãy lan can ngoài trời kê sát đường ray là chỗ thấy tàu gần hơn cả; xem thêm ở trang <a href="../dip/san-tau-da-lat.html">săn tàu Đà Lạt</a>.</p>
+<p>Theo <a href="https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html" target="_blank" rel="noopener">VnExpress</a>, tàu đêm Đà Lạt – Trại Mát bán vé từ 14/4/2024, quãng đường gần 7 km. Theo bảng giá dán ở ga Đà Lạt áp dụng từ 19/8/2026 (ảnh chụp trên Lâm Đồng Tours), vé tàu đêm một chiều là 124.000đ ghế cứng, 136.000đ ghế mềm, 154.000đ toa VIP; mua khứ hồi là 189.000đ, 207.000đ và 232.000đ. Ngày lễ giá có thể cao hơn. Có hai cách để gặp đoàn tàu này: mua vé ở ga Đà Lạt để ngồi trên tàu, hoặc ngồi ở bàn ăn chờ tàu chạy qua. Giờ tàu có thể đổi, nên muốn đi tàu thì hỏi ga trước. Còn muốn ngắm tàu từ bàn ăn thì ngồi thong thả trong khung giờ trên, đừng canh sát một phút nào. Ở quán chúng tôi, dãy lan can ngoài trời kê sát đường ray là chỗ thấy tàu gần hơn cả; xem thêm ở trang <a href="../dip/san-tau-da-lat.html">săn tàu Đà Lạt</a>.</p>
 
 <h2>Trời mưa hoặc lạnh thì tối nay ăn gì?</h2>
 
-<p>Trời mưa lạnh hợp với món có lửa ngay trên bàn: lẩu gà lá é, lẩu cá tầm hoặc nướng than, vì đồ ăn còn nóng tới miếng cuối. Ở Trạm Dừng Chill, một nồi Lẩu Gà Lá É là 310K, Lẩu Hải Sản 330K, Lẩu Cá Tầm 340K; khu mái che rộng vẫn nhìn ra thung lũng, và lạnh thì bạn nhờ nhân viên mang mền, lò than sưởi tới bàn, không tính tiền.</p>
+<p>Trời mưa lạnh hợp với món có lửa ngay trên bàn: lẩu gà lá é, lẩu cá tầm hoặc nướng than, vì đồ ăn còn nóng tới miếng cuối. Ở Trạm Dừng Chill, một nồi <a href="lau-ga-la-e-da-lat.html">Lẩu Gà Lá É</a> là 310K, Lẩu Hải Sản 330K, Lẩu Cá Tầm 340K; khu mái che rộng vẫn nhìn ra thung lũng, và lạnh thì bạn nhờ nhân viên mang mền, lò than sưởi tới bàn, không tính tiền.</p>
 
 <figure class="anh-ngang"><img src="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp" srcset="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-400w.webp 400w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-800w.webp 800w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Dãy bàn gỗ dưới mái che vàng ở Trạm Dừng Chill vào buổi chiều, nhìn ra thung lũng nhà lồng trắng Đà Lạt" loading="lazy"><figcaption>Khu mái che ở Trạm Dừng Chill: mưa vẫn ngồi nướng được mà không mất cảnh thung lũng.</figcaption></figure>
 
