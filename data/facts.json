@@ -7,12 +7,12 @@
     "LUU Y: soMon KHONG khai o day - luoi tu dem tu data/menu-data.js."
   ],
 
-  "capNhatLanCuoi": "2026-10-24",
-  "_nguonSoDanhGia": "Google Maps - doc truc tiep tren trang dia diem (18/10/2026: 4,8 sao - 7.344 bai danh gia, tong 5 muc sao 6.702+223+121+78+220; 04/09 la 7.060; 24/08 tung thay 7.123 - Google co tia bot review, lay so doc truc tiep ngay cap nhat)",
+  "capNhatLanCuoi": "2027-01-02",
+  "_nguonSoDanhGia": "Google Maps - doc truc tiep tren trang dia diem (02/01/2027: 4,8 sao - 7.579 bai danh gia; 18/10/2026: 7.344, tong 5 muc sao 6.702+223+121+78+220; 04/09 la 7.060; 24/08 tung thay 7.123 - Google co tia bot review, lay so doc truc tiep ngay cap nhat)",
 
-  "soDanhGiaGoogle": 7344,
+  "soDanhGiaGoogle": 7579,
   "diemDanhGiaGoogle": "4.8",
-  "ngayDocSoDanhGia": "2026-10-18",
+  "ngayDocSoDanhGia": "2027-01-02",
 
   "_veGiaNguoi": [
     "Muc chi/nguoi = tong bill / so khach cua tung ban (bookings.bill_total / so_khach, ban co bill, tu 05/08/2026 khi chuyen han iPOS -> app).",

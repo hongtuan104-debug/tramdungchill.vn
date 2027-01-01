@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog English — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "da-lat-co-gi-choi",
+  "title": "Things to Do in Da Lat: 16 Places from Early Morning to Night, with Ticket Prices and Opening Hours",
+  "category": "Da Lat travel",
+  "date": "2027-01-02",
+  "image": "/assets/images/blog/khach-vay-tay-chao-tau-dem-da-lat.webp",
+  "imageAlt": "Guests at a BBQ table raise their hands to wave at the lit-up tourist train passing at nightfall, with glowing greenhouses in the distance in Trai Mat, Da Lat",
+  "badge": "New",
+  "featured": false,
+  "excerpt": "Looking for <strong>things to do in Da Lat</strong>? Here are 16 places grouped by direction, with ticket prices and opening hours: cloud hunting at Cau Dat, Datanla, the Crazy House, the tourist train to Trai Mat, and the greenhouses lighting up in the evening. There's also a ready-made plan if you only have one day.",
+  "tags": []
+ },
+ {
   "id": "toi-nay-an-gi-da-lat",
   "title": "What to Eat in Da Lat Tonight? Pick by Weather, Time &amp; Group",
   "category": "Da Lat food",
@@ -38,14 +50,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "quan-nuong-ngon-da-lat",
-  "title": "Good BBQ Restaurants in Da Lat: 7 Signs to Spot a Great Grill House Before You Order",
+  "title": "Good BBQ Restaurants in Da Lat: 17 Places by Area and 7 Signs of a Good One",
   "category": "Da Lat BBQ restaurants",
   "date": "2026-11-26",
   "image": "/assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
   "imageAlt": "Slices of raw pork belly fanned out on a round wooden board, pinkish-red meat streaked with white fat, beside a carved tomato flower, a piece of cucumber, a dish of sliced chili and a dish of green dipping sauce",
   "badge": "New",
   "featured": false,
-  "excerpt": "<strong>Good BBQ restaurants in Da Lat</strong>: how do you spot one? 7 signs that people who run a grill house look for: fresh meat, a balanced marinade, hot charcoal, dipping sauces, clear prices, Google reviews and seating that suits the cold, plus how Trạm Dừng Chill scores itself.",
+  "excerpt": "Where can you find <strong>good BBQ restaurants in Da Lat</strong>, and when are they open? Here's a directory of 17 places by area with opening hours, plus how to choose the area that suits your group and 7 signs BBQ restaurant owners look for to spot a good place before ordering.",
   "tags": []
  },
  {
@@ -129,7 +141,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "A grey Dalat Plateau Rail Road carriage on the tracks right below the restaurant's wooden railing, a railway crossing sign, greenhouses and a pink house behind",
   "badge": "",
   "featured": false,
-  "excerpt": "Looking for a Da Lat restaurant with a train view? Tram Dung Chill grills BBQ above the historic Da Lat–Trai Mat railway, rated 4.8/5 on Google Maps from 7,344 reviews.",
+  "excerpt": "Looking for a Da Lat restaurant with a train view? Tram Dung Chill grills BBQ above the historic Da Lat–Trai Mat railway, rated 4.8/5 on Google Maps from 7,579 reviews.",
   "tags": [],
   "url": "/blog/da-lat-restaurant-train-view-en.html"
  },
@@ -190,7 +202,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "A girl in a fluffy coat raising a glass beside a hotpot and a tray of seafood at Trạm Dừng Chill, under a blazing orange sunset over the greenhouse valley",
   "badge": "",
   "featured": false,
-  "excerpt": "Where to eat hotpot and BBQ in Da Lat's cold season? Trạm Dừng Chill — warm charcoal grills, steaming hotpots, views of the misty valley &amp; the train, rated 4.8/5 from 7,344 Google reviews.",
+  "excerpt": "Where to eat hotpot and BBQ in Da Lat's cold season? Trạm Dừng Chill — warm charcoal grills, steaming hotpots, views of the misty valley &amp; the train, rated 4.8/5 from 7,579 Google reviews.",
   "tags": []
  },
  {

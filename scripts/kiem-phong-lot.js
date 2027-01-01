@@ -261,7 +261,7 @@ const HERO = [
     // màn 320px → 320 − padding hero 32 − padding badge 24 − viền 2 − 5 sao ~58 − gap 8 = 196px.
     // Thiếu 2 dòng này, 13/09/2026 lọt một cú xô 0,013 mỗi lượt tải (chuỗi cũ tự ngắt:
     // Inter 2 dòng, phông lót 1 dòng). Số đánh giá đổi thì sửa luôn ở đây. Phần <strong> đậm 700.
-    ["trust dong 1", [["4.8/5", than700], [" · ", than], ["7.344", than700], [" đánh giá Google", than]], arial, want["Be Vietnam Pro Fallback"], null, 12, 196],
+    ["trust dong 1", [["4.8/5", than700], [" · ", than], ["7.579", than700], [" đánh giá Google", than]], arial, want["Be Vietnam Pro Fallback"], null, 12, 196],
     ["trust dong 2", [["13M+", than700], [" views viral", than]], arial, want["Be Vietnam Pro Fallback"], null, 12, 196]
 ];
 for (const [label, real, fb, sa, text, px, avail] of HERO) {

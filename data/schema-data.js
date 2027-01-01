@@ -35,7 +35,7 @@ const SCHEMA_DATA = {
         priceRange: '₫150.000 - ₫400.000',
         currenciesAccepted: 'VND',
         paymentAccepted: 'Cash, Bank Transfer',
-        rating: { value: '4.8', count: '7344', best: '5' },
+        rating: { value: '4.8', count: '7579', best: '5' },
         amenities: [
             { name: 'Sunset View', value: true },
             { name: 'Train View', value: true },
