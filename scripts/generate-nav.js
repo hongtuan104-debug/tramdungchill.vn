@@ -45,7 +45,9 @@ const targets = [
     // mỗi việc một trang để Google nhận JobPosting (28/12/2026, sổ tay #65)
     { file: "tuyen-dung/phuc-vu.html", page: "tuyen-dung", prefix: "../" },
     { file: "tuyen-dung/bep-chinh.html", page: "tuyen-dung", prefix: "../" },
-    { file: "tuyen-dung/phu-bep.html", page: "tuyen-dung", prefix: "../" }
+    { file: "tuyen-dung/phu-bep.html", page: "tuyen-dung", prefix: "../" },
+    // bài cho người tìm việc bao ăn ở (01/01/2027, sổ tay #65)
+    { file: "tuyen-dung/viec-lam-da-lat-bao-an-o.html", page: "tuyen-dung", prefix: "../" }
 ];
 
 // Trang tác giả (13/09/2026, tac-gia/<slug>.html): vỏ viết tay như duong-di, nav

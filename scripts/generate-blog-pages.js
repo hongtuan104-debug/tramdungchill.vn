@@ -1184,7 +1184,8 @@ try {
         { loc: "/tuyen-dung/", lastmod: TODAY, changefreq: "monthly", priority: "0.5" },
         { loc: "/tuyen-dung/phuc-vu.html", lastmod: TODAY, changefreq: "monthly", priority: "0.5" },
         { loc: "/tuyen-dung/bep-chinh.html", lastmod: TODAY, changefreq: "monthly", priority: "0.5" },
-        { loc: "/tuyen-dung/phu-bep.html", lastmod: TODAY, changefreq: "monthly", priority: "0.5" }
+        { loc: "/tuyen-dung/phu-bep.html", lastmod: TODAY, changefreq: "monthly", priority: "0.5" },
+        { loc: "/tuyen-dung/viec-lam-da-lat-bao-an-o.html", lastmod: TODAY, changefreq: "monthly", priority: "0.5" }
         // review-qr.html là noindex,nofollow (trang tiện ích QR) → KHÔNG đưa vào sitemap.
     ].concat(Object.keys(tacGia).sort().map(function (slug) {
         // Trang tác giả index được → phải có trong sitemap (R12 canh cả hai chiều)

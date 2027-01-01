@@ -180,7 +180,8 @@ const targets = [
     { file: "tuyen-dung/index.html", prefix: "../", mode: "i18n", baked: true },
     { file: "tuyen-dung/phuc-vu.html", prefix: "../", mode: "i18n", baked: true },
     { file: "tuyen-dung/bep-chinh.html", prefix: "../", mode: "i18n", baked: true },
-    { file: "tuyen-dung/phu-bep.html", prefix: "../", mode: "i18n", baked: true }
+    { file: "tuyen-dung/phu-bep.html", prefix: "../", mode: "i18n", baked: true },
+    { file: "tuyen-dung/viec-lam-da-lat-bao-an-o.html", prefix: "../", mode: "i18n", baked: true }
 ];
 
 for (const name of fs.readdirSync(path.join(ROOT, "dip"))) {
