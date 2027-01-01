@@ -209,7 +209,7 @@ const add = (name, ok, detail) => results.push({ name, ok, detail });
 // ── R7. FAQPage schema khớp 1:1 với text hiển thị (quy tắc cốt lõi) ──────
 {
     const FAQ_PAGES = [
-        "index.html", "menu.html", "duong-di/index.html", "tuyen-dung/index.html",
+        "index.html", "menu.html", "duong-di/index.html", "tuyen-dung/index.html", "tuyen-dung/viec-lam-da-lat-bao-an-o.html",
         "dip/san-tau-da-lat.html", "dip/sinh-nhat.html",
         "dip/team-building.html", "dip/cau-hon-hen-ho.html"
     ];
@@ -258,6 +258,7 @@ const add = (name, ok, detail) => results.push({ name, ok, detail });
         "tuyen-dung/phuc-vu.html": ["WebPage", "BreadcrumbList", "JobPosting"],
         "tuyen-dung/bep-chinh.html": ["WebPage", "BreadcrumbList", "JobPosting"],
         "tuyen-dung/phu-bep.html": ["WebPage", "BreadcrumbList", "JobPosting"],
+        "tuyen-dung/viec-lam-da-lat-bao-an-o.html": ["WebPage", "BreadcrumbList", "FAQPage"],   // bài viết, nhắc cả 3 việc nên không gắn JobPosting: R37
         "dip/san-tau-da-lat.html": ["WebPage", "BreadcrumbList", "FAQPage"],
         "dip/sinh-nhat.html": ["WebPage", "BreadcrumbList", "Service", "FAQPage"],
         "dip/team-building.html": ["WebPage", "BreadcrumbList", "FAQPage"],
@@ -3370,6 +3371,9 @@ const CAU_AEO = (() => {
 // Kèm: trong thân trang chỉ có số tuyển dụng, không lẫn số đặt bàn của quán.
 {
     const TRANG_VIEC = ["phuc-vu", "bep-chinh", "phu-bep"];
+    // Bài viết cho người tìm việc (01/01/2027): nhắc lương cả 3 việc ở đầu trang và trong bảng, đổi lương mà quên bài là báo đỏ.
+    const TRANG_BAI = ["viec-lam-da-lat-bao-an-o.html"];
+    const mucLuong = [];
     const doc = (p) => fs.readFileSync(path.join(ROOT, "tuyen-dung", p), "utf8");
     const thanCua = (s) => (s.match(/<main[\s\S]*<\/main>/) || [""])[0].replace(/<!--[\s\S]*?-->/g, " ");
     const chu = (x) => String(x).replace(/<\/?(?:span|strong|a|time)\b[^>]*>/g, "").replace(/<[^>]+>/g, " ")
@@ -3395,11 +3399,23 @@ const CAU_AEO = (() => {
         if (!loaiNoi.includes("Organization") || !loaiNoi.includes("Restaurant") || noi["@id"] !== "https://tramdungchill.vn/#restaurant") bad.push(p + ": hiringOrganization phải khai @type [\"Organization\", \"Restaurant\"] và @id #restaurant (đang " + JSON.stringify(noi["@type"]) + ")");
         if (!chu((the.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1]).startsWith(j.title)) bad.push(p + ": title \"" + j.title + "\" khác tên việc trên trang");
         const muc = trieu(v.minValue) + "–" + trieu(v.maxValue) + " triệu đồng/tháng";
+        mucLuong.push([ma, j.title, trieu(v.minValue) + "–" + trieu(v.maxValue) + " triệu"]);
         if (v.unitText !== "MONTH" || (j.baseSalary || {}).currency !== "VND" || !chu(the).includes(muc)) bad.push(p + ": lương \"" + muc + "\" không có trong thẻ việc");
         for (const k of ["datePosted", "validThrough"]) if ((k === "datePosted" || j[k]) && !than.includes('<time datetime="' + j[k] + '">')) bad.push(p + ": " + k + " " + j[k] + " không hiện trên trang");
         for (const cau of String(j.description).split(/<[^>]+>/).map(chu).filter(Boolean)) if (!chu(than).includes(cau)) bad.push(p + ": mô tả có \"" + cau.slice(0, 50) + "\" mà trang không có");
     }
-    for (const p of ["index.html"].concat(TRANG_VIEC.map((x) => x + ".html"))) {
+    for (const p of TRANG_BAI) {
+        const s = doc(p), than = thanCua(s);
+        if (viecTrong(s).length) bad.push(p + ": có JobPosting — bài nhắc cả 3 việc, Google chỉ cho gắn ở trang có đúng một việc");
+        if (!thanChung.includes('href="' + p + '"')) bad.push("index.html: không có link sang " + p);
+        const dau = chu((than.match(/<ul class="td-luong">[\s\S]*?<\/ul>/) || [""])[0]), bang = [...than.matchAll(/<tr>[\s\S]*?<\/tr>/g)].map((m) => m[0]);
+        for (const [ma, ten, muc] of mucLuong) {
+            if (!dau.includes(ten + " " + muc)) bad.push(p + ": dòng lương đầu trang của " + ten + " khác trang việc (" + muc + ")");
+            const dong = bang.find((r) => r.includes('href="' + ma + '.html"')) || "";
+            if (!chu(dong).includes(muc)) bad.push(p + ": bảng ba việc ghi lương " + ten + " khác trang việc (" + muc + ")");
+        }
+    }
+    for (const p of ["index.html"].concat(TRANG_VIEC.map((x) => x + ".html"), TRANG_BAI)) {
         for (const m of thanCua(doc(p)).matchAll(/href="(?:tel:|https:\/\/zalo\.me\/)([^"]+)"/g)) if (m[1] !== "0982713149") bad.push(p + ": thân trang có nút gọi / Zalo tới " + m[1] + " — chỉ dùng số tuyển dụng");
     }
     add("Trang tuyển dụng: mỗi việc một trang, JobPosting khớp chữ hiện trên trang, chỉ một số liên hệ", bad.length === 0,

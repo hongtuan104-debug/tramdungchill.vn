@@ -26,6 +26,7 @@ const PAGES = [
     { file: "menu.html", url: SITE + "/menu.html" },
     { file: "duong-di/index.html", url: SITE + "/duong-di/" },
     { file: "tuyen-dung/index.html", url: SITE + "/tuyen-dung/" },
+    { file: "tuyen-dung/viec-lam-da-lat-bao-an-o.html", url: SITE + "/tuyen-dung/viec-lam-da-lat-bao-an-o.html" },
     { file: "dip/san-tau-da-lat.html", url: SITE + "/dip/san-tau-da-lat.html" },
     { file: "dip/sinh-nhat.html", url: SITE + "/dip/sinh-nhat.html" },
     { file: "dip/team-building.html", url: SITE + "/dip/team-building.html" },
