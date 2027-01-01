@@ -106,7 +106,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "A couple at a wooden table set with hotpot, trays of meat, seafood and salad at Trạm Dừng Chill, with a round-windowed train carriage from the restaurant's check-in area behind them",
   "badge": "",
   "featured": false,
-  "excerpt": "Looking for great grilled food in Da Lat? Trạm Dừng Chill's signature dish is the Kobe Beef with Salted Egg Cheese (209,000 VND) — grill it while the vintage train rolls by. 4.8 stars on Google.",
+  "excerpt": "Looking for great grilled food in Da Lat? Trạm Dừng Chill's signature dish is the Kobe Beef with Salted Egg Cheese (219,000 VND) — grill it while the vintage train rolls by. 4.8 stars on Google.",
   "tags": []
  },
  {
