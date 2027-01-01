@@ -73,6 +73,18 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "lau-ga-la-e-da-lat",
+  "title": "Da Lat Chicken Hotpot with É Leaves: What É Leaves Are, What It Costs &amp; Where to Eat It",
+  "category": "Da Lat food",
+  "date": "2026-09-03",
+  "image": "/assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+  "imageAlt": "A couple at a wooden table set with hotpot, trays of meat, seafood and salad at Trạm Dừng Chill, with a round-windowed train carriage from the restaurant's check-in area behind them",
+  "badge": "New",
+  "featured": false,
+  "excerpt": "<strong>Da Lat chicken hotpot with é leaves</strong>: what é leaves are, what a pot costs, how many people it feeds, when to dip the leaves so they stay fragrant, and whether to eat at a specialist restaurant in the center or have hotpot and BBQ together in Trai Mat. Plus the dishes guests often order with it, taken from our own bills.",
+  "tags": []
+ },
+ {
   "id": "an-vat-da-lat-buoi-toi",
   "title": "Da Lat Evening Street Food — 15 Night Market Bites to Try and How to Make a Night of It",
   "category": "Da Lat food",

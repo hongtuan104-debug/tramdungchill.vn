@@ -219,6 +219,13 @@ CLS 0,00; trang Thực đơn điện thoại INP 309ms ❌; máy tính đạt. C
   trong đợt core update 01/2027. Nhắm câu hỏi rộng "tối nay ăn gì ở Đà Lạt" mà ChatGPT không nhắc tới quán (đo 01/01). Thêm 1 link ở Cẩm nang,
   khai `data/dln-map.js` nên thẻ "Gợi ý cho bạn" của một số bài được máy cân lại. Cùng ngày: bài `lich-trinh-da-lat-3-ngay-2-dem` đổi bữa tối
   ở quán từ ngày 1 sang ngày 2 (đi cùng hướng Cầu Đất – chùa Linh Phước), thêm mục cho cặp đôi; title, H1, URL giữ nguyên. Loại 2 URL này khỏi phép so.
+- 01/01/2027 (chiều): **hiện lại 1 bài đang noindex** — `blog/lau-ga-la-e-da-lat.html`, viết lại gần như mới (+ 6 bản dịch). Đây là ngoại lệ
+  có chủ ý của quy tắc "không đổi trạng thái 123 bài noindex": sếp bảo nghiên cứu từ khoá để viết tiếp các bài GEO, và "lẩu gà lá é đà lạt" có người
+  tìm đều mà web không có trang nào index trả lời. Bài cũ canonical sang `mon-nuong-ngon-nhat-da-lat` vì mỏng và nói sai gốc món; bài mới có gốc món,
+  cách ăn, giá, chỗ ăn và số liệu hóa đơn của quán. Thêm 1 link ở Cẩm nang, thêm vào `data/dln-map.js`.
+  Cùng đợt: `quan-nuong-da-lat-view-nha-long` thêm mục "Thung lũng đèn Đà Lạt ở đâu" + 1 câu hỏi; `toi-nay-an-gi-da-lat` đổi giá vé tàu đêm theo bảng
+  giá ở ga từ 19/8/2026; `lau-nuong-da-lat-mua-lanh`, `lich-trinh-da-lat-3-ngay-2-dem` sửa 1 câu + link; 4 bài noindex bỏ câu "đặc sản Langbiang / Đà Lạt"
+  nói sai gốc món. Title, H1, URL các bài này giữ nguyên. Loại `lau-ga-la-e-da-lat` và `quan-nuong-da-lat-view-nha-long` khỏi phép so.
 
 **Đọc thế nào** (theo tài liệu core update của Google):
 1. Tách **tên quán** ("trạm dừng chill", "tram dung chill") khỏi **không tên quán**. Truy vấn tên quán gần như luôn

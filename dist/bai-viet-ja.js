@@ -73,6 +73,18 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "lau-ga-la-e-da-lat",
+  "title": "ダラットの鶏肉とエーの葉の鍋：エーの葉とは？値段は？どこで食べる？",
+  "category": "ダラットグルメ",
+  "date": "2026-09-03",
+  "image": "/assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp",
+  "imageAlt": "Trạm Dừng Chillで、鍋、肉の盛り合わせ、シーフード、サラダが並ぶ木のテーブルに座るカップル。後ろには店内フォトスポットにある丸窓の客車",
+  "badge": "新着",
+  "featured": false,
+  "excerpt": "<strong>ダラットの鶏肉とエーの葉の鍋</strong>について、エーの葉とはどんな葉か、一鍋の値段と何人分か、香りを引き立てる葉の入れどき、そして中心部の専門店か、鍋も焼き物も楽しめるチャイマットか、店の選び方までまとめました。一緒によく注文される料理も、当店の伝票をもとに紹介します。",
+  "tags": []
+ },
+ {
   "id": "an-vat-da-lat-buoi-toi",
   "title": "ダラットの夜の食べ歩き — ナイトマーケットで試したい15品と、夜を満喫する回り方",
   "category": "ダラットグルメ",
