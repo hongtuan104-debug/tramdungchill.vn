@@ -45,7 +45,7 @@ const ANH = [
     // Ảnh cắt cũ (hero-sunset, gallery-N, view-*, mon-nuong-*…) vẫn để trên đĩa, không trang nào gọi nữa.
     { goc: "assets/images/cap-doi-bien-cau-hon-da-lat.jpg", khung: "og", tam: { og: [0.5, 0] } },          // dip/cau-hon-hen-ho — giữ dòng chữ vàng trên vách
     { goc: "assets/images/quan-nuong-da-lat-dong-khach-ve-dem.jpg", khung: "bai", tam: { og: [0.5, 0] } }, // dip/team-building + bài quan-an-gia-dinh-da-lat — máy tự cắt mất chữ đèn
-    { goc: "assets/images/tau-lua-da-lat-duoi-lan-can-quan.jpg", khung: "bai" },                         // dip/san-tau-da-lat + nuong-bbq-ngam-xe-lua (+ bản EN)
+    { goc: "assets/images/tau-lua-da-lat-duoi-lan-can-quan.jpg", khung: "bai" },                         // dip/san-tau-da-lat + nuong-bbq-ngam-xe-lua (+ bản EN) + da-lat-cung-bo-me-lon-tuoi
     { goc: "assets/images/ban-tiec-trang-tri-hoang-hon-da-lat.jpg", khung: "bai", tam: { og: [0.5, 0] } }, // dip/sinh-nhat + setup-sinh-nhat-mien-phi-da-lat — giữ trời hoàng hôn
     { goc: "assets/images/blog/hoang-hon-nha-long-da-lat.webp", khung: "bai" },                          // cam-trai-da-lat + og 5 trang tĩnh (index · menu · blog · đường đi · tác giả)
     { goc: "assets/images/blog/nhom-ban-an-nuong-da-lat-buoi-toi.webp", khung: "bai" },                  // team-building-da-lat
@@ -59,6 +59,7 @@ const ANH = [
     { goc: "assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp", khung: "bai", tam: { "1x1": [0.53, 0.5] } }, // mon-nuong-ngon-nhat-da-lat — vuông: giữ cả hai người
     { goc: "assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp", khung: "bai" },                     // da-lat-ve-dem-di-dau
     { goc: "assets/images/blog/cong-tron-hoang-hon-da-lat.webp", khung: "bai" },                         // an-vat-da-lat-buoi-toi
+    { goc: "assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp", khung: "bai" },               // san-may-doi-che-cau-dat (01/01/2027)
     // Bản BLOG (ngang 1200x800), KHÔNG phải bản gốc cùng tên ở assets/images/ — bản đó là poster hero dọc 1200x1802
     { goc: "assets/images/blog/co-gai-ngam-hoang-hon-nha-long-da-lat.webp", khung: "bai", tam: { "1x1": [0.47, 0.5] } }, // an-nuong-da-lat-bao-nhieu-tien — vuông: giữ người + bảng chữ
     { goc: "assets/images/blog/tau-giang-sinh-tram-dung-chill-da-lat.jpg", khung: "bai", tam: { og: [0.5, 0.5], "16x9": [0.5, 0.5], "4x3": [0.5, 0.5], "1x1": [0.45, 0.5] } }, // Noel 2026 — ảnh bìa ngang 1800×1200 từ bộ Canon chụp 12/11/2026 (16/11 thay ảnh dọc toan-canh): đầu tàu + mẫu + biển "Đà Lạt 0 km"

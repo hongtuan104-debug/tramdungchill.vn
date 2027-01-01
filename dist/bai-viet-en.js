@@ -13,6 +13,30 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "san-may-doi-che-cau-dat",
+  "title": "Cloud Hunting at the Cau Dat Tea Hills: When to Go and Where to Eat on the Way Back",
+  "category": "Da Lat travel",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+  "imageAlt": "A row of wooden tables under a yellow roof at Trạm Dừng Chill in the afternoon, looking out over Da Lat's valley of white greenhouses",
+  "badge": "New",
+  "featured": false,
+  "excerpt": "<strong>Cloud hunting at the Cau Dat tea hills</strong>: what time to go, which months give you a better chance of clouds, what it costs, how far it is, and where to stop for breakfast and dinner on the way back. Includes a one-day plan for both early risers and afternoon visitors.",
+  "tags": []
+ },
+ {
+  "id": "da-lat-cung-bo-me-lon-tuoi",
+  "title": "Da Lat with Elderly Parents: Places That Are Easy on the Legs, and Where to Eat",
+  "category": "Da Lat travel",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+  "imageAlt": "A grey Dalat Plateau Rail Road carriage on the track right below the restaurant's wooden railing, with a railway crossing sign, and greenhouses and a pink house behind",
+  "badge": "New",
+  "featured": false,
+  "excerpt": "<strong>Da Lat with elderly parents</strong>: which places need little walking, which have lots of steps, what time of day is warm, whether you can get discounted tickets, and how to choose a restaurant for dinner. Includes a slow-paced two-day plan.",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "Good BBQ Restaurants in Da Lat: 7 Signs to Spot a Great Grill House Before You Order",
   "category": "Da Lat BBQ restaurants",
@@ -86,14 +110,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "an-vat-da-lat-buoi-toi",
-  "title": "Da Lat Evening Street Food — 15 Night Market Bites to Try and How to Make a Night of It",
+  "title": "Da Lat Night Market: 15 Foods to Try, Prices and How to Plan Your Evening",
   "category": "Da Lat food",
   "date": "2026-07-30",
   "image": "/assets/images/blog/cong-tron-hoang-hon-da-lat.webp",
   "imageAlt": "A girl standing in a round archway with the light-up Trạm Dừng Chill letters, red flower beds and hydrangeas on both sides, and a purple-pink sunset sky behind",
   "badge": "",
   "featured": false,
-  "excerpt": "What to snack on in Da Lat in the evening? 15 night market dishes worth trying, from grilled rice paper and bánh căn to hot soy milk, plus the best order to eat them in and tips to avoid filling up too early.",
+  "excerpt": "Evening street food at Da Lat Night Market: which street it's on, busy hours, 15 foods to try with prices, where to park, and whether to have dinner first.",
   "tags": []
  },
  {

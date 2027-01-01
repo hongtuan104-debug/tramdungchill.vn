@@ -13,6 +13,30 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "san-may-doi-che-cau-dat",
+  "title": "꺼우닷 차밭 언덕 운해 보기: 몇 시에 가고, 다녀와서 어디서 먹을까?",
+  "category": "달랏 여행",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+  "imageAlt": "오후의 Trạm Dừng Chill, 노란 지붕 아래 나무 테이블 줄과 그 너머로 보이는 달랏의 하얀 비닐하우스 계곡",
+  "badge": "새 글",
+  "featured": false,
+  "excerpt": "<strong>꺼우닷(Cầu Đất) 차밭 언덕 운해 보기</strong>: 몇 시에 가야 하는지, 어느 달에 운해를 만나기 쉬운지, 요금은 얼마이고 얼마나 먼지, 돌아오는 길에 아침과 저녁은 어디서 먹을지 정리했어요. 일찍 일어나는 분과 오후에 가는 분을 위한 하루 일정도 함께 담았어요.",
+  "tags": []
+ },
+ {
+  "id": "da-lat-cung-bo-me-lon-tuoi",
+  "title": "연세 있으신 부모님과 달랏 여행: 다리 덜 아픈 곳은? 식사는 어디서?",
+  "category": "달랏 여행",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+  "imageAlt": "가게 나무 난간 바로 아래 철길 위의 Dalat Plateau Rail Road 회색 객차, 철도 건널목 표지판이 있고 뒤로 비닐하우스와 분홍색 집이 보이는 모습",
+  "badge": "새 글",
+  "featured": false,
+  "excerpt": "<strong>연세 있으신 부모님과 달랏 여행</strong>: 많이 걷지 않아도 되는 곳, 계단이 많은 곳, 따뜻한 시간대, 요금 할인 여부, 저녁 식당 고르는 법까지 정리했어요. 천천히 다니는 이틀 일정도 함께 담았어요.",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "달랏 바비큐 맛집: 7가지 신호로 주문 전에 알아보는 법",
   "category": "달랏 바비큐 식당",
@@ -86,14 +110,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "an-vat-da-lat-buoi-toi",
-  "title": "달랏 저녁 길거리 음식 — 야시장에서 꼭 먹어 볼 15가지와 알찬 저녁 동선",
+  "title": "달랏 야시장 먹거리 추천 15가지: 가격, 붐비는 시간, 알찬 저녁 동선",
   "category": "달랏 음식",
   "date": "2026-07-30",
   "image": "/assets/images/blog/cong-tron-hoang-hon-da-lat.webp",
   "imageAlt": "Trạm Dừng Chill 조명 글자가 달린 둥근 아치 한가운데 선 여성, 양옆에 빨간 꽃과 수국 화단, 뒤로 보랏빛·분홍빛 노을 하늘",
   "badge": "",
   "featured": false,
-  "excerpt": "달랏에서 저녁에 어떤 간식을 먹을까요? 반짱느엉, 반깐부터 따뜻한 두유까지 꼭 먹어 볼 만한 야시장 메뉴 15가지와 먹는 순서, 금방 배부르지 않게 다니는 팁까지 알려 드려요.",
+  "excerpt": "달랏 야시장 저녁 길거리 간식: 야시장이 열리는 거리, 붐비는 시간, 꼭 먹어 볼 15가지와 가격, 주차, 저녁을 먼저 먹을지 야시장에서 먹을지까지 정리했어요.",
   "tags": []
  },
  {

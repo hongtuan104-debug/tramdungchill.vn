@@ -7156,5 +7156,253 @@ const BLOG_ARTICLES = [
             { q: "Sau 21 giờ ở Đà Lạt còn chỗ nào ăn tối không?", a: "Còn. Trạm Dừng Chill mở tới 23:00, chỉ là khung tàu chạy qua quán kết thúc lúc 21:25. Đà Lạt ít chỗ mở khuya, nên tới quán nào cũng gọi hỏi giờ trước khi chạy xe." },
             { q: "Đi ăn tối ở Đà Lạt có cần đặt bàn trước không?", a: "Nên đặt, nhất là cuối tuần. Ở Trạm Dừng Chill, khung 17:30–19:00 thường kín và không nhận đặt bàn mới, nên chọn giờ tới trước 17:30 hoặc từ 19:30. Đặt trên website hoặc gọi 0989.765.070; bàn ăn bình thường không cần cọc." }
         ]
+    },
+    {
+        id: "san-may-doi-che-cau-dat",
+        title: "Săn Mây Đồi Chè Cầu Đất: Đi Mấy Giờ, Xong Về Ăn Ở Đâu?",
+        seoTitle: "Săn Mây Đồi Chè Cầu Đất: Giờ Đi, Chỗ Ăn | Trạm Dừng Chill",
+        category: "Du lịch Đà Lạt",
+        date: "2027-01-01",
+        _dateModified: "2027-01-01",
+        image: "assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+        imageAlt: "Dãy bàn gỗ dưới mái che vàng ở Trạm Dừng Chill vào buổi chiều, nhìn ra thung lũng nhà lồng trắng Đà Lạt",
+        badge: "Mới",
+        featured: false,
+        excerpt: "<strong>Săn mây đồi chè Cầu Đất</strong>: đi mấy giờ, tháng nào dễ gặp mây, vé bao nhiêu, đường bao xa, rồi ghé đâu ăn sáng và ăn tối trên đường về. Kèm lịch một ngày cho cả người dậy sớm lẫn người đi buổi chiều.",
+        metaDescription: "Săn mây đồi chè Cầu Đất: đi mấy giờ, tháng nào dễ gặp mây, vé bao nhiêu, cách trung tâm bao xa, và ghé đâu ăn sáng, ăn tối ở Trại Mát trên đường về.",
+        body: `<p><strong>Trả lời nhanh:</strong> Muốn săn mây ở đồi chè Cầu Đất thì có mặt lúc 5:00–5:30; mây thường đẹp trong khoảng 5:30–7:00 rồi tan dần, và dễ gặp hơn từ cuối tháng 10 tới tháng 4. Đồi chè cách trung tâm Đà Lạt khoảng 20–26 km, chạy xe 45–50 phút, vào cửa miễn phí. Mây tan thì về Trại Mát ăn sáng, vì đường về trung tâm đi ngang qua đây. Trạm Dừng Chill là quán nướng của chúng tôi, cũng ở Trại Mát nhưng 15:00 mới mở cửa, nên hợp cho bữa tối hôm đó, hoặc cho ai đi Cầu Đất buổi chiều.</p>
+
+<h2>Săn mây Cầu Đất nên đi mấy giờ, tháng nào?</h2>
+
+<p>Nên có mặt ở đồi chè lúc 5:00–5:30, tức là rời trung tâm Đà Lạt từ 4:00–4:15. Theo <a href="https://vietnamplus.vn/doi-che-cau-dat-thien-duong-san-may-va-don-binh-minh-o-da-lat-post1108935.vnp" target="_blank" rel="nofollow noopener">Thông tấn xã Việt Nam</a> (tháng 5/2026), biển mây ở Cầu Đất thường phủ kín thung lũng trong khoảng 5:30–7:00; mặt trời lên cao dần thì mây cũng tan.</p>
+
+<p>Tháng dễ gặp mây là từ cuối tháng 10 tới tháng 4, theo <a href="https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/san-may-da-lat" target="_blank" rel="nofollow noopener">cẩm nang của Vietnam Airlines</a>, tức từ cuối mùa mưa sang hết mùa khô. Trong những tháng này, sáng nào lặng gió, không khí ẩm và có sương nhẹ thì nhiều hy vọng hơn. Nhưng không ai hứa trước được là sáng mai có mây, kể cả công ty du lịch. Ở lại Đà Lạt hai, ba đêm thì nên đi ngay buổi sáng đầu tiên, lỡ trượt vẫn còn buổi sau.</p>
+
+<figure class="anh-nguon"><img src="assets/images/blog/bien-may-trai-mat-da-lat.webp" srcset="assets/images/blog/bien-may-trai-mat-da-lat-400w.webp 400w, assets/images/blog/bien-may-trai-mat-da-lat-800w.webp 800w, assets/images/blog/bien-may-trai-mat-da-lat.webp 1200w" sizes="(max-width: 800px) calc(100vw - 48px), 752px" alt="Biển mây trắng phủ kín thung lũng lúc sáng sớm, dãy núi xanh thẫm nhô lên dưới trời xanh" loading="lazy"><figcaption>Biển mây lúc sáng sớm nhìn từ Trại Mát, khu nằm giữa Cầu Đất và trung tâm Đà Lạt. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Non_xanh_(29300342306).jpg" rel="nofollow noopener" target="_blank">Anh Khoa</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a>, qua Wikimedia Commons.</figcaption></figure>
+
+<h2>Đồi chè Cầu Đất ở đâu, vé bao nhiêu?</h2>
+
+<p>Đồi chè Cầu Đất nằm ở phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 20–26 km về hướng đông nam theo quốc lộ 20. Vào đồi chè đi dạo và chụp ảnh thì không mất vé, bạn chỉ trả tiền gửi xe và những dịch vụ mình dùng.</p>
+
+<table>
+<thead><tr><th scope="col">Khoản</th><th scope="col">Giá tham khảo</th><th scope="col">Giờ</th></tr></thead>
+<tbody>
+<tr><td>Vào đồi chè</td><td>Miễn phí</td><td>Ra vào tự do</td></tr>
+<tr><td>Gửi xe</td><td>5.000–20.000đ</td><td>Theo bãi xe</td></tr>
+<tr><td>Cầu gỗ săn mây</td><td>100.000–120.000đ một người, gồm một phần nước hoặc ăn sáng</td><td>Sáng sớm, nên hỏi trước</td></tr>
+<tr><td>Quán nước trong đồi chè</td><td>30.000–65.000đ một món</td><td>6:00–17:30</td></tr>
+<tr><td>Bảo tàng trà</td><td>90.000đ một người, gồm một suất trà</td><td>6:00–17:00</td></tr>
+<tr><td>Xe điện trong khu</td><td>50.000đ một người</td><td>6:00–17:30</td></tr>
+</tbody>
+</table>
+
+<p>Giá và giờ trong bảng do <a href="https://travel.com.vn/tin-tuc-du-lich/doi-che-cau-dat-da-lat-dia-diem-du-lich-san-may-v17339.aspx" target="_blank" rel="nofollow noopener">Vietravel</a> ghi tháng 9/2026. Vài trang khác ghi khu dịch vụ mở trễ hơn, từ khoảng 7:30, nên cần dùng dịch vụ nào lúc sáng sớm thì hỏi trước.</p>
+
+<p>Theo <a href="https://baovanhoa.vn/doi-che-cau-dat-tu-nong-truong-che-cua-nguoi-phap-den-diem-check-in-sieu-hot-tai-da-lat-216551.html" target="_blank" rel="nofollow noopener">Báo Văn hóa</a> (tháng 4/2026), người Pháp lập Sở trà Cầu Đất năm 1927, tính tới năm 2027 là tròn một trăm năm. Còn một chi tiết mới mà ít người để ý: từ giữa năm 2025, Phường 11 cũ và ba xã Xuân Thọ, Xuân Trường, Trạm Hành nhập lại thành <a href="https://xuantruong.lamdong.gov.vn/gioi-thieu-chung-64656" target="_blank" rel="nofollow noopener">phường Xuân Trường - Đà Lạt</a>. Vì vậy đồi chè Cầu Đất và khu Trại Mát giờ mang cùng tên phường, dù cách nhau chừng nửa tiếng chạy xe. Mở bản đồ thì gõ tên điểm đến, đừng chỉ gõ tên phường.</p>
+
+<figure class="anh-nguon"><img src="assets/images/blog/doi-che-cau-dat-da-lat-trong-suong.webp" srcset="assets/images/blog/doi-che-cau-dat-da-lat-trong-suong-400w.webp 400w, assets/images/blog/doi-che-cau-dat-da-lat-trong-suong-800w.webp 800w, assets/images/blog/doi-che-cau-dat-da-lat-trong-suong.webp 1200w" sizes="(max-width: 800px) calc(100vw - 48px), 752px" alt="Hai cây thân mảnh giữa đồi chè Cầu Đất phủ sương, lối mòn nhỏ chạy giữa các luống chè" loading="lazy"><figcaption>Đồi chè Cầu Đất trong sương: hôm không có biển mây thì vẫn có cảnh này để ngắm. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t,_th%C3%A1ng_11_n%C4%83m_2011_-_2.jpg" rel="nofollow noopener" target="_blank">Hmoong</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="nofollow noopener" target="_blank">CC BY 2.0</a>, qua Wikimedia Commons.</figcaption></figure>
+
+<h2>Săn mây xong ăn sáng ở đâu?</h2>
+
+<p>Ăn sáng ở Trại Mát là tiện hơn cả: khu này nằm trên đường từ Cầu Đất về trung tâm, nên không phải chạy vòng. Chợ Trại Mát có hàng bánh căn buổi sáng, gần đó là chùa Linh Phước mở cửa từ 7:00, vào xem tự do.</p>
+
+<ul>
+  <li><strong>Muốn ăn ngay ở đồi chè:</strong> vé cầu gỗ săn mây thường đã gồm một phần nước hoặc ăn sáng.</li>
+  <li><strong>Muốn uống cà phê nhìn ra thung lũng:</strong> ở dốc số 9, Trại Mát có quán mở từ 5:00, theo danh sách của <a href="https://dalatnow.vn/cafe-san-may-da-lat" target="_blank" rel="nofollow noopener">Dalatnow</a> (tháng 11/2026). Ngại chạy xa thì ngồi đây chờ mây cũng được.</li>
+  <li><strong>Muốn ghé thêm vài chỗ:</strong> xem bài <a href="https://www.xomleo.vn/trai-mat-da-lat-co-gi/" target="_blank" rel="nofollow noopener">Trại Mát có gì chơi</a> trên trang của Tiệm Nướng &amp; Chill Xóm Lèo, quán cùng chủ với Trạm Dừng Chill.</li>
+</ul>
+
+<p>Riêng Trạm Dừng Chill thì đừng ghé lúc này: buổi sáng quán chưa mở, 15:00 mới đón khách.</p>
+
+<h2>Xếp một ngày đi Cầu Đất thế nào cho đỡ mệt?</h2>
+
+<p>Đi săn mây là phải dậy từ khoảng 3:30, nên trưa nhớ về ngủ bù rồi tối hãy ra ăn. Không dậy nổi thì đi buổi chiều: không còn mây, nhưng nắng xiên trên đồi chè rất đẹp, và về tới Trại Mát vừa kịp bữa tối.</p>
+
+<table>
+<thead><tr><th scope="col">Giờ</th><th scope="col">Đi sáng để săn mây</th><th scope="col">Đi chiều, khỏi dậy sớm</th></tr></thead>
+<tbody>
+<tr><td>4:00–7:00</td><td>Chạy xe xuống Cầu Đất, ngắm mây và bình minh</td><td>Ngủ</td></tr>
+<tr><td>7:00–10:00</td><td>Dạo đồi chè lúc nắng lên, về Trại Mát ăn sáng, ghé chùa Linh Phước</td><td>Ăn sáng, dạo trung tâm</td></tr>
+<tr><td>Trưa</td><td>Về chỗ nghỉ ngủ bù</td><td>Ăn trưa, rời trung tâm khoảng 14:00</td></tr>
+<tr><td>15:00–16:30</td><td>Nghỉ, dạo hồ Xuân Hương</td><td>Dạo đồi chè lúc nắng xiên</td></tr>
+<tr><td>Chiều tối</td><td>Từ 19:30 ra Trại Mát ăn tối, nhà lồng đã sáng đèn</td><td>Khoảng 17:00 tới Trại Mát, vào bàn trước giờ đông</td></tr>
+</tbody>
+</table>
+
+<p>Đi buổi chiều thì nhớ phần lớn dịch vụ trong đồi chè đóng trong khoảng 17:00–17:30. Rời Cầu Đất khoảng 16:30, chạy chừng nửa tiếng là tới Trại Mát.</p>
+
+<h2>Đi Cầu Đất về ăn tối ở đâu?</h2>
+
+<p>Ăn ở Trại Mát, vì từ Cầu Đất về trung tâm phải đi ngang khu này. Trạm Dừng Chill, quán của chúng tôi, ở 111 Huỳnh Tấn Phát: nướng than tại bàn, có lẩu, bàn nhìn xuống đường tàu và thung lũng nhà lồng. Quán mở 15:00–23:00, mức chi phổ biến 150.000–400.000đ một người, đã gồm VAT.</p>
+
+<figure class="anh-ngang"><img src="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp" srcset="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan-400w.webp 400w, assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan-800w.webp 800w, assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng" loading="lazy"><figcaption>Tàu Đà Lạt – Trại Mát chạy ngay dưới lan can Trạm Dừng Chill.</figcaption></figure>
+
+<ul>
+  <li><strong>Tới khoảng 17:00:</strong> còn hoàng hôn, và kịp vào bàn trước khung 17:30–19:00, lúc quán thường kín và không nhận đặt bàn mới.</li>
+  <li><strong>Tới từ 19:30:</strong> bàn thoáng hơn, nhà lồng dưới thung lũng đã sáng đèn. Tàu chạy qua quán trong khung 16:30 – 21:25.</li>
+  <li><strong>Đang mệt và lạnh:</strong> gọi lẩu trước cho ấm. Lẩu Gà Lá É 310.000đ, Lẩu Hải Sản 330.000đ, Lẩu Cá Tầm 340.000đ. Theo hóa đơn tháng 11 và 12/2026 của quán, bàn gọi lẩu thường có khoảng 4 người, và 94% số bàn này gọi thêm món nướng.</li>
+</ul>
+
+<p>Muốn về hẳn trung tâm rồi mới ăn thì chạy thêm khoảng 20 phút nữa; bài <a href="toi-nay-an-gi-da-lat.html">tối nay ăn gì ở Đà Lạt</a> có đủ lẩu, nướng và ăn vặt chợ đêm. Còn muốn biết trước sẽ tốn bao nhiêu thì xem <a href="an-nuong-da-lat-bao-nhieu-tien.html">ăn nướng Đà Lạt bao nhiêu tiền</a>.</p>
+
+<h2>Tự chạy xe máy hay đi tour săn mây?</h2>
+
+<p>Quen đường đèo và có áo ấm thì tự chạy xe máy; chưa quen thì đi ô tô hoặc tour, vì lúc 4 giờ sáng quốc lộ 20 còn tối và hay có sương dày. Tour ghép có xe đón tận khách sạn đang niêm yết khoảng 450.000đ một người, đón 4:00–4:30, về trong khoảng 10:00–11:00 (<a href="https://lamdongtours.com/tour-da-lat/tour-san-may-da-lat" target="_blank" rel="nofollow noopener">Lâm Đồng Tours</a> và <a href="https://agotourist.com/tours/tour-san-may-da-lat" target="_blank" rel="nofollow noopener">AGO Tourist</a>, năm 2026).</p>
+
+<ul>
+  <li><strong>Trên đường:</strong> chạy chậm, bật đèn, giữ khoảng cách với xe trước.</li>
+  <li><strong>Mặc ấm:</strong> sáng sớm ở Cầu Đất chỉ khoảng 12–14°C và có gió, theo Vietravel. Mang áo khoác chắn gió, khăn, găng tay.</li>
+  <li><strong>Trên cầu gỗ:</strong> có chỗ lan can thấp, trời lại tối, nên đi chậm và dắt tay trẻ nhỏ.</li>
+  <li><strong>Người có bệnh tim mạch, huyết áp:</strong> một bác sĩ Bệnh viện Đa khoa tỉnh Lâm Đồng nói với <a href="https://tuoitre.vn/da-lat-dang-bon-mua-mot-ngay-bac-si-khuyen-cao-du-khach-can-than-10026121812591983.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> (18/12/2026) rằng rạng sáng là lúc lạnh nhất trong ngày và nguy cơ bệnh tim mạch tăng cao. Nhà có ông bà đi cùng thì chọn buổi chiều, như trong bài <a href="da-lat-cung-bo-me-lon-tuoi.html">đưa bố mẹ lớn tuổi đi Đà Lạt</a>.</li>
+  <li><strong>Trong đồi chè:</strong> đi theo lối mòn, đừng giẫm lên luống chè.</li>
+</ul>
+
+<h2>Đặt bàn cho bữa tối hôm đi Cầu Đất thế nào?</h2>
+
+<p>Nên đặt từ hôm trước, vì hôm đi chơi xa khó canh đúng giờ về. Đặt trong giờ mở cửa thì quán xác nhận trong khoảng 15 phút; đặt ngoài giờ thì quán trả lời khi mở cửa. Bàn ăn bình thường không cần cọc.</p>
+
+<ul>
+  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng, cách trung tâm khoảng 7 km. Xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
+  <li><strong>Giờ mở cửa:</strong> 15:00–23:00.</li>
+  <li><strong>Đỗ xe:</strong> bãi đỗ xe miễn phí cho xe máy và ô tô con.</li>
+  <li><strong>Đặt bàn:</strong> <a href="/#booking">đặt trên website</a>, nhắn <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a> hoặc gọi <a href="tel:0989765070">0989.765.070</a>.</li>
+</ul>
+
+<p>Có mây hay không là chuyện của trời. Còn một bữa nóng sau ngày dậy sớm thì mình xếp trước được. Đang lên lịch cho cả chuyến thì xem thêm <a href="lich-trinh-da-lat-3-ngay-2-dem.html">lịch trình Đà Lạt 3 ngày 2 đêm</a> và <a href="da-lat-mua-nao-dep-nhat.html">Đà Lạt mùa nào đẹp</a>.</p>`,
+        _faq: [
+            { q: "Săn mây Cầu Đất mấy giờ là đẹp?", a: "Khoảng 5:30–7:00 sáng, nên có mặt lúc 5:00–5:30. Không phải sáng nào cũng có mây; dễ gặp hơn từ cuối tháng 10 tới tháng 4, vào những sáng lặng gió và không khí ẩm." },
+            { q: "Đồi chè Cầu Đất có mất vé không?", a: "Vào đồi chè đi dạo, chụp ảnh thì miễn phí, chỉ trả tiền gửi xe 5.000–20.000đ. Cầu gỗ săn mây khoảng 100.000–120.000đ một người, đã gồm một phần nước hoặc ăn sáng; bảo tàng trà 90.000đ. Giá do Vietravel ghi tháng 9/2026." },
+            { q: "Từ trung tâm Đà Lạt đi Cầu Đất bao xa?", a: "Khoảng 20–26 km theo quốc lộ 20, chạy xe 45–50 phút, qua Trại Mát rồi đi tiếp về hướng đông nam." },
+            { q: "Đi Cầu Đất về nên ghé ăn ở đâu?", a: "Ghé Trại Mát, vì khu này nằm giữa Cầu Đất và trung tâm. Buổi sáng có hàng bánh căn ở chợ Trại Mát và quán cà phê nhìn ra thung lũng; chiều tối có quán nướng, lẩu ngắm tàu và nhà lồng lên đèn, trong đó có Trạm Dừng Chill của chúng tôi, mở 15:00–23:00." },
+            { q: "Đi Cầu Đất buổi chiều có đáng không?", a: "Có, nếu bạn không cần biển mây. Dạo đồi chè trong khoảng 15:00–16:30 thì gặp nắng xiên, quán nước ở đó còn mở tới 17:30, và về tới Trại Mát vừa kịp ngắm hoàng hôn rồi ăn tối." },
+            { q: "Săn mây ở Trại Mát được không, khỏi xuống Cầu Đất?", a: "Được. Hôm nào mây nhiều thì thung lũng Trại Mát cũng có, và ở dốc số 9 có quán cà phê mở từ 5:00 sáng. Đường gần hơn nhiều, nhưng muốn thấy mây trên đồi chè thì phải xuống Cầu Đất." }
+        ]
+    },
+    {
+        id: "da-lat-cung-bo-me-lon-tuoi",
+        title: "Đưa Bố Mẹ Lớn Tuổi Đi Đà Lạt: Đi Đâu Đỡ Mỏi Chân, Ăn Ở Đâu?",
+        seoTitle: "Đưa Bố Mẹ Đi Đà Lạt: Đi Đâu, Ăn Gì? | Trạm Dừng Chill",
+        category: "Du lịch Đà Lạt",
+        date: "2027-01-01",
+        _dateModified: "2027-01-01",
+        image: "assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+        imageAlt: "Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng",
+        badge: "Mới",
+        featured: false,
+        excerpt: "<strong>Đưa bố mẹ lớn tuổi đi Đà Lạt</strong>: chỗ nào ít phải đi bộ, chỗ nào nhiều bậc, đi giờ nào cho ấm, có được giảm giá vé không, và chọn quán ăn tối thế nào. Kèm lịch hai ngày đi chậm.",
+        metaDescription: "Đưa bố mẹ lớn tuổi đi Đà Lạt: chỗ nào ít phải đi bộ, chỗ nào nhiều bậc, đi giờ nào cho ấm, có được giảm giá vé không, chọn quán ăn tối ra sao.",
+        body: `<p><strong>Trả lời nhanh:</strong> Đưa bố mẹ lớn tuổi đi Đà Lạt thì mỗi ngày chỉ nên một, hai điểm, chọn nơi xe vào tận cửa và đi trong khoảng 9:00–16:00 khi trời ấm. Nhẹ chân hơn cả là ngồi tàu du lịch từ ga Đà Lạt xuống Trại Mát, dạo ven hồ Xuân Hương và xem chùa Linh Phước từ dưới sân. Cáp treo ngồi thì nhàn, nhưng thăm thiền viện Trúc Lâm vẫn phải đi bộ qua dốc và bậc. Bữa tối nên ăn sớm, ở chỗ có mái che, gọi được món lẻ và có một nồi lẩu nóng.</p>
+
+<h2>Bố mẹ lớn tuổi đi đâu ở Đà Lạt cho đỡ mỏi chân?</h2>
+
+<p>Chọn theo số bước chân trước, rồi hãy tính tới nổi tiếng hay không: tàu du lịch và ven hồ nhẹ hơn cả, còn thiền viện và đồi chè thì có dốc. Bảng dưới xếp từ nhẹ tới nặng.</p>
+
+<table>
+<thead><tr><th scope="col">Điểm</th><th scope="col">Phải đi bộ nhiều không?</th><th scope="col">Giờ và giá</th></tr></thead>
+<tbody>
+<tr><td>Tàu du lịch ga Đà Lạt – Trại Mát</td><td>Ngồi tàu khoảng 25–30 phút, chỉ đi bộ trong sân ga</td><td>Ghế cứng tàu ban ngày 78.000đ một chiều, 119.000đ khứ hồi; có vé tàu thì khỏi mua vé vào ga 50.000đ</td></tr>
+<tr><td>Ven hồ Xuân Hương</td><td>Ngay trung tâm, mỏi đâu dừng đó</td><td>Miễn phí</td></tr>
+<tr><td>Chùa Linh Phước ở Trại Mát</td><td>Xem từ dưới sân thì nhẹ; muốn lên các tầng phải leo cầu thang</td><td>7:00–17:00, vào xem tự do</td></tr>
+<tr><td>Cáp treo và thiền viện Trúc Lâm</td><td>Ngồi cabin khoảng 12 phút; trong thiền viện vẫn có dốc và bậc, riêng lối đi bộ lên có khoảng 140 bậc đá</td><td>Cáp treo 120.000đ một chiều, 150.000đ khứ hồi; thứ Hai tới thứ Sáu nghỉ 12:00–13:00, nhận khách cuối 16:45. Thiền viện 7:00–17:00, miễn phí</td></tr>
+<tr><td>Đồi chè Cầu Đất</td><td>Ngồi xe 45–50 phút; đồi rộng và có dốc, trong khu có xe điện</td><td>Vào đồi miễn phí, xe điện 50.000đ một người</td></tr>
+</tbody>
+</table>
+
+<p>Giá tàu theo bảng dán ở ga Đà Lạt từ 19/8/2026, giá cáp treo theo bảng niêm yết mà <a href="https://lamdongtours.com/dia-diem-du-lich-da-lat/check-in/cap-treo-da-lat/" target="_blank" rel="nofollow noopener">Lâm Đồng Tours</a> ghi lại tháng 10/2026; ngày lễ có thể cao hơn. Số bậc ở thiền viện theo <a href="https://dalatdiary.com/vn/thien-vien-truc-lam-da-lat" target="_blank" rel="nofollow noopener">Đà Lạt Diary</a> (tháng 11/2026).</p>
+
+<figure class="anh-nguon"><img src="assets/images/blog/ga-da-lat.webp" srcset="assets/images/blog/ga-da-lat-400w.webp 400w, assets/images/blog/ga-da-lat-800w.webp 800w, assets/images/blog/ga-da-lat.webp 1200w" sizes="(max-width: 800px) calc(100vw - 48px), 752px" alt="Nhà ga Đà Lạt với ba mái nhọn và mặt tiền vàng, chậu hoa giấy lớn ở tiền cảnh" loading="lazy"><figcaption>Ga Đà Lạt, nơi lên tàu du lịch đi Trại Mát. Ảnh: <a href="https://commons.wikimedia.org/wiki/File:DA_LAT_GA_VIETNAM_JAN_2012_(6964311027).jpg" rel="nofollow noopener" target="_blank">calflier001</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="nofollow noopener" target="_blank">CC BY-SA 2.0</a>, qua Wikimedia Commons.</figcaption></figure>
+
+<p>Đi tàu thì nên mua vé một chiều. Tàu chỉ dừng ở Trại Mát khoảng 30 phút rồi quay về, trong khi đi bộ từ ga qua chợ tới chùa Linh Phước đã mất 5–10 phút mỗi lượt. Đi một chiều rồi gọi taxi về, bố mẹ thong thả thăm chùa, không phải rảo bước cho kịp chuyến.</p>
+
+<h2>Nên đi giờ nào trong ngày, mang theo gì?</h2>
+
+<p>Nên đi từ khoảng 9:00 tới 16:00, tránh rạng sáng và khuya. Giữa tháng 12/2026, ở trung tâm Đà Lạt đo được 23°C lúc 13:00 nhưng chỉ 14°C lúc 1:00 sáng, và trong một ngày nhiệt độ có thể chênh 9–12°C, theo <a href="https://tuoitre.vn/da-lat-dang-bon-mua-mot-ngay-bac-si-khuyen-cao-du-khach-can-than-10026121812591983.htm" target="_blank" rel="noopener">Tuổi Trẻ</a> (18/12/2026).</p>
+
+<p>Cũng trong bài báo đó, một bác sĩ Bệnh viện Đa khoa tỉnh Lâm Đồng nhắc người có bệnh tim mạch, tăng huyết áp: rạng sáng là lúc lạnh nhất và nguy cơ tăng cao, nên uống thuốc đúng giờ như ở nhà và làm ấm người trước khi ra ngoài. Vì vậy đừng rủ bố mẹ dậy từ 4 giờ đi săn mây. Muốn cho bố mẹ xem đồi chè thì đi buổi chiều, cách xếp giờ có ở bài <a href="san-may-doi-che-cau-dat.html">săn mây đồi chè Cầu Đất</a>.</p>
+
+<ul>
+  <li><strong>Áo:</strong> vài lớp mỏng dễ cởi, thêm một áo khoác dày và khăn choàng, để sẵn trên xe kể cả hôm nắng đẹp.</li>
+  <li><strong>Giày:</strong> đế bám, đã mang quen chân. Đừng mang giày mới.</li>
+  <li><strong>Thuốc:</strong> thuốc đang uống, chia sẵn theo ngày.</li>
+  <li><strong>Giấy tờ:</strong> căn cước của bố mẹ, dùng lúc nhận phòng và lúc hỏi giảm giá vé.</li>
+  <li><strong>Mùa mưa:</strong> từ tháng 5 tới tháng 10, mỗi tháng có khoảng 20 ngày mưa (<a href="https://en.wikipedia.org/wiki/Da_Lat" target="_blank" rel="noopener">bảng khí hậu trên Wikipedia</a>), nhớ mang áo mưa và xếp điểm ngoài trời vào buổi sáng.</li>
+</ul>
+
+<h2>Người cao tuổi có được giảm giá vé không?</h2>
+
+<p>Có quy định giảm cho công dân Việt Nam từ đủ 60 tuổi, nhưng phải đưa giấy tờ và nên hỏi trước khi mua. <a href="https://quydinh.vn/van-ban/nghi-dinh-06-2011-nd-cp-huong-dan-luat-nguoi-cao-tuoi-20743" target="_blank" rel="nofollow noopener">Nghị định 06/2011/NĐ-CP</a> ghi mức giảm ít nhất 15% giá vé tàu hỏa và ít nhất 20% giá vé tham quan di tích, bảo tàng, danh lam thắng cảnh.</p>
+
+<p>Nói thêm cho rõ: nghị định này ban hành đã lâu, một phần đã hết hiệu lực, và chúng tôi chưa xác nhận được từng điểm ở Đà Lạt áp dụng ra sao. Cứ mang căn cước rồi hỏi thẳng ở quầy vé, được giảm thì mừng, không thì cũng không lỡ kế hoạch.</p>
+
+<h2>Chọn quán ăn tối cho bố mẹ: hỏi năm điều trước khi đặt</h2>
+
+<p>Gọi cho quán và hỏi năm điều: xe đỗ có gần không, chỗ ngồi có khuất gió không, có ồn không, có gọi món lẻ được không, và có món mềm, ít xương không. Quán trả lời rõ cả năm thì bữa ăn gần như chắc ổn.</p>
+
+<ol>
+  <li><strong>Chỗ đỗ xe:</strong> Đà Lạt nhiều dốc, đi bộ vài trăm mét cũng mệt. Hỏi từ chỗ xuống xe vào bàn bao xa, có bậc không.</li>
+  <li><strong>Chắn gió:</strong> ngồi yên hai tiếng ngoài trời buổi tối là thấm lạnh. Hỏi khu có mái che, mền và lò sưởi.</li>
+  <li><strong>Độ ồn:</strong> mở video trong phần đánh giá trên Google Maps, nghe tiếng nền là biết quán ồn cỡ nào.</li>
+  <li><strong>Cách tính tiền:</strong> bố mẹ ăn ít, nên gọi món lẻ hợp hơn là trả nguyên suất buffet.</li>
+  <li><strong>Món ăn:</strong> lẩu, cơm chiên, món bò mềm; dặn bếp bớt cay, bớt mặn ngay lúc gọi.</li>
+</ol>
+
+<h2>Ăn ở Trạm Dừng Chill cùng bố mẹ: tới giờ nào, gọi món gì?</h2>
+
+<p>Trạm Dừng Chill là quán của chúng tôi, ở Trại Mát, cách trung tâm khoảng 7 km. Đi cùng bố mẹ thì nên tới trong khoảng 15:00–17:00: trời còn ấm, dễ đỗ xe, kịp ngắm hoàng hôn và tàu chạy qua, rồi về trước lúc lạnh sâu. Dưới đây là một bữa gọi thử cho bốn người.</p>
+
+<table>
+<thead><tr><th scope="col">Món</th><th scope="col">Giá</th><th scope="col">Vì sao hợp</th></tr></thead>
+<tbody>
+<tr><td>Lẩu Cá Tầm</td><td>340.000đ</td><td>Món nước nóng, ấm bụng; cá tầm gần như không có xương cứng, chủ yếu là sụn (<a href="https://dantri.com.vn/suc-khoe/loai-ca-khong-xuong-thit-day-bo-nhu-ca-hoi-san-co-o-viet-nam-20251219144226415.htm" target="_blank" rel="nofollow noopener">Dân trí</a>, 12/2025)</td></tr>
+<tr><td>Bò Kobe Nướng Tảng Phô Mai Trứng Muối</td><td>219.000đ</td><td>Mềm và béo, không cay</td></tr>
+<tr><td>Cơm Chiên Hải Sản</td><td>125.000đ</td><td>Chắc bụng, dễ ăn</td></tr>
+<tr><td>Salad Trộn Dầu Giấm</td><td>97.000đ</td><td>Ăn kèm cho đỡ ngấy</td></tr>
+<tr><td>Cộng</td><td>781.000đ</td><td>Khoảng 195.000đ một người, đã gồm VAT, chưa tính nước uống</td></tr>
+</tbody>
+</table>
+
+<figure class="anh-ngang"><img src="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp" srcset="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-400w.webp 400w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-800w.webp 800w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Dãy bàn gỗ dưới mái che vàng ở Trạm Dừng Chill vào buổi chiều, nhìn ra thung lũng nhà lồng trắng Đà Lạt" loading="lazy"><figcaption>Khu mái che ở Trạm Dừng Chill: đỡ nắng, đỡ mưa mà vẫn nhìn ra thung lũng.</figcaption></figure>
+
+<p>Có mấy điều nên biết trước để khỏi hụt: quán là không gian mở nên tối sẽ lạnh, bù lại có mền và lò than sưởi; bàn phần lớn là bàn gỗ với ghế băng không có lưng tựa; quán không có món chay; và quán không giữ riêng bàn nhìn cảnh, muốn chỗ đẹp thì tới sớm. Bố mẹ yếu chân thì lúc đặt nhớ hỏi từ chỗ xuống xe vào bàn bao xa, có mấy bậc. Quán có nghệ sĩ thổi saxophone, bố mẹ thích yên tĩnh thì dặn trước để ngồi xa chỗ biểu diễn.</p>
+
+<p>Gặp dịp mừng thọ hay kỷ niệm ngày cưới của bố mẹ, quán trang trí bàn bằng hoa trang trí và bảng chúc mừng miễn phí, cọc 200.000đ và hoàn lại sau khi ăn. Nhà có thêm trẻ nhỏ thì xem bài <a href="quan-an-gia-dinh-da-lat.html">quán ăn gia đình Đà Lạt</a>.</p>
+
+<h2>Lịch hai ngày đi chậm cùng bố mẹ</h2>
+
+<p>Mỗi buổi một điểm, trưa về nghỉ, tối ăn sớm. Lịch này tính cho nhà ở khách sạn trung tâm, đi lại bằng taxi hoặc ô tô riêng.</p>
+
+<table>
+<thead><tr><th scope="col">Buổi</th><th scope="col">Ngày 1</th><th scope="col">Ngày 2</th></tr></thead>
+<tbody>
+<tr><td>Sáng</td><td>Tới Đà Lạt, gửi đồ, ngồi nghỉ</td><td>Đi cáp treo ngắm rừng thông, về trước 12:00</td></tr>
+<tr><td>Trưa</td><td>Ăn trưa gần khách sạn, ngủ một giấc</td><td>Về khách sạn nghỉ</td></tr>
+<tr><td>Chiều</td><td>Dạo ven hồ Xuân Hương, uống ly trà nóng</td><td>Đi tàu một chiều xuống Trại Mát, thăm chùa Linh Phước</td></tr>
+<tr><td>Tối</td><td>Ăn gần khách sạn, ngủ sớm</td><td>Từ chùa đi taxi khoảng 2 km sang Trạm Dừng Chill, ăn sớm, về trước 20:00</td></tr>
+</tbody>
+</table>
+
+<p>Giờ tàu ban ngày và giá từng loại ghế có ở bài <a href="https://www.xomleo.vn/ga-xe-lua-da-lat-goc-song-ao-co-kinh-bac-nhat-da-lat/" target="_blank" rel="nofollow noopener">ga xe lửa Đà Lạt</a> trên trang của Tiệm Nướng &amp; Chill Xóm Lèo, quán cùng chủ với Trạm Dừng Chill.</p>
+
+<h2>Đường đi, giờ mở cửa và đặt bàn</h2>
+
+<p>Xe máy, ô tô, Grab và taxi đều vào được tận Trạm Dừng Chill, đi theo hướng Trại Mát khoảng 20 phút. Lúc đặt bàn, nhắn thêm là đi cùng bố mẹ lớn tuổi và muốn ngồi dãy có mái che: có mái sẵn, đỡ gió hơn ngồi sát lan can ngoài trời.</p>
+
+<ul>
+  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
+  <li><strong>Giờ mở cửa:</strong> 15:00–23:00. Khung 17:30–19:00 thường kín và không nhận đặt bàn mới.</li>
+  <li><strong>Mức chi:</strong> phổ biến 150.000–400.000đ một người, đã gồm VAT.</li>
+  <li><strong>Đỗ xe:</strong> bãi đỗ xe miễn phí cho xe máy và ô tô con; giờ cao điểm cuối tuần có thể phải đỗ xa hơn khoảng 100–200 m, nên cho bố mẹ xuống trước cửa rồi hãy đi đỗ.</li>
+  <li><strong>Đặt bàn:</strong> <a href="/#booking">đặt trên website</a>, nhắn <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a> hoặc gọi <a href="tel:0989765070">0989.765.070</a>; bàn ăn bình thường không cần cọc.</li>
+</ul>
+
+<p>Chuyến đi với bố mẹ vui hay mệt phần nhiều nằm ở nhịp đi. Bớt một điểm, thêm một giấc ngủ trưa, vậy mà cả nhà nhớ lâu hơn.</p>`,
+        _faq: [
+            { q: "Đưa bố mẹ lớn tuổi đi Đà Lạt nên đi đâu?", a: "Đi tàu du lịch từ ga Đà Lạt xuống Trại Mát, dạo ven hồ Xuân Hương và xem chùa Linh Phước từ dưới sân là nhẹ chân hơn cả. Cáp treo ngồi thì nhàn, nhưng vào thiền viện Trúc Lâm vẫn phải đi bộ qua dốc và bậc." },
+            { q: "Người huyết áp cao đi Đà Lạt cần lưu ý gì?", a: "Nên hỏi bác sĩ đang điều trị trước chuyến đi. Theo lời một bác sĩ Bệnh viện Đa khoa tỉnh Lâm Đồng trên báo Tuổi Trẻ, rạng sáng là lúc lạnh nhất và nguy cơ tăng cao, nên uống thuốc đúng giờ như ở nhà, giữ ấm và đừng ra ngoài quá sớm." },
+            { q: "Cáp treo Đà Lạt có hợp với người lớn tuổi không?", a: "Ngồi cabin khoảng 12 phút thì nhàn, nhưng xuống ga rồi vẫn phải đi bộ qua dốc và bậc để thăm thiền viện Trúc Lâm. Bố mẹ yếu chân thì mua vé khứ hồi, ngồi ngắm rừng thông rồi quay về." },
+            { q: "Người từ 60 tuổi đi tàu Đà Lạt – Trại Mát có được giảm giá không?", a: "Nghị định 06/2011/NĐ-CP ghi người cao tuổi (theo luật là công dân Việt Nam từ đủ 60 tuổi) được giảm ít nhất 15% giá vé tàu hỏa, nhưng chúng tôi chưa xác nhận được tàu du lịch này áp dụng ra sao. Mang căn cước và hỏi ở quầy vé ga Đà Lạt trước khi mua." },
+            { q: "Quán nướng nào ở Đà Lạt hợp với người lớn tuổi?", a: "Quán có bãi đỗ xe, có khu mái che, gọi được món lẻ và có lẩu. Trạm Dừng Chill của chúng tôi có đủ bốn điều này; đổi lại quán là không gian mở nên tối lạnh, và không có món chay." },
+            { q: "Nên đưa bố mẹ đi Đà Lạt tháng nào?", a: "Từ tháng 11 tới tháng 4, vì ít mưa hơn; riêng tháng 12, 1 và 2 ban đêm lạnh, nhớ mang thêm áo ấm. Từ tháng 5 tới tháng 10 mưa nhiều, nên xếp điểm ngoài trời vào buổi sáng." }
+        ]
     }
 ];
