@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog 日本語 — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "toi-nay-an-gi-da-lat",
+  "title": "今夜、ダラットで何を食べる？天気・時間・誰と行くかで選ぶ",
+  "category": "ダラットグルメ",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+  "imageAlt": "夜、手すり沿いの木のテーブルに座るお客さん。すぐ下には黄色いライトに縁取られたDalat Plateau Rail Roadの客車、その先の谷には明かりの灯ったビニールハウスの屋根",
+  "badge": "新着",
+  "featured": false,
+  "excerpt": "<strong>今夜、ダラットで何を食べる</strong>？天気、時間、一緒に行く人に合わせてさっと選べます。チャイマットで夜の観光列車を眺めながら炭火焼き、雨の日は熱々の鍋、またはナイトマーケットで食べ歩き。夜によく注文される料理も、当店の2026年12月の伝票をもとに紹介します。",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "ダラットのおいしいバーベキュー店：注文前に良い店を見分ける7つのポイント",
   "category": "ダラットのBBQ店",

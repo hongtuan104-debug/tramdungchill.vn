@@ -84,6 +84,24 @@
         }
     } catch (e) {}
 
+    /* ── Nhớ nguồn khi khách tới từ trợ lý AI (01/01/2027) ──
+       ChatGPT gắn ?utm_source=chatgpt.com vào link nó đưa, quảng cáo ChatGPT mang chatgpt_ads. Nhưng khách hay vào
+       thẳng menu.html hoặc bài viết, là các trang KHÔNG nạp booking.js: nguồn không được lưu, sang trang chủ đặt bàn
+       thì đơn ghi "direct" (thử 01/01/2027: 4/4 đường vào từ ChatGPT mất nguồn). Ghi cùng khuôn với getTrafficSource()
+       trong booking.js: tdc_source_last ghi đè, tdc_source_first chỉ ghi khi chưa có hoặc đã quá 30 ngày.
+       CHỈ nguồn AI. Google Ads, TikTok, Facebook đang đo dở (tới 18/01/2027): mở cho họ lúc này là số đơn theo kênh
+       nhảy giữa chừng dù khách không đổi. */
+    try {
+        var tsNguon = new URLSearchParams(thamSoGoc), nguonAI = tsNguon.get('utm_source') || '';
+        if (/^(chatgpt|openai|perplexity|gemini|claude|copilot)/i.test(nguonAI)) {
+            var banGhi = JSON.stringify({ source: nguonAI, medium: tsNguon.get('utm_medium') || '', campaign: tsNguon.get('utm_campaign') || '', content: tsNguon.get('utm_content') || '', ts: Date.now() });
+            var banDau = null;
+            try { banDau = JSON.parse(localStorage.getItem('tdc_source_first')); } catch (e) {}
+            if (!banDau || !banDau.ts || Date.now() - banDau.ts > 30 * 24 * 60 * 60 * 1000) localStorage.setItem('tdc_source_first', banGhi);
+            localStorage.setItem('tdc_source_last', banGhi);
+        }
+    } catch (e) {}
+
     var HOAN_SAU_LOAD = 6000;   // ms, chốt chặn tính từ sự kiện 'load' (13/09/2026: 2500 → 6000)
     var daChay = false;
     var hangDoi = null;
