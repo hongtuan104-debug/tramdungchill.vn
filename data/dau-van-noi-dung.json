@@ -2,8 +2,8 @@
   "_ghiChu": "Dấu vân phần CHỮ HIỂN THỊ của từng trang trong sitemap. Máy tự ghi — đừng sửa tay. Xem scripts/cap-nhat-lastmod.js.",
   "capNhatLuc": "2027-01-01",
   "trang": {
-    "https://tramdungchill.vn/": "034b697ab6e1751692d74a55049fb771f1686061",
-    "https://tramdungchill.vn/blog.html": "96daba095151adfdb6bf7b669d03b32503c5ec34",
+    "https://tramdungchill.vn/": "22ec34b80eb9e36e39aac696057f7503c29f3685",
+    "https://tramdungchill.vn/blog.html": "0e236673c626af75287978ee7921109e6b1e95e4",
     "https://tramdungchill.vn/menu.html": "bd8f1fd2c7243179d16f28cabcd9d48be31b78ee",
     "https://tramdungchill.vn/dip/san-tau-da-lat.html": "613c2d910ed0e1de26bb4b332440642e0dc8680f",
     "https://tramdungchill.vn/dip/cau-hon-hen-ho.html": "2fa8ff4b78607ea0749474e08a989ce9fcecd3a0",
@@ -23,7 +23,7 @@
     "https://tramdungchill.vn/blog/da-lat-mua-nao-dep-nhat.html": "5926567812f43bb966bcfa9d34fa8b8dfef41d47",
     "https://tramdungchill.vn/blog/dac-san-da-lat-mua-ve.html": "d265727e07839699613417cdb8da0f7ed9524349",
     "https://tramdungchill.vn/blog/cam-trai-da-lat.html": "6a069ebaad9a5acdb64dcb4adecf5b60375d253e",
-    "https://tramdungchill.vn/blog/lich-trinh-da-lat-3-ngay-2-dem.html": "19889f0d971d541fef95d9f645b44ae4b8e9109a",
+    "https://tramdungchill.vn/blog/lich-trinh-da-lat-3-ngay-2-dem.html": "ba33ac52ff7636f8e009557aa1bc7d5ef51e7fe6",
     "https://tramdungchill.vn/blog/da-lat-cho-nguoi-nuoc-ngoai.html": "a1b1d252ef644da9cc3270f7d9000b688a27f93a",
     "https://tramdungchill.vn/blog/lau-nuong-da-lat-mua-lanh.html": "065324d33cff4303aaa33327a26e0d11ad91fc9f",
     "https://tramdungchill.vn/blog/quan-nuong-da-lat-view-nha-long.html": "a95d9483b77682361a6a241e5337d546b37c4d24",
@@ -37,6 +37,7 @@
     "https://tramdungchill.vn/blog/hen-ho-cau-hon-dem-noel-da-lat.html": "088a53d7665a16d5c763a581538eb41743281eca",
     "https://tramdungchill.vn/blog/noel-da-lat-cung-gia-dinh-tre-nho.html": "18395c032e3300871be1703294c286f80bba7738",
     "https://tramdungchill.vn/blog/quan-nuong-ngon-da-lat.html": "57135dc2ad5a8d4d3461f0774c8f34e63a166658",
+    "https://tramdungchill.vn/blog/toi-nay-an-gi-da-lat.html": "86bc4d3fda486ed5113b75e0f6808b6e0e214d0f",
     "https://tramdungchill.vn/blog/da-lat-restaurant-train-view-en.html": "216f7aa51ad348f54f4c20da37063b676f899c34"
   }
 }
