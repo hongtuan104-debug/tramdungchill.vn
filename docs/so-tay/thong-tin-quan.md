@@ -48,6 +48,8 @@
     `menu-data.js` từng món (trang 4: 200/260/160/159; trang 22: Sài Gòn Chill 24K), nên hết cảnh ảnh gốc mang giá cũ, chạy lại
     `tao-anh-menu.js` thoải mái. Trang 2 "BÒ" nay in tên Trạm Dừng Chill + hotline 0989 765 070, hết trang mượn của Xóm Lèo (dùng từ
     14/12). QR trang 26 đã quét thử: về đúng hồ sơ Google Maps của quán. Bộ gốc cũ cất ở `plans/menu-cu/bo-goc-truoc-26-12-2026/`.
+  - **Ảnh menu giá mới, bản sếp gửi 01/01/2027**: thay 13 trang 2–12, 23, 24 (chữ số giá tô lại mịn hơn bản sáng cùng ngày, giá không đổi);
+    13 trang còn lại giữ nguyên. Ảnh gốc để ở `_goc/` (webp cho trang 2–12, png cho các trang khác).
   - ⛔ **26/12/2026 12:35 sếp chốt NGỪNG BÁN 2 món: Ốc Nhồi Thịt 165K · Ba Chỉ Bò Nướng Muối Tiêu 155K. Vếu Heo Ướp Sate 145K VẪN BÁN** (menu in mới không in món này; lật câu
     "Ốc vẫn bán" 21/10). Đã gỡ khỏi `menu-data.js`, bài blog, FAQ, 6 thứ tiếng; mục Best Seller còn 10 món (3 món bò). Câu nói về ốc bươu
     nhồi thịt ở chợ / quán ăn vặt Đà Lạt trong 2 bài thì giữ. Máy tính tiền, phiếu order, thực đơn Google Maps sếp tự gỡ.
