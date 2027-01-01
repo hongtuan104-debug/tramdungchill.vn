@@ -105,7 +105,7 @@ const BLOG_ARTICLES = [
     "imageAlt": "Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán",
     "badge": "",
     "featured": false,
-    "excerpt": "Tìm món nướng ngon ở Đà Lạt? Món signature của Trạm Dừng Chill là Bò Kobe Nướng Tảng Phô Mai Trứng Muối (209K) — vừa nướng vừa ngắm tàu lửa cổ chạy ngang, 4.8 sao Google.",
+    "excerpt": "Tìm món nướng ngon ở Đà Lạt? Món signature của Trạm Dừng Chill là Bò Kobe Nướng Tảng Phô Mai Trứng Muối (219K) — vừa nướng vừa ngắm tàu lửa cổ chạy ngang, 4.8 sao Google.",
     "tags": []
   },
   {

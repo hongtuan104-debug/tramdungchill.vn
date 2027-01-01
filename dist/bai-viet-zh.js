@@ -105,7 +105,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "情侣坐在 Trạm Dừng Chill 的木桌旁，桌上摆着火锅、肉盘、海鲜和沙拉，身后是店内打卡区的圆角车窗车厢",
   "badge": "",
   "featured": false,
-  "excerpt": "在大叻找好吃的烧烤？Trạm Dừng Chill 的招牌菜是咸蛋黄芝士烤 Kobe 牛肉块（209,000 越南盾）——边烤边看复古小火车驶过，Google 评分 4.8 星。",
+  "excerpt": "在大叻找好吃的烧烤？Trạm Dừng Chill 的招牌菜是咸蛋黄芝士烤 Kobe 牛肉块（219,000 越南盾）——边烤边看复古小火车驶过，Google 评分 4.8 星。",
   "tags": []
  },
  {

@@ -34,7 +34,10 @@
   của khách thì vẫn viết được. Luật R8r chặn câu setup nhắc hoa tươi / nến / hoa hồng — xem bug #39.
 - **Menu:** 77 món trong `data/menu-data.js` (đếm 26/12/2026, sau khi bỏ 2 món ngừng bán) → viết "hơn 70 món".
   Đồng bộ theo menu in 26 trang ngày 04/08/2026 — sếp Tuấn xác nhận **bản in là chuẩn** cho tên món; **giá thì theo máy tính tiền** (sếp chốt 17/12/2026).
-  - **GIÁ ĐÚNG — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K.**
+  - **GIÁ MỚI — sếp chốt 01/01/2027 10:14, đổi 32 món** (Kobe 219K · Okachi 234K · Ba Chỉ Bò Cuộn Kim Châm 139K · Sườn Cay Thái Lan 262K · Tôm Chiên
+    Trứng Muối 162K · Lẩu Gà Lá É 310K · Lẩu Hải Sản 330K · Lẩu Cá Tầm 340K… đủ bảng ở `data/menu-data.js`). Món không có trong đợt này giữ giá, vd Cá Tầm Rang Muối
+    200K · Ba Chỉ Heo Hàn Quốc 170K · Khoai Lang Kén 70K. Các mốc giá ghi bên dưới là LỊCH SỬ, đừng sửa ngược về.
+  - **Giá trước 01/01/2027 — sếp chốt 21/10/2026: Cá Tầm Rang Muối 200K · Sườn Cay Thái Lan 260K · Tôm Chiên Trứng Muối 160K.**
     (Ốc Nhồi Thịt 165K lúc đó còn bán, NGỪNG từ 26/12/2026.) Khớp máy tính tiền (`menu_items` id 8/9/10 = 200/260/160, id 6 Ốc 165K đang bật) + phiếu
     order giấy (`SLIP_MENU` mã 04/06/07/08) + thực đơn Google Maps. Mục Best Seller nay 10 món (3 món bò).
   - Giá 3 món này đã LẬT nhiều lần: 11/08 → 200/260/160 · 14/10 → 199/259/158 (theo trang in 4 mới, thêm Gỏi Sứa 159K) ·

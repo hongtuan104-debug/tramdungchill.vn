@@ -342,7 +342,7 @@ const BLOG_ARTICLES = [
 <strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 7 km<br>
 <strong>Giờ mở cửa:</strong> 15:00 - 23:00<br>
 <strong>Cảnh:</strong> tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30 (mốc tham khảo)</p>
-<p>Quán có hơn 70 món tính cả đồ uống, <strong>gọi món lẻ, không buffet và không combo cố định</strong>. Món signature là bò tảng nướng phô mai trứng muối 209K. Phần lẩu có ba nồi: gà lá é 300K, hải sản 320K, cá tầm 320K — nồi chia cho cả bàn nên nhóm càng đông thì chia đầu người càng nhẹ. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. Quán nhận chuyển khoản và QR, có WiFi mạnh, bãi đỗ miễn phí cho xe máy và ô tô con.</p>
+<p>Quán có hơn 70 món tính cả đồ uống, <strong>gọi món lẻ, không buffet và không combo cố định</strong>. Món signature là bò tảng nướng phô mai trứng muối 219K. Phần lẩu có ba nồi: gà lá é 310K, hải sản 330K, cá tầm 340K — nồi chia cho cả bàn nên nhóm càng đông thì chia đầu người càng nhẹ. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. Quán nhận chuyển khoản và QR, có WiFi mạnh, bãi đỗ miễn phí cho xe máy và ô tô con.</p>
 <p><strong>Cách gọi cho tiết kiệm:</strong> một nồi lẩu cho cả bàn, thêm vài món nướng và rau, ăn hết rồi gọi tiếp — vì gọi lẻ nên bạn chủ động hoàn toàn phần chi. Lưu ý quán không giữ bàn view, muốn chỗ nhìn thoáng thì đến sớm.</p>
 <img src="assets/images/blog/nhom-ban-an-nuong-da-lat-buoi-toi.webp" alt="Nhóm bạn nâng ly bên bàn gỗ dài bày lẩu và đồ nướng ở Trạm Dừng Chill buổi tối, phía sau khách giơ điện thoại chụp toa tàu sáng đèn dưới lan can, xa hơn là nhà lồng lên đèn" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>👉 <a href="/#booking"><strong>Xem menu &amp; đặt bàn</strong></a></p>
@@ -456,7 +456,7 @@ const BLOG_ARTICLES = [
 
 <h3>1. Nướng BBQ ngoài trời ngắm biển sao nhà lồng</h3>
 <p>Kiểu này chỉ có ở khu ngoại ô, nơi còn nhìn thấy thung lũng. <a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở cửa 15:00–23:00. Ngồi đây có ba thứ để ngắm nối tiếp nhau: tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, rồi biển sao nhà lồng lên đèn từ khoảng 18h30 — đều là mốc tham khảo, tuỳ mùa.</p>
-<p>Đồ ăn: hơn 70 món gọi lẻ, không buffet, không combo cố định, 150.000đ–400.000đ/người đã gồm VAT. Món signature Bò Tảng Nướng Phô Mai Trứng Muối 209K; lẩu có gà lá é 300K, hải sản 320K, cá tầm 320K. Xem trước ở <a href="menu.html">trang menu</a>.</p>
+<p>Đồ ăn: hơn 70 món gọi lẻ, không buffet, không combo cố định, 150.000đ–400.000đ/người đã gồm VAT. Món signature Bò Tảng Nướng Phô Mai Trứng Muối 219K; lẩu có gà lá é 310K, hải sản 330K, cá tầm 340K. Xem trước ở <a href="menu.html">trang menu</a>.</p>
 
 <h3>2. Kiểu quán lẩu trong phố</h3>
 <p>Quanh khu trung tâm và dọc đường Phan Đình Phùng có nhiều quán lẩu, nhiều nơi có ban công nhìn ra phố đêm. <strong>Ưu:</strong> gần chỗ nghỉ, ăn xong đi bộ về được. <strong>Nhược:</strong> không có view thiên nhiên, và giờ cao điểm thì chật. Đi đông nên gọi hỏi trước.</p>
@@ -616,7 +616,7 @@ const BLOG_ARTICLES = [
 
 <h2>Trạm Dừng Chill — nướng than, bia lạnh và ba khoảnh khắc trong một tối</h2>
 <p>Nói trước cho sòng phẳng: <a href="/">Trạm Dừng Chill</a> là quán của tụi em, nên phần này là mô tả chứ không phải bình chọn. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở cửa 15:00–23:00.</p>
-<p>Đồ nhắm gọi lẻ từng món, <strong>không buffet, không combo cố định</strong>, nên nhóm ít người vẫn gọi vừa bụng. Vài món hay đi cùng bia: xúc xích Đức nướng 20K, khoai tây chiên 70K, chả ram tôm đất 95K, chân gà nướng muối ớt 105K, bò lúc lắc 160K. Muốn có một món "trục" cho cả bàn thì lấy <strong>bò tảng nướng phô mai trứng muối 209K</strong>; trời lạnh quá thì kéo thêm nồi lẩu — lẩu gà lá é 300K, lẩu hải sản 320K, lẩu cá tầm 320K. Bia có Sài Gòn Lager 19K, Sài Gòn Xanh 26K, Heineken lùn 27K, Tiger Bạc 28K; ai không uống bia thì có rượu mơ, soju hoặc vang chai 750ml 190K–210K. Tính chung khoảng <strong>150.000đ–400.000đ/người, đã gồm VAT</strong>. Cả thực đơn hơn 70 món, xem trước ở <a href="menu.html">trang menu</a> cho dễ tính tiền.</p>
+<p>Đồ nhắm gọi lẻ từng món, <strong>không buffet, không combo cố định</strong>, nên nhóm ít người vẫn gọi vừa bụng. Vài món hay đi cùng bia: xúc xích Đức nướng 20K, khoai tây chiên 72K, chả ram tôm đất 97K, chân gà nướng muối ớt 107K, bò lúc lắc 165K. Muốn có một món "trục" cho cả bàn thì lấy <strong>bò tảng nướng phô mai trứng muối 219K</strong>; trời lạnh quá thì kéo thêm nồi lẩu — lẩu gà lá é 310K, lẩu hải sản 330K, lẩu cá tầm 340K. Bia có Sài Gòn Lager 19K, Sài Gòn Xanh 26K, Heineken lùn 27K, Tiger Bạc 28K; ai không uống bia thì có rượu mơ, soju hoặc vang chai 750ml 190K–210K. Tính chung khoảng <strong>150.000đ–400.000đ/người, đã gồm VAT</strong>. Cả thực đơn hơn 70 món, xem trước ở <a href="menu.html">trang menu</a> cho dễ tính tiền.</p>
 <p>Phần view: đoàn tàu cổ tuyến Đà Lạt – Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, nhà lồng lên đèn từ 18h30 — mấy mốc giờ này chỉ để tham khảo, tuỳ mùa và tuỳ thời tiết. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, nhận chuyển khoản/QR, đón cả thú cưng, thỉnh thoảng có nghệ sĩ thổi saxophone. Google hiện ghi 4,8/5 với 7.344 lượt đánh giá.</p>
 <img src="assets/images/blog/quan-nuong-da-lat-dong-khach-ve-dem.webp" alt="Khu bàn gỗ đông khách buổi tối dưới chữ đèn trạm dừng chill trên vách gỗ, khách giơ điện thoại chụp toa tàu sáng đèn ngay sát lan can" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -811,7 +811,7 @@ const BLOG_ARTICLES = [
 
 <h2>Sau cà phê thì ăn gì?</h2>
 <p>Cà phê xong buổi chiều thì tối nên đi nướng — trời lạnh mà ngồi bên bếp than là hợp nhất. <a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở từ 15:00 đến 23:00. Nghĩa là bạn có thể lên sớm, gọi đồ uống ngồi ngắm hoàng hôn từ khoảng 16h30, rồi ở lại ăn luôn bữa tối — vừa cà phê chiều vừa dinner trong một chỗ. Trong khung 16h30 – 21h25 có tàu lửa cổ Đà Lạt – Trại Mát chạy dưới chân quán, và từ khoảng 18h30 biển sao nhà lồng dưới thung lũng lên đèn (các mốc giờ đều là tham khảo).</p>
-<p>Menu hơn 70 món, gọi lẻ chứ không buffet, giá 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 209K. Xem trước ở <a href="menu.html">trang menu</a>.</p>
+<p>Menu hơn 70 món, gọi lẻ chứ không buffet, giá 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 219K. Xem trước ở <a href="menu.html">trang menu</a>.</p>
 
 <h2>Kết luận</h2>
 <p>Đà Lạt không thiếu quán cà phê đẹp; chọn đúng <em>kiểu</em> và đúng <em>giờ</em> mới là chuyện đáng bận tâm. Và để khép lại một ngày cho trọn, hãy để dành buổi tối cho bữa nướng có view. <a href="/#booking">Đặt bàn Trạm Dừng Chill</a> — quán nhận đặt trước, tuy nhiên không giữ riêng bàn view nên đến sớm một chút vẫn hơn.</p>`
@@ -995,7 +995,7 @@ const BLOG_ARTICLES = [
 <h3>Ở Trạm Dừng Chill, 150K/người là mức khởi điểm</h3>
 <p><a href="/">Trạm Dừng Chill</a> có mức chi từ <strong>150.000đ đến 400.000đ mỗi người, đã gồm VAT</strong>. Con số 150K là điểm bắt đầu, tức là có nhóm khách ăn quanh mức đó thật. Quán gọi món lẻ, không buffet, không combo cố định — nghĩa là bạn chủ động được hoá đơn, gọi tới đâu tính tới đó, không bị ép một mức chung.</p>
 <p>Với tầm tiền này bạn vẫn ngồi trong không gian có đoàn tàu cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30 và biển sao nhà lồng lên đèn từ 18h30 (đều là mốc tham khảo, tuỳ mùa). Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00-23:00, bãi đỗ miễn phí cho xe máy lẫn ô tô con, WiFi mạnh.</p>
-<p><strong>Cách gọi cho gọn ví:</strong> một món nướng chính, thêm rau và đồ ăn kèm, uống nước bình thường thay vì gọi liên tục đồ uống. Muốn thử món signature <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong> thì đi nhóm rồi chia nhau, phần đó khá đầy đặn.</p>
+<p><strong>Cách gọi cho gọn ví:</strong> một món nướng chính, thêm rau và đồ ăn kèm, uống nước bình thường thay vì gọi liên tục đồ uống. Muốn thử món signature <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong> thì đi nhóm rồi chia nhau, phần đó khá đầy đặn.</p>
 <img src="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp" alt="Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 <h2>Ba kiểu quán nướng bình dân ở Đà Lạt</h2>
@@ -1143,7 +1143,7 @@ const BLOG_ARTICLES = [
 <p>Nhưng có một điều cần nói trước: "mở khuya" ở Đà Lạt không giống "mở khuya" ở Sài Gòn hay Hà Nội. Thành phố này ngủ sớm. Nhiều nơi ngừng nhận món khá lâu trước giờ đóng cửa, và mùa vắng khách thì có khi đóng sớm hơn giờ niêm yết. Vì thế bài này không đưa bạn một danh sách tên quán kèm giờ đóng cửa — loại thông tin đó sai rất nhanh. Thay vào đó là cách tự tìm và tự kiểm.</p>
 
 <h3>Trạm Dừng Chill — phục vụ đến 23:00</h3>
-<p><a href="/">Trạm Dừng Chill</a> mở đến 23h hằng đêm, ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km. Từ 18h30, <strong>biển sao nhà lồng</strong> lên đèn, tạo phần nền khá đẹp cho những bức ảnh chụp buổi tối. Menu hơn 70 món gọi lẻ, giá khoảng 150.000đ đến 400.000đ một người đã gồm VAT — đêm lạnh thì gọi đồ nướng kèm một nồi lẩu nóng, gà lá é 300K, hải sản 320K hoặc cá tầm 320K. Xem <a href="menu.html">menu đầy đủ</a>.</p>
+<p><a href="/">Trạm Dừng Chill</a> mở đến 23h hằng đêm, ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km. Từ 18h30, <strong>biển sao nhà lồng</strong> lên đèn, tạo phần nền khá đẹp cho những bức ảnh chụp buổi tối. Menu hơn 70 món gọi lẻ, giá khoảng 150.000đ đến 400.000đ một người đã gồm VAT — đêm lạnh thì gọi đồ nướng kèm một nồi lẩu nóng, gà lá é 310K, hải sản 330K hoặc cá tầm 340K. Xem <a href="menu.html">menu đầy đủ</a>.</p>
 <p><strong>Mẹo canh giờ:</strong> đến khoảng 20h đến 20h30 là vừa đẹp — nhà lồng đã lên đèn, bạn có đủ thời gian ăn thong thả, khoảng 22h30 xong xuôi thì về tới khách sạn vẫn còn sớm. Muốn xem đủ cả ba lớp cảnh thì đến sớm hơn: tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, rồi nhà lồng lên đèn. Đây đều là mốc tham khảo.</p>
 <img src="assets/images/blog/hai-san-view-nha-long-da-lat-ve-dem.webp" alt="Cô gái mặc áo lông trắng nâng khay hải sản bên bàn lẩu nướng ở Trạm Dừng Chill buổi tối, phía sau là thung lũng nhà lồng lấp lánh đèn" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -1194,8 +1194,8 @@ const BLOG_ARTICLES = [
 <p>Bài này cố tình không liệt kê tên quán. Danh sách tên trên mạng đổi liên tục, quán mở quán đóng, mà chất lượng đồ biển thì thay đổi theo từng đợt nhập hàng chứ không theo cái tên. Thay vào đó, mình nói về <strong>các kiểu quán nướng hải sản Đà Lạt</strong> đang có và cách bạn tự kiểm tra khi đã ngồi xuống bàn.</p>
 
 <h3>Trạm Dừng Chill có gì liên quan tới đồ biển?</h3>
-<p>Nói thẳng trước cho khỏi mất công: <a href="/">Trạm Dừng Chill</a> không phải quán chuyên hải sản. Bên mình là quán nướng than hoa gọi món lẻ, hơn 70 món tính cả đồ ăn lẫn đồ uống, không buffet và không combo cố định. Món signature của quán là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>.</p>
-<p>Phần liên quan tới đồ biển rõ nhất ở đây là <strong>nồi lẩu hải sản 320K</strong> — một trong ba nồi lẩu của quán, cùng với lẩu gà lá é 300K và lẩu cá tầm 320K. Còn cụ thể hôm nay bếp có gì nướng được, bạn cứ mở <a href="menu.html">menu</a> xem trước hoặc hỏi thẳng bạn phục vụ, đừng tin mô tả chép qua chép lại trên mạng.</p>
+<p>Nói thẳng trước cho khỏi mất công: <a href="/">Trạm Dừng Chill</a> không phải quán chuyên hải sản. Bên mình là quán nướng than hoa gọi món lẻ, hơn 70 món tính cả đồ ăn lẫn đồ uống, không buffet và không combo cố định. Món signature của quán là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>.</p>
+<p>Phần liên quan tới đồ biển rõ nhất ở đây là <strong>nồi lẩu hải sản 330K</strong> — một trong ba nồi lẩu của quán, cùng với lẩu gà lá é 310K và lẩu cá tầm 340K. Còn cụ thể hôm nay bếp có gì nướng được, bạn cứ mở <a href="menu.html">menu</a> xem trước hoặc hỏi thẳng bạn phục vụ, đừng tin mô tả chép qua chép lại trên mạng.</p>
 <p><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt · <strong>Giờ mở cửa:</strong> 15:00-23:00 · <strong>Mức chi:</strong> 150.000đ-400.000đ mỗi người, đã gồm VAT · 4,8 sao với 7.344 lượt đánh giá trên Google.</p>
 <img src="assets/images/blog/quan-nuong-da-lat-dong-khach-ve-dem.webp" alt="Khu bàn gỗ đông khách buổi tối dưới chữ đèn trạm dừng chill trên vách gỗ, khách giơ điện thoại chụp toa tàu sáng đèn ngay sát lan can" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -1241,7 +1241,7 @@ const BLOG_ARTICLES = [
 
 <h3>Trạm Dừng Chill — ngoài trời, cảnh đổi từ chiều tới tối</h3>
 <p><a href="/">Trạm Dừng Chill</a> nằm ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, mở cửa 15:00-23:00. Quán là không gian ngoài trời nhìn ra thung lũng nhà lồng: tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, tới 18h30 thì biển sao nhà lồng lên đèn. Ba mốc giờ này chỉ là tham khảo, tuỳ hôm trời và tuỳ lịch tàu — nhưng ngồi từ chiều tới tối thì cả nhóm xem được gần như trọn cả ba lớp cảnh mà không phải di chuyển đi đâu.</p>
-<p>Menu hơn 70 món tính cả đồ uống, <strong>gọi món lẻ, không buffet và không có combo cố định</strong>. Với nhóm đông thì cách này lại tiện: gọi từng đợt, ăn hết đợt này gọi tiếp đợt sau, đỡ thừa đồ và ai kén ăn vẫn gọi được món riêng. Món signature là bò tảng nướng phô mai trứng muối 209K. Có ba nồi lẩu cho nhóm muốn thêm nước nóng giữa trời lạnh: gà lá é 300K, hải sản 320K, cá tầm 320K. Mức chi phổ biến 150.000đ-400.000đ/người, đã gồm VAT. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, nhận chuyển khoản và QR nên chia tiền nhóm cũng nhanh gọn. Trên Google quán đang 4,8 sao với 7.344 lượt đánh giá.</p>
+<p>Menu hơn 70 món tính cả đồ uống, <strong>gọi món lẻ, không buffet và không có combo cố định</strong>. Với nhóm đông thì cách này lại tiện: gọi từng đợt, ăn hết đợt này gọi tiếp đợt sau, đỡ thừa đồ và ai kén ăn vẫn gọi được món riêng. Món signature là bò tảng nướng phô mai trứng muối 219K. Có ba nồi lẩu cho nhóm muốn thêm nước nóng giữa trời lạnh: gà lá é 310K, hải sản 330K, cá tầm 340K. Mức chi phổ biến 150.000đ-400.000đ/người, đã gồm VAT. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, nhận chuyển khoản và QR nên chia tiền nhóm cũng nhanh gọn. Trên Google quán đang 4,8 sao với 7.344 lượt đánh giá.</p>
 <p><strong>Lưu ý khi đi nhóm:</strong> báo trước số người để quán còn xếp bàn. Quán không nhận giữ bàn view, nên muốn chỗ nhìn thoáng thì cứ đến sớm một chút. Nhóm nào có sinh nhật hay kỷ niệm thì nói trước, quán setup hoa trang trí và bảng chúc mừng miễn phí.</p>
 <img src="assets/images/blog/nhom-ban-an-nuong-da-lat-buoi-toi.webp" alt="Nhóm bạn nâng ly bên bàn gỗ dài bày lẩu và đồ nướng ở Trạm Dừng Chill buổi tối, phía sau khách giơ điện thoại chụp toa tàu sáng đèn dưới lan can, xa hơn là nhà lồng lên đèn" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>👉 <a href="/#booking"><strong>Đặt bàn cho nhóm ngay</strong></a></p>
@@ -1354,7 +1354,7 @@ const BLOG_ARTICLES = [
 </ul>
 
 <h2>Gọi món thế nào cho hợp trời lạnh</h2>
-<p>Kinh nghiệm chung: đừng gọi hết một lượt. Gọi vài món nướng ăn trước cho nóng, rồi khi trời bắt đầu lạnh thì thêm một nồi lẩu. Ở <a href="/">Trạm Dừng Chill</a> có ba nồi lẩu — gà lá é 300K, hải sản 320K, cá tầm 320K — và món signature Bò Tảng Nướng Phô Mai Trứng Muối 209K. Danh sách đầy đủ hơn 70 món ở <a href="menu.html">trang menu</a>. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, đón thú cưng, nhận chuyển khoản và QR.</p>
+<p>Kinh nghiệm chung: đừng gọi hết một lượt. Gọi vài món nướng ăn trước cho nóng, rồi khi trời bắt đầu lạnh thì thêm một nồi lẩu. Ở <a href="/">Trạm Dừng Chill</a> có ba nồi lẩu — gà lá é 310K, hải sản 330K, cá tầm 340K — và món signature Bò Tảng Nướng Phô Mai Trứng Muối 219K. Danh sách đầy đủ hơn 70 món ở <a href="menu.html">trang menu</a>. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, đón thú cưng, nhận chuyển khoản và QR.</p>
 
 <h2>Kết luận</h2>
 <p>Khu <strong>hồ Tuyền Lâm</strong> có nhiều kiểu quán nướng view hồ để chọn, mỗi kiểu một điểm mạnh. Còn nếu muốn buổi tối có thứ khác để ngắm ngoài mặt nước, hãy chạy ngược về hướng Xuân Trường và <a href="/#booking">đặt bàn Trạm Dừng Chill</a>. Lưu ý quán không nhận giữ riêng bàn view, vị trí tuỳ tình hình hôm đó — cứ đến sớm là chắc ăn nhất.</p>`
@@ -1435,7 +1435,7 @@ const BLOG_ARTICLES = [
 
 <h3>Kiểu 1: Khu bàn ngoài trời tách nhau — riêng mà vẫn có cảnh</h3>
 <p><a href="/">Trạm Dừng Chill</a> thuộc kiểu này. Quán <strong>không có phòng kín</strong>, mà là không gian ngoài trời với các bàn đặt cách nhau, hướng ra thung lũng nhà lồng. Đổi lại phần "kín", bạn được phần cảnh: tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30 — các mốc giờ đều là tham khảo.</p>
-<p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, mở 15:00-23:00. Menu hơn 70 món kể cả đồ uống, gọi món lẻ, không buffet và không combo cố định; món signature là bò tảng nướng phô mai trứng muối 209K, có ba nồi lẩu gà lá é 300K, hải sản 320K, cá tầm 320K. Mức chi 150.000đ-400.000đ/người đã gồm VAT. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá.</p>
+<p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, mở 15:00-23:00. Menu hơn 70 món kể cả đồ uống, gọi món lẻ, không buffet và không combo cố định; món signature là bò tảng nướng phô mai trứng muối 219K, có ba nồi lẩu gà lá é 310K, hải sản 330K, cá tầm 340K. Mức chi 150.000đ-400.000đ/người đã gồm VAT. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá.</p>
 <p><strong>Điểm cần biết trước:</strong> vì là không gian mở nên quán không nhận giữ bàn view, ai đến trước ngồi trước. Nếu bạn đang tính chuyện bất ngờ, quán có setup sinh nhật/kỷ niệm miễn phí gồm hoa trang trí và bảng chúc mừng — nhắn trước để chuẩn bị. Quán cũng có nhạc sống với nghệ sĩ thổi saxophone, WiFi mạnh, bãi đỗ miễn phí cho xe máy và ô tô con, đón cả thú cưng.</p>
 <img src="assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp" alt="Khách ngồi bàn gỗ bên lan can buổi tối, ngay dưới là toa tàu Dalat Plateau Rail Road viền đèn vàng, xa hơn là mái nhà lồng sáng đèn trong thung lũng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>👉 <a href="/#booking"><strong>Nhắn trước khi tới</strong></a></p>
@@ -1924,7 +1924,7 @@ const BLOG_ARTICLES = [
 
 <h2>Hai người thì gọi bao nhiêu là vừa</h2>
 <p>Đây là chỗ các cặp hay gọi thừa, vì đói bụng lúc mở menu. Công thức đơn giản: <strong>một món nướng chính + một món nhẹ + một phần rau + đồ uống</strong>, ăn hết rồi gọi tiếp nếu còn thèm. Đồ nướng no chậm nhưng no lâu, gọi hết một lượt là chắc chắn thừa.</p>
-<p>Ví dụ áp vào thực đơn Trạm Dừng Chill cho hai người: Bò Tảng Nướng Phô Mai Trứng Muối 209K làm món chính, thêm Chân Gà Nướng Muối Ớt 105K hoặc Khoai Lang Kén 70K cho vui miệng, Rau Thêm 20K, và hai ly trà — Trà Đào Cam Sả 44K hoặc Trà Hoa Cúc Táo Đỏ 39K nếu trời lạnh. Muốn no chắc thì đổi món chính sang một nồi lẩu, nhưng lẩu hợp từ ba người trở lên hơn.</p>
+<p>Ví dụ áp vào thực đơn Trạm Dừng Chill cho hai người: Bò Tảng Nướng Phô Mai Trứng Muối 219K làm món chính, thêm Chân Gà Nướng Muối Ớt 107K hoặc Khoai Lang Kén 70K cho vui miệng, Rau Thêm 20K, và hai ly trà — Trà Đào Cam Sả 44K hoặc Trà Hoa Cúc Táo Đỏ 39K nếu trời lạnh. Muốn no chắc thì đổi món chính sang một nồi lẩu, nhưng lẩu hợp từ ba người trở lên hơn.</p>
 
 <h2>Mấy chuyện nhỏ dễ làm hỏng buổi hẹn</h2>
 <ul>
@@ -2074,7 +2074,7 @@ const BLOG_ARTICLES = [
 </ul>
 
 <h2>Ăn gì khi ngồi nghe nhạc lâu</h2>
-<p>Ngồi nghe nhạc thì bữa ăn nên kéo dài chứ không nên gọn. Kinh nghiệm là gọi rải ra làm hai đợt: đợt đầu vài món nướng ăn ngay, đợt sau thêm một nồi lẩu cho ấm bụng lúc trời lạnh xuống. Ở <a href="/">Trạm Dừng Chill</a> có hơn 70 món gọi lẻ (không buffet, không combo cố định), giá 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 209K; lẩu có ba loại — gà lá é 300K, hải sản 320K, cá tầm 320K. Danh sách đầy đủ ở <a href="menu.html">trang menu</a>.</p>
+<p>Ngồi nghe nhạc thì bữa ăn nên kéo dài chứ không nên gọn. Kinh nghiệm là gọi rải ra làm hai đợt: đợt đầu vài món nướng ăn ngay, đợt sau thêm một nồi lẩu cho ấm bụng lúc trời lạnh xuống. Ở <a href="/">Trạm Dừng Chill</a> có hơn 70 món gọi lẻ (không buffet, không combo cố định), giá 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 219K; lẩu có ba loại — gà lá é 310K, hải sản 330K, cá tầm 340K. Danh sách đầy đủ ở <a href="menu.html">trang menu</a>.</p>
 <p>Nếu đi kỷ niệm hay sinh nhật thì báo trước, quán setup hoa trang trí và bảng chúc mừng miễn phí — nhắn lúc đặt bàn là được.</p>
 
 <h2>Kết luận</h2>
@@ -2091,7 +2091,7 @@ const BLOG_ARTICLES = [
         featured: false,
         excerpt: "Tìm <strong>bò nướng Đà Lạt</strong> ngon, thịt tươi, giá hợp lý? Bài này chỉ cách phân biệt các kiểu quán bò nướng ở phố núi, chọn phần thịt nào cho hợp, và nướng thế nào để miếng bò không dai.",
         body: `<h2>Bò nướng ở Trạm Dừng Chill — than hoa, view hoàng hôn</h2>
-<p><a href="/">Trạm Dừng Chill</a> có ba món bò nướng chính: <strong>ba chỉ bò cuộn kim châm 137K, bò Kobe nướng tảng phô mai trứng muối 209K và bò Okachi nướng tảng phô mai trứng muối 229K</strong>. Ngoài ra còn bò lúc lắc 160K và mì xào bò 135K cho ai muốn ăn no. Thịt thái vừa gắp, nướng trên than hoa ngay tại bàn.</p>
+<p><a href="/">Trạm Dừng Chill</a> có ba món bò nướng chính: <strong>ba chỉ bò cuộn kim châm 139K, bò Kobe nướng tảng phô mai trứng muối 219K và bò Okachi nướng tảng phô mai trứng muối 234K</strong>. Ngoài ra còn bò lúc lắc 165K và mì xào bò 135K cho ai muốn ăn no. Thịt thái vừa gắp, nướng trên than hoa ngay tại bàn.</p>
 <p>Quán gọi món lẻ, <strong>không buffet, không set combo cố định</strong> — nên hai người có thể chỉ lấy một món bò cộng một món ăn kèm, không bắt buộc phải mua nguyên phần lớn. Tính chung khoảng 150.000đ–400.000đ/người đã gồm VAT. Địa chỉ 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00. Xem đủ hơn 70 món ở <a href="menu.html">trang menu</a>.</p>
 <p>👉 <a href="/#booking">Đặt bàn thưởng thức bò nướng</a></p>
 <img src="assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp" alt="Khách ngồi bàn gỗ bên lan can buổi tối, ngay dưới là toa tàu Dalat Plateau Rail Road viền đèn vàng, xa hơn là mái nhà lồng sáng đèn trong thung lũng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
@@ -2527,7 +2527,7 @@ const BLOG_ARTICLES = [
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường là quán nướng ngoài trời và <strong>đón thú cưng</strong>. Không gian mở nên boss nằm cạnh bàn không vướng lối đi của ai. Quán mở 15:00-23:00, cách trung tâm khoảng 7 km, có bãi đỗ miễn phí cho xe máy và ô tô con — tiện nếu bạn chở pet bằng ô tô.</p>
 <p>👉 <a href="/#booking">Đặt bàn cùng boss</a></p>
 <img src="assets/images/blog/cong-tre-tram-dung-chill-da-lat.webp" alt="Khách tạo dáng ở cổng tre gắn biển Trạm Dừng Chill, bên trong là dãy bàn gỗ và cờ đỏ" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
-<p>Menu <a href="menu.html">hơn 70 món</a>, gọi món lẻ, không buffet và không combo cố định, mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>; trời lạnh thì có lẩu gà lá é 300K, hải sản 320K hoặc cá tầm 320K. Quán hiện 4,8 sao với 7.344 lượt đánh giá trên Google. Ngoài trời có tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30 và nhà lồng đèn lên đèn từ 18h30 — mấy mốc này chỉ để tham khảo.</p>
+<p>Menu <a href="menu.html">hơn 70 món</a>, gọi món lẻ, không buffet và không combo cố định, mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>; trời lạnh thì có lẩu gà lá é 310K, hải sản 330K hoặc cá tầm 340K. Quán hiện 4,8 sao với 7.344 lượt đánh giá trên Google. Ngoài trời có tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30 và nhà lồng đèn lên đèn từ 18h30 — mấy mốc này chỉ để tham khảo.</p>
 
 <h2>2. Các kiểu quán khác thường đón được thú cưng</h2>
 
@@ -2660,7 +2660,7 @@ const BLOG_ARTICLES = [
         excerpt: "Tìm <strong>quán nướng Đà Lạt đẹp chụp hình</strong> để đăng Instagram? Bài này chỉ ra các kiểu không gian BBQ ăn ảnh ở Đà Lạt, kiểu nào hợp máy điện thoại, và mẹo chụp lúc trời tối.",
         body: `<h2>Trạm Dừng Chill — ba khung giờ, ba kiểu ảnh khác nhau</h2>
 <p><a href="/">Trạm Dừng Chill</a> là quán của tụi em, nên em nói thẳng cái gì chụp được: hoàng hôn đổ vàng xuống thung lũng từ khoảng 16h30, đoàn tàu cổ tuyến Đà Lạt – Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, và biển sao nhà lồng lên đèn từ 18h30. Ba mốc này chỉ là tham khảo, lệch vài phút theo mùa và theo thời tiết, nhưng nếu ngồi từ 16h30 thì gần như bắt được cả ba trong một buổi.</p>
-<p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00, gọi món lẻ chứ không buffet. Ảnh đồ ăn thì món dễ lên hình nhất là <strong>bò tảng nướng phô mai trứng muối 209K</strong> lúc phô mai còn chảy, và nồi lẩu bốc khói (gà lá é 300K, hải sản 320K, cá tầm 320K) khi trời đã tối. Quán có WiFi mạnh nên đăng bài tại chỗ không phải chờ.</p>
+<p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00, gọi món lẻ chứ không buffet. Ảnh đồ ăn thì món dễ lên hình nhất là <strong>bò tảng nướng phô mai trứng muối 219K</strong> lúc phô mai còn chảy, và nồi lẩu bốc khói (gà lá é 310K, hải sản 330K, cá tầm 340K) khi trời đã tối. Quán có WiFi mạnh nên đăng bài tại chỗ không phải chờ.</p>
 <p>👉 <a href="/#booking">Đặt bàn check-in</a></p>
 <img src="assets/images/blog/cap-doi-vuon-hoa-tram-dung-chill-da-lat.webp" alt="Cặp đôi đứng giữa vườn hoa trước vách gỗ gắn chữ trạm dừng chill, bên cạnh là biển chỉ đường “Anh sẽ cầu hôn em ở Đà Lạt”" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -2708,7 +2708,7 @@ const BLOG_ARTICLES = [
 <p>Có hai cách phổ biến: <strong>nướng</strong> (gà ướp rồi quay than, da giòn, chấm muối ớt chanh) và <strong>lẩu</strong> (nước dùng ngọt, thả lá é vào sau cùng cho khỏi mất mùi). Người đi hai ba người thường chọn lẩu vì ăn được lâu và ấm; nhóm đông thì gà nướng nguyên con chia ra dễ hơn.</p>
 
 <h2>Ở Trạm Dừng Chill có gì</h2>
-<p>Em nói đúng thực tế cho anh chị khỏi tới nơi rồi hụt: <a href="/">Trạm Dừng Chill</a> <strong>không có gà nướng nguyên con</strong>. Phần gà bên em gồm <strong>lẩu gà lá é 300K</strong>, <strong>chân gà nướng muối ớt 105K</strong> và <strong>cánh gà chiên nước mắm 160K</strong>. Nhóm nào muốn ăn gà lá é đúng nghĩa thì gọi nồi lẩu, còn nhâm nhi vừa nướng vừa ngắm cảnh thì lấy chân gà, cánh gà.</p>
+<p>Em nói đúng thực tế cho anh chị khỏi tới nơi rồi hụt: <a href="/">Trạm Dừng Chill</a> <strong>không có gà nướng nguyên con</strong>. Phần gà bên em gồm <strong>lẩu gà lá é 310K</strong>, <strong>chân gà nướng muối ớt 107K</strong> và <strong>cánh gà chiên nước mắm 160K</strong>. Nhóm nào muốn ăn gà lá é đúng nghĩa thì gọi nồi lẩu, còn nhâm nhi vừa nướng vừa ngắm cảnh thì lấy chân gà, cánh gà.</p>
 <img src="assets/images/blog/co-gai-ngam-hoang-hon-nha-long-da-lat.webp" alt="Cô gái áo đỏ đứng bên lan can ngắm hoàng hôn trên thung lũng nhà lồng, cạnh bàn ăn có bảng chữ viết tay và bình hoa vàng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00, gọi món lẻ chứ không buffet, khoảng 150.000đ–400.000đ/người đã gồm VAT. Ngồi từ chiều thì bắt được tàu cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30 và nhà lồng lên đèn từ 18h30 (giờ tham khảo). Hơn 70 món, xem trước ở <a href="menu.html">trang menu</a>.</p>
 <p>👉 <a href="/#booking">Đặt bàn</a></p>
@@ -2895,7 +2895,7 @@ const BLOG_ARTICLES = [
 
 <h3>Nói trước: Trạm Dừng Chill là nướng kiểu Việt, không phải quán Hàn</h3>
 <p>Để bạn khỏi mất công đi rồi thất vọng: <a href="/">Trạm Dừng Chill</a> là quán nướng than hoa kiểu Việt, không phải Korean BBQ. Không banchan, không buffet, không combo cố định. Bên mình gọi món lẻ, hơn 70 món tính cả đồ ăn lẫn đồ uống, bạn xem trước ở <a href="menu.html">menu</a> là biết chính xác có gì.</p>
-<p>Điểm giống Korean BBQ là cái không khí: bếp ngay tại bàn, cả nhóm ngồi quanh vừa nướng vừa nói chuyện, món ra từ từ nên bữa ăn kéo dài. Còn khác là hương vị và cách ướp. Món signature ở đây là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>, cộng thêm ba nồi lẩu — gà lá é 300K, hải sản 320K, cá tầm 320K — rất hợp để đặt giữa bàn cho ấm.</p>
+<p>Điểm giống Korean BBQ là cái không khí: bếp ngay tại bàn, cả nhóm ngồi quanh vừa nướng vừa nói chuyện, món ra từ từ nên bữa ăn kéo dài. Còn khác là hương vị và cách ướp. Món signature ở đây là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>, cộng thêm ba nồi lẩu — gà lá é 310K, hải sản 330K, cá tầm 340K — rất hợp để đặt giữa bàn cho ấm.</p>
 <img src="assets/images/blog/cap-doi-ngam-hoang-hon-nha-long-da-lat.webp" alt="Cặp đôi tựa lan can gỗ lúc hoàng hôn, phía sau là thung lũng nhà lồng dưới trời mây vàng cam" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00-23:00, mức chi 150.000đ-400.000đ mỗi người đã gồm VAT. Khung cảnh có ba mốc tham khảo: tàu cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30. 👉 <a href="/#booking">Đặt bàn ngay</a></p>
 <img src="assets/images/blog/lau-hai-san-hoang-hon-da-lat.webp" alt="Cô gái mặc áo lông nâng ly bên nồi lẩu và khay hải sản ở Trạm Dừng Chill, trời hoàng hôn cam rực trên thung lũng nhà kính" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
@@ -3086,7 +3086,7 @@ const BLOG_ARTICLES = [
 <p>Riêng ở Đà Lạt món này ăn sướng hơn nơi khác vì thời tiết: ngồi ngoài trời mười mấy độ, tay hơ bếp than, miếng sườn vừa gắp ra còn nóng — cái đó ở đồng bằng không có được.</p>
 
 <h2>Sườn ở Trạm Dừng Chill</h2>
-<p><a href="/">Trạm Dừng Chill</a> có hai món sườn đi theo hai hướng vị khác nhau trong <a href="menu.html">thực đơn</a>: <strong>Sườn Que Nướng 155K</strong> — kiểu que, nướng than ngay tại bàn, bạn tự canh độ chín; và <strong>Sườn Cay Thái Lan 260K</strong> cho ai thích vị cay chua đậm hơn. Ăn kèm thì có Khoai Tây Chiên 70K và Salad Trộn Dầu Giấm 95K để cân lại độ ngậy.</p>
+<p><a href="/">Trạm Dừng Chill</a> có hai món sườn đi theo hai hướng vị khác nhau trong <a href="menu.html">thực đơn</a>: <strong>Sườn Que Nướng 160K</strong> — kiểu que, nướng than ngay tại bàn, bạn tự canh độ chín; và <strong>Sườn Cay Thái Lan 262K</strong> cho ai thích vị cay chua đậm hơn. Ăn kèm thì có Khoai Tây Chiên 72K và Salad Trộn Dầu Giấm 97K để cân lại độ ngậy.</p>
 <p>Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, mở 15:00–23:00. Gọi món lẻ, không buffet và không combo cố định, giá 150.000đ–400.000đ/người đã gồm VAT — nên bạn gọi đúng thứ mình muốn ăn chứ không phải mua kèm.</p>
 <img src="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp" alt="Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>👉 <a href="/#booking">Đặt bàn thưởng thức sườn nướng</a></p>
@@ -3119,7 +3119,7 @@ const BLOG_ARTICLES = [
 </ul>
 
 <h2>Kết luận</h2>
-<p><strong>Sườn nướng Đà Lạt</strong> ngon hay không phần lớn nằm ở chỗ bạn gọi đúng kiểu mình thích và không nướng quá tay. Biết ba kiểu ở trên là đọc menu quán nào cũng đoán được sẽ nhận về cái gì. <a href="/">Trạm Dừng Chill</a> có Sườn Que Nướng 155K nướng than tại bàn và Sườn Cay Thái Lan 260K cho ai thích vị mạnh. <a href="/#booking">Đặt bàn ngay</a>!</p>`
+<p><strong>Sườn nướng Đà Lạt</strong> ngon hay không phần lớn nằm ở chỗ bạn gọi đúng kiểu mình thích và không nướng quá tay. Biết ba kiểu ở trên là đọc menu quán nào cũng đoán được sẽ nhận về cái gì. <a href="/">Trạm Dừng Chill</a> có Sườn Que Nướng 160K nướng than tại bàn và Sườn Cay Thái Lan 262K cho ai thích vị mạnh. <a href="/#booking">Đặt bàn ngay</a>!</p>`
     },
     {
         id: "du-lich-da-lat-tu-sai-gon",
@@ -3280,7 +3280,7 @@ const BLOG_ARTICLES = [
 <h3>Hải sản nướng ở Trạm Dừng Chill</h3>
 <p><a href="/">Trạm Dừng Chill</a> — 111 Huỳnh Tấn Phát, Phường Xuân Trường — hiện chưa có mực nướng trong thực đơn, nhưng có hải sản nướng ngay tại bàn trên than hoa nên khách tự canh được độ chín theo ý mình. Quán gọi món lẻ, không buffet và không combo cố định, nên bạn có thể gọi một phần ăn thử rồi tính tiếp.</p>
 <img src="assets/images/blog/cong-tre-tram-dung-chill-da-lat.webp" alt="Khách tạo dáng ở cổng tre gắn biển Trạm Dừng Chill, bên trong là dãy bàn gỗ và cờ đỏ" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
-<p>Cùng nhóm hải sản trong <a href="menu.html">menu hơn 70 món</a> còn có <strong>Bạch Tuột Nướng 155K</strong>, <strong>Tôm Nướng Muối Ớt 150K</strong> và <strong>Cá Tầm Nướng 162K</strong>. Nhóm đông muốn có món nóng ăn lâu thì gọi <strong>Lẩu Hải Sản 320K</strong>. Mức chi chung khoảng 150.000đ-400.000đ/người đã gồm VAT; quán mở 15:00-23:00 và hiện có 4,8 sao với 7.344 lượt đánh giá trên Google.</p>
+<p>Cùng nhóm hải sản trong <a href="menu.html">menu hơn 70 món</a> còn có <strong>Bạch Tuột Nướng 157K</strong>, <strong>Tôm Nướng Muối Ớt 152K</strong> và <strong>Cá Tầm Nướng 165K</strong>. Nhóm đông muốn có món nóng ăn lâu thì gọi <strong>Lẩu Hải Sản 330K</strong>. Mức chi chung khoảng 150.000đ-400.000đ/người đã gồm VAT; quán mở 15:00-23:00 và hiện có 4,8 sao với 7.344 lượt đánh giá trên Google.</p>
 <p>👉 <a href="/#booking">Đặt bàn ngay</a></p>
 <img src="assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp" alt="Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -3311,7 +3311,7 @@ const BLOG_ARTICLES = [
 <p>Mùa mưa, khoảng tháng 5 tới tháng 10, hàng về đôi khi thất thường, nên hỏi quán hôm nay có mực không trước khi kéo cả nhóm tới. Mùa lạnh cuối năm thì ăn nướng ngoài trời rất đã, nhưng nhớ mang áo khoác và chọn bàn khuất gió. Buổi tối ở khu ngoại ô lạnh sâu hơn trung tâm — cứ mặc dư một lớp cho chắc.</p>
 
 <h2>Kết luận</h2>
-<p><strong>Mực nướng Đà Lạt</strong> ngon hay không nằm ở độ tươi của lô hàng và ở tay người canh bếp, chứ không nằm ở cái tên quán. Nhớ ba thứ: nhìn kỹ trước khi gọi, nướng nhanh tay, ăn ngay lúc nóng. Muốn tự nướng hải sản tại bàn trên than hoa, <a href="/">Trạm Dừng Chill</a> có Tôm Nướng Muối Ớt 150K và Bạch Tuộc Nướng 155K trong menu. <a href="/#booking">Đặt bàn ngay</a>!</p>`
+<p><strong>Mực nướng Đà Lạt</strong> ngon hay không nằm ở độ tươi của lô hàng và ở tay người canh bếp, chứ không nằm ở cái tên quán. Nhớ ba thứ: nhìn kỹ trước khi gọi, nướng nhanh tay, ăn ngay lúc nóng. Muốn tự nướng hải sản tại bàn trên than hoa, <a href="/">Trạm Dừng Chill</a> có Tôm Nướng Muối Ớt 152K và Bạch Tuộc Nướng 157K trong menu. <a href="/#booking">Đặt bàn ngay</a>!</p>`
     },
     {
         id: "quan-nuong-da-lat-khuyen-mai",
@@ -3874,7 +3874,7 @@ const BLOG_ARTICLES = [
 <p>Với <a href="/">Trạm Dừng Chill</a>, bạn nên <a href="/#booking">đặt bàn trước</a> để quán chủ động chuẩn bị, nhất là khi đi nhóm đông. Cần nói rõ: quán <strong>không nhận giữ riêng bàn view</strong> — vị trí tuỳ tình hình thực tế hôm đó, nên nếu quan trọng chuyện chỗ ngồi thì cách chắc chắn nhất vẫn là đến sớm. Có setup sinh nhật, kỷ niệm miễn phí (hoa trang trí, bảng chúc mừng) nếu bạn báo trước lúc đặt.</p>
 
 <h2>Gọi món và giữ ấm</h2>
-<p>Tối tháng 9 xuống còn khoảng 16–18°C, mang áo khoác mỏng là đủ. Bếp than vừa để nướng vừa để sưởi, ngồi gần bếp thì ấm cả buổi. Gọi món nên chia hai đợt: đợt đầu vài món nướng ăn ngay, đợt sau thêm một nồi lẩu khi trời bắt đầu lạnh. Ở Trạm Dừng Chill có ba nồi lẩu — gà lá é 300K, hải sản 320K, cá tầm 320K — và món signature Bò Tảng Nướng Phô Mai Trứng Muối 209K. Toàn bộ hơn 70 món xem ở <a href="menu.html">trang menu</a>.</p>
+<p>Tối tháng 9 xuống còn khoảng 16–18°C, mang áo khoác mỏng là đủ. Bếp than vừa để nướng vừa để sưởi, ngồi gần bếp thì ấm cả buổi. Gọi món nên chia hai đợt: đợt đầu vài món nướng ăn ngay, đợt sau thêm một nồi lẩu khi trời bắt đầu lạnh. Ở Trạm Dừng Chill có ba nồi lẩu — gà lá é 310K, hải sản 330K, cá tầm 340K — và món signature Bò Tảng Nướng Phô Mai Trứng Muối 219K. Toàn bộ hơn 70 món xem ở <a href="menu.html">trang menu</a>.</p>
 
 <h2>Kết luận</h2>
 <p><strong>Quán nướng Đà Lạt tháng 9</strong> không khó chọn, chỉ cần nhớ hai điều: hỏi trước phương án mưa, và đi sớm. Làm được hai điều đó thì tháng 9 là một trong những tháng dễ chịu nhất để ngồi ngoài trời ăn nướng. Ghé <a href="/">Trạm Dừng Chill</a> và <a href="/#booking">đặt bàn hôm nay</a>.</p>`
@@ -3920,7 +3920,7 @@ const BLOG_ARTICLES = [
 
 <h2>Ngày mưa ở Trạm Dừng Chill</h2>
 <p><a href="/">Trạm Dừng Chill</a> nằm ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km về hướng Trại Mát, mở cửa 15:00–23:00. Ngày mưa thì nói thật: hoàng hôn từ khoảng 16h30 coi như mất, tàu lửa cổ Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25 cũng khó ngắm cho đã. Nhưng biển sao nhà lồng lên đèn từ khoảng 18h30 thì mưa hay nắng vẫn sáng, mà nhìn qua màn mưa lại mờ ảo hơn ngày thường. Các mốc giờ này chỉ để tham khảo, không phải lịch cố định.</p>
-<p>Quán gọi món lẻ, không buffet và không combo cố định — hơn 70 món trong <a href="menu.html">thực đơn</a>, giá 150.000đ–400.000đ/người đã gồm VAT. Trời lạnh thì ba nồi lẩu là hợp nhất: lẩu gà lá é 300K, lẩu hải sản 320K, lẩu cá tầm 320K. Muốn có món nướng cho đủ vị thì thêm Bò Tảng Nướng Phô Mai Trứng Muối 209K.</p>
+<p>Quán gọi món lẻ, không buffet và không combo cố định — hơn 70 món trong <a href="menu.html">thực đơn</a>, giá 150.000đ–400.000đ/người đã gồm VAT. Trời lạnh thì ba nồi lẩu là hợp nhất: lẩu gà lá é 310K, lẩu hải sản 330K, lẩu cá tầm 340K. Muốn có món nướng cho đủ vị thì thêm Bò Tảng Nướng Phô Mai Trứng Muối 219K.</p>
 <p>Trước khi đi vào hôm mưa, gọi <strong>0989.765.070</strong> hỏi xem khu nào còn chỗ rồi hãy xuất phát. Bãi đỗ xe máy và ô tô con miễn phí, quán đón cả thú cưng, WiFi mạnh nếu bạn cần ngồi lâu chờ tạnh. <a href="/#booking"><strong>Đặt bàn tại đây</strong></a>.</p>`
     },
     {
@@ -3962,7 +3962,7 @@ const BLOG_ARTICLES = [
 <img src="assets/images/blog/cong-tron-hoang-hon-da-lat.webp" alt="Cô gái đứng giữa cổng tròn gắn chữ đèn trạm dừng chill, hai bên là luống hoa đỏ và cẩm tú cầu, trời hoàng hôn tím hồng phía sau" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 <h2>Gợi ý gọi món cho hai người</h2>
-<p>Vì bên em gọi lẻ chứ không có set cố định, anh chị tự ghép được. Một cách ghép quen thuộc cho hai người: <strong>bò tảng nướng phô mai trứng muối 209K</strong> làm món chính, thêm <strong>chả ram tôm đất 95K</strong> hoặc <strong>chân gà nướng muối ớt 105K</strong> nhấm nháp, một đĩa <strong>salad trộn dầu giấm 95K</strong> cho đỡ ngán, và nếu muốn nâng ly thì có vang chai 750ml 190K–210K. Trời lạnh thì đổi hướng: một nồi <strong>lẩu gà lá é 300K</strong> ngồi ăn từ từ cũng vừa đủ hai người. Mặt bằng chung khoảng 150.000đ–400.000đ/người đã gồm VAT, còn gọi thêm rượu thì cộng riêng. Cả thực đơn hơn 70 món, xem trước ở <a href="menu.html">trang menu</a>.</p>
+<p>Vì bên em gọi lẻ chứ không có set cố định, anh chị tự ghép được. Một cách ghép quen thuộc cho hai người: <strong>bò tảng nướng phô mai trứng muối 219K</strong> làm món chính, thêm <strong>chả ram tôm đất 97K</strong> hoặc <strong>chân gà nướng muối ớt 107K</strong> nhấm nháp, một đĩa <strong>salad trộn dầu giấm 97K</strong> cho đỡ ngán, và nếu muốn nâng ly thì có vang chai 750ml 190K–210K. Trời lạnh thì đổi hướng: một nồi <strong>lẩu gà lá é 310K</strong> ngồi ăn từ từ cũng vừa đủ hai người. Mặt bằng chung khoảng 150.000đ–400.000đ/người đã gồm VAT, còn gọi thêm rượu thì cộng riêng. Cả thực đơn hơn 70 món, xem trước ở <a href="menu.html">trang menu</a>.</p>
 <p>Đặt trước vài ngày để bên em kịp chuẩn bị hoa và bảng chúc mừng. Tại <a href="/">Trạm Dừng Chill</a>, anh chị chỉ cần báo là kỷ niệm ngày cưới — phần setup hoa trang trí, bảng chúc mừng là <strong>miễn phí</strong>. <a href="/#booking"><strong>Đặt bàn ngay</strong></a> để tụi em sắp xếp chỗ ngồi phù hợp nhất có thể trong hôm đó.</p>`
     },
     {
@@ -4052,7 +4052,7 @@ const BLOG_ARTICLES = [
 <h2>Trạm Dừng Chill hợp với gia đình có trẻ nhỏ ở điểm nào</h2>
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km. Không gian rộng và thoáng, có bãi đỗ miễn phí cho cả xe máy lẫn ô tô con nên không phải gửi xe xa rồi bế con đi bộ. Quán mở cửa 15:00 đến 23:00.</p>
 <p>Thứ trẻ con thích nhất ở đây thường không phải đồ ăn mà là cái nhìn thấy: đoàn tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, rồi biển sao nhà lồng lên đèn từ 18h30. Đây đều là mốc tham khảo, tàu có thể sớm muộn đôi chút, nhưng khúc tàu chạy qua gần như lần nào cũng làm các bé đứng bật dậy.</p>
-<p>Menu hơn 70 món gọi lẻ, không buffet và không combo cố định — với gia đình có trẻ nhỏ thì đây là điểm tiện, vì bạn gọi đúng thứ bé ăn được mà không phải trả tiền cho cả một set. Vài món không cay để gọi cho bé: Cơm Chiên Cao Nguyên 140K, Mì Xào Bò 135K, Khoai Tây Chiên 70K, Khoai Lang Kén 70K, Xúc Xích Đức Nướng 20K. Người lớn thì gọi Bò Tảng Nướng Phô Mai Trứng Muối 209K hoặc một nồi lẩu gà lá é 300K cho ấm. Xem <a href="menu.html">menu đầy đủ</a> trước khi đi để đỡ mất thời gian ở quán. <a href="/#booking">Đặt bàn gia đình →</a></p>
+<p>Menu hơn 70 món gọi lẻ, không buffet và không combo cố định — với gia đình có trẻ nhỏ thì đây là điểm tiện, vì bạn gọi đúng thứ bé ăn được mà không phải trả tiền cho cả một set. Vài món không cay để gọi cho bé: Cơm Chiên Cao Nguyên 140K, Mì Xào Bò 135K, Khoai Tây Chiên 72K, Khoai Lang Kén 70K, Xúc Xích Đức Nướng 20K. Người lớn thì gọi Bò Tảng Nướng Phô Mai Trứng Muối 219K hoặc một nồi lẩu gà lá é 310K cho ấm. Xem <a href="menu.html">menu đầy đủ</a> trước khi đi để đỡ mất thời gian ở quán. <a href="/#booking">Đặt bàn gia đình →</a></p>
 <p>Quán đón thú cưng, WiFi khỏe, nhận chuyển khoản và QR, và có setup sinh nhật hoặc kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng — tiện nếu chuyến đi trùng sinh nhật bé. Nói thẳng phần quán không có, để bạn khỏi kỳ vọng nhầm: không có khu vui chơi riêng cho trẻ, không có món chay, không buffet và không nhận giữ riêng bàn view.</p>
 
 <h2>Mẹo đi ăn nướng với trẻ nhỏ ở Đà Lạt</h2>
@@ -4111,7 +4111,7 @@ const BLOG_ARTICLES = [
 <ul>
 <li><strong>Giá:</strong> khoảng 150.000đ đến 400.000đ một người, đã gồm VAT.</li>
 <li><strong>View:</strong> tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30 — đều là mốc tham khảo.</li>
-<li><strong>Đồ ăn:</strong> hơn 70 món tính cả đồ uống, gọi món lẻ, không buffet và không combo cố định. Món ký tên là Bò Tảng Nướng Phô Mai Trứng Muối 209K. Có ba nồi lẩu: gà lá é 300K, hải sản 320K, cá tầm 320K. Xem <a href="menu.html">menu đầy đủ</a>.</li>
+<li><strong>Đồ ăn:</strong> hơn 70 món tính cả đồ uống, gọi món lẻ, không buffet và không combo cố định. Món ký tên là Bò Tảng Nướng Phô Mai Trứng Muối 219K. Có ba nồi lẩu: gà lá é 310K, hải sản 330K, cá tầm 340K. Xem <a href="menu.html">menu đầy đủ</a>.</li>
 <li><strong>Dịch vụ:</strong> setup sinh nhật và kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng; nhạc sống với nghệ sĩ thổi saxophone; WiFi mạnh; nhận chuyển khoản và QR.</li>
 <li><strong>Không gian và đi lại:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km; bãi đỗ miễn phí cho xe máy và ô tô con; đón thú cưng. Mở cửa 15:00 đến 23:00.</li>
 <li><strong>Đánh giá bên thứ ba:</strong> 4,8 sao với 7.344 lượt đánh giá trên Google — con số này bạn tự kiểm được, không cần tin lời chúng tôi.</li>
@@ -4286,7 +4286,7 @@ const BLOG_ARTICLES = [
 <h3>Kiểu nhìn xuống thung lũng nhà lồng</h3>
 <p>Ban ngày là những mái nhà kính xếp lớp, tối đến thì đèn trong nhà lồng bật lên tạo mảng sáng trải dài dưới chân đồi. Đây là cảnh đặc trưng nhất của Đà Lạt, khó thấy ở nơi khác.</p>
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, thuộc kiểu này: không gian ngoài trời hướng thẳng ra thung lũng. Cảnh ở đây đi theo trình tự trong một buổi tối — tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, rồi biển sao nhà lồng lên đèn từ 18h30. Tất cả đều là mốc tham khảo, tuỳ thời tiết và tuỳ lịch tàu, nên cứ coi đoạn tàu chạy là phần thưởng thêm chứ đừng canh giờ.</p>
-<p>Quán mở 15:00-23:00, menu hơn 70 món kể cả đồ uống, gọi món lẻ, không buffet và không combo cố định; món signature là bò tảng nướng phô mai trứng muối 209K, ba nồi lẩu gà lá é 300K, hải sản 320K, cá tầm 320K. Mức chi 150.000đ-400.000đ/người đã gồm VAT, Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. <strong>Quán không nhận giữ bàn view</strong> — muốn chỗ nhìn thoáng thì đến sớm, ai tới trước ngồi trước. <a href="/#booking">Đặt bàn →</a></p>
+<p>Quán mở 15:00-23:00, menu hơn 70 món kể cả đồ uống, gọi món lẻ, không buffet và không combo cố định; món signature là bò tảng nướng phô mai trứng muối 219K, ba nồi lẩu gà lá é 310K, hải sản 330K, cá tầm 340K. Mức chi 150.000đ-400.000đ/người đã gồm VAT, Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. <strong>Quán không nhận giữ bàn view</strong> — muốn chỗ nhìn thoáng thì đến sớm, ai tới trước ngồi trước. <a href="/#booking">Đặt bàn →</a></p>
 <img src="assets/images/blog/quan-nuong-da-lat-dong-khach-ve-dem.webp" alt="Khu bàn gỗ đông khách buổi tối dưới chữ đèn trạm dừng chill trên vách gỗ, khách giơ điện thoại chụp toa tàu sáng đèn ngay sát lan can" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 <h3>Kiểu trên đỉnh đồi, nhìn được nhiều hướng</h3>
@@ -4440,7 +4440,7 @@ const BLOG_ARTICLES = [
 
 <h2>Trạm Dừng Chill trong đêm cuối tháng 10</h2>
 <p><a href="/">Trạm Dừng Chill</a> là quán ngoài trời ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00. Tối xuống, nhà lồng lên đèn từ khoảng 18h30 (giờ tham khảo), sương từ thung lũng dâng lên — không cần trang trí gì thì cũng đã đúng tông của đêm này.</p>
-<p>Em nói rõ để anh chị khỏi trông đợi nhầm: quán <strong>không có menu Halloween riêng và không có chương trình giảm giá cho khách hoá trang</strong>. Cái bên em làm được là setup bàn miễn phí cho sinh nhật và kỷ niệm (hoa trang trí, bảng chúc mừng) — nhóm nào có ai sinh nhật đúng dịp thì báo trước, tụi em chuẩn bị. Đồ ăn gọi lẻ, không buffet: bò tảng nướng phô mai trứng muối 209K, hoặc một nồi lẩu cho ấm bụng (gà lá é 300K, hải sản 320K, cá tầm 320K). Khoảng 150.000đ–400.000đ/người đã gồm VAT, hơn 70 món xem ở <a href="menu.html">trang menu</a>. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, nhận chuyển khoản/QR, đón cả thú cưng. <a href="/#booking">Đặt bàn →</a></p>
+<p>Em nói rõ để anh chị khỏi trông đợi nhầm: quán <strong>không có menu Halloween riêng và không có chương trình giảm giá cho khách hoá trang</strong>. Cái bên em làm được là setup bàn miễn phí cho sinh nhật và kỷ niệm (hoa trang trí, bảng chúc mừng) — nhóm nào có ai sinh nhật đúng dịp thì báo trước, tụi em chuẩn bị. Đồ ăn gọi lẻ, không buffet: bò tảng nướng phô mai trứng muối 219K, hoặc một nồi lẩu cho ấm bụng (gà lá é 310K, hải sản 330K, cá tầm 340K). Khoảng 150.000đ–400.000đ/người đã gồm VAT, hơn 70 món xem ở <a href="menu.html">trang menu</a>. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, nhận chuyển khoản/QR, đón cả thú cưng. <a href="/#booking">Đặt bàn →</a></p>
 <img src="assets/images/blog/nhom-ban-an-nuong-da-lat-buoi-toi.webp" alt="Nhóm bạn nâng ly bên bàn gỗ dài bày lẩu và đồ nướng ở Trạm Dừng Chill buổi tối, phía sau khách giơ điện thoại chụp toa tàu sáng đèn dưới lan can, xa hơn là nhà lồng lên đèn" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 <h2>Hoá trang ở xứ lạnh — vài lưu ý rất thật</h2>
@@ -4499,7 +4499,7 @@ const BLOG_ARTICLES = [
 
 <h2>Ăn tôm nướng ở Trạm Dừng Chill</h2>
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km, mở 15:00–23:00, nướng than ngay tại bàn nên bạn tự canh độ chín theo đúng mấy mẹo ở trên.</p>
-<p>Phần tôm trong <a href="menu.html">thực đơn</a> có Tôm Nướng Muối Ớt 150K, Tôm Chiên Trứng Muối 160K và Chả Ram Tôm Đất 95K. Muốn thêm hải sản thì có Bạch Tuột Nướng 155K hoặc một nồi Lẩu Hải Sản 320K cho cả bàn. Quán gọi món lẻ, không buffet và không combo cố định, giá 150.000đ–400.000đ/người đã gồm VAT.</p>
+<p>Phần tôm trong <a href="menu.html">thực đơn</a> có Tôm Nướng Muối Ớt 152K, Tôm Chiên Trứng Muối 162K và Chả Ram Tôm Đất 97K. Muốn thêm hải sản thì có Bạch Tuột Nướng 157K hoặc một nồi Lẩu Hải Sản 330K cho cả bàn. Quán gọi món lẻ, không buffet và không combo cố định, giá 150.000đ–400.000đ/người đã gồm VAT.</p>
 <p>Nếu đi buổi chiều tối, ba mốc cảnh đáng canh là tàu lửa cổ Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30 và biển sao nhà lồng lên đèn từ khoảng 18h30 — đều là mốc tham khảo thôi. <a href="/#booking">Đặt bàn tại đây →</a></p>
 
 <h2>Kết luận</h2>
@@ -4543,7 +4543,7 @@ const BLOG_ARTICLES = [
 
 <h2>Nếu bạn muốn chill hơn là hát: nhạc sống thay karaoke</h2>
 <p>Không phải nhóm nào cũng hợp karaoke. Nhiều nhóm muốn nghe được tiếng nhau nói, muốn chụp được ảnh, muốn về mà không khản giọng. <a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường đi theo hướng đó: <strong>nhạc sống với nghệ sĩ thổi saxophone</strong> thay cho dàn karaoke, bàn nướng ngoài trời, mở cửa 15:00-23:00.</p>
-<p>Quán gọi món lẻ, không buffet và không combo cố định, <a href="menu.html">hơn 70 món</a> trong menu để nhóm tự ghép theo khẩu vị. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>; nhóm đông thì thêm một nồi lẩu cho ấm — gà lá é 300K, hải sản 320K hoặc cá tầm 320K.</p>
+<p>Quán gọi món lẻ, không buffet và không combo cố định, <a href="menu.html">hơn 70 món</a> trong menu để nhóm tự ghép theo khẩu vị. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>; nhóm đông thì thêm một nồi lẩu cho ấm — gà lá é 310K, hải sản 330K hoặc cá tầm 340K.</p>
 <p>Quán cách trung tâm khoảng 7 km, có bãi đỗ miễn phí cho xe máy và ô tô con nên nhóm đi nhiều xe vẫn thoải mái. Nếu nhóm đang mừng sinh nhật hay kỷ niệm, quán có setup miễn phí gồm hoa trang trí và bảng chúc mừng — báo trước lúc đặt bàn là được. <a href="/#booking">Đặt bàn →</a></p>
 
 <h2>Vài lưu ý cho nhóm đi hát ở Đà Lạt</h2>
@@ -4765,7 +4765,7 @@ const BLOG_ARTICLES = [
 
 <h2>Trạm Dừng Chill — thông tin để bạn tự đối chiếu</h2>
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 7 km, mở cửa 15:00 - 23:00. Quán là không gian ngoài trời nhìn ra thung lũng nhà lồng: tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30 — đều là mốc tham khảo, tuỳ thời tiết và lịch tàu.</p>
-<p>Menu hơn 70 món tính cả đồ uống, gọi món lẻ, không buffet và không combo cố định. Món signature là bò tảng nướng phô mai trứng muối 209K; phần lẩu có gà lá é 300K, hải sản 320K, cá tầm 320K. Mức chi 150.000đ - 400.000đ/người đã gồm VAT. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, nhận chuyển khoản và QR, đón thú cưng, có nhạc sống với nghệ sĩ thổi saxophone, và setup sinh nhật/kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng nếu báo trước.</p>
+<p>Menu hơn 70 món tính cả đồ uống, gọi món lẻ, không buffet và không combo cố định. Món signature là bò tảng nướng phô mai trứng muối 219K; phần lẩu có gà lá é 310K, hải sản 330K, cá tầm 340K. Mức chi 150.000đ - 400.000đ/người đã gồm VAT. Google đang ghi nhận 4,8 sao với 7.344 lượt đánh giá. Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, nhận chuyển khoản và QR, đón thú cưng, có nhạc sống với nghệ sĩ thổi saxophone, và setup sinh nhật/kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng nếu báo trước.</p>
 <p>Những thứ quán <strong>không</strong> có, nói luôn để bạn khỏi mất công: không buffet, không món chay, không nhận tiệc cưới, không giữ bàn view. <a href="/#booking">Đặt bàn →</a></p>
 <img src="assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp" alt="Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
@@ -4824,7 +4824,7 @@ const BLOG_ARTICLES = [
 <p><strong>Đừng kỳ vọng chắc chắn có bàn view.</strong> Nhiều quán, trong đó có Trạm Dừng Chill, không nhận giữ riêng bàn view. Đặt bàn là để chắc có chỗ ngồi, còn vị trí đẹp thì tùy lúc bạn tới.</p>
 
 <h2>Gợi ý gọi món cho bữa Tết đông người</h2>
-<p>Với gia đình 4 đến 6 người ở <a href="/">Trạm Dừng Chill</a>, một cách xếp bữa cân đối: Ba Chỉ Bò Cuộn Nấm Kim Châm 137K, Tôm Nướng Muối Ớt 150K, Chân Gà Nướng Muối Ớt 105K, Rau Thêm 20K, cộng một nồi Lẩu Gà Lá É 300K cho ấm bụng giữa trời lạnh. Quán gọi món lẻ, không buffet và không combo cố định, nên bạn tự cân số lượng theo sức ăn của nhà mình. Muốn thêm không khí sum vầy thì gọi chai Rượu Vang Classic 750ml 190K. Xem <a href="menu.html">menu đầy đủ</a> để chốt trước cho nhanh.</p>
+<p>Với gia đình 4 đến 6 người ở <a href="/">Trạm Dừng Chill</a>, một cách xếp bữa cân đối: Ba Chỉ Bò Cuộn Nấm Kim Châm 139K, Tôm Nướng Muối Ớt 152K, Chân Gà Nướng Muối Ớt 107K, Rau Thêm 20K, cộng một nồi Lẩu Gà Lá É 310K cho ấm bụng giữa trời lạnh. Quán gọi món lẻ, không buffet và không combo cố định, nên bạn tự cân số lượng theo sức ăn của nhà mình. Muốn thêm không khí sum vầy thì gọi chai Rượu Vang Classic 750ml 190K. Xem <a href="menu.html">menu đầy đủ</a> để chốt trước cho nhanh.</p>
 <img src="assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp" alt="Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 <p>Vài lưu ý nhỏ khi đi ăn dịp Tết: mang áo khoác dày vì Đà Lạt lạnh sâu hơn vào đầu năm; đi ô tô thì hỏi trước chỗ đỗ, riêng Trạm Dừng Chill có bãi miễn phí cho xe máy và ô tô con; và mang theo phương án thanh toán chuyển khoản hoặc QR để đỡ phải lo tiền mặt trong mấy ngày Tết.</p>
 
@@ -4870,8 +4870,8 @@ const BLOG_ARTICLES = [
 <h2>Gọi món thế nào cho người lớn tuổi</h2>
 <p>Nguyên tắc chung: ưu tiên món mềm, có nước, ít cay, và luôn có một món tinh bột để không bị xót ruột.</p>
 <ul>
-<li><strong>Một nồi lẩu làm trung tâm bữa.</strong> Nước nóng giữa trời lạnh Đà Lạt là thứ người lớn tuổi thích nhất. Ở Trạm Dừng Chill có ba lựa chọn: lẩu gà lá é 300K, lẩu hải sản 320K, lẩu cá tầm 320K. Nếu ba mẹ ăn nhạt thì lẩu cá tầm thường dễ chịu hơn.</li>
-<li><strong>Món nướng chọn loại mềm.</strong> Bò tảng nướng phô mai trứng muối 209K là món signature của quán, mềm và béo, không cay — hợp hơn mấy món phải nhai kỹ.</li>
+<li><strong>Một nồi lẩu làm trung tâm bữa.</strong> Nước nóng giữa trời lạnh Đà Lạt là thứ người lớn tuổi thích nhất. Ở Trạm Dừng Chill có ba lựa chọn: lẩu gà lá é 310K, lẩu hải sản 330K, lẩu cá tầm 340K. Nếu ba mẹ ăn nhạt thì lẩu cá tầm thường dễ chịu hơn.</li>
+<li><strong>Món nướng chọn loại mềm.</strong> Bò tảng nướng phô mai trứng muối 219K là món signature của quán, mềm và béo, không cay — hợp hơn mấy món phải nhai kỹ.</li>
 <li><strong>Gọi thêm rau và tinh bột.</strong> Ăn nướng mà toàn đạm thì người lớn tuổi ngán rất nhanh.</li>
 <li><strong>Dặn bếp giảm cay, giảm mặn ngay lúc gọi</strong> thay vì chờ món ra rồi mới xoay xở.</li>
 </ul>
@@ -4950,7 +4950,7 @@ const BLOG_ARTICLES = [
 <h2>Ăn nướng ngắm tàu — chọn chỗ thế nào</h2>
 <h3>Trạm Dừng Chill: đường ray chạy ngay dưới chân quán</h3>
 <p><a href="/">Trạm Dừng Chill</a> nằm ở 111 Huỳnh Tấn Phát, Phường Xuân Trường — đoạn tuyến Đà Lạt - Trại Mát đi qua ngay phía dưới quán. Ngồi trên nhìn xuống, bạn thấy đoàn tàu chạy ngang; thời điểm tham khảo là trong khung 16h30 – 21h25. Trước đó chừng một tiếng là hoàng hôn, và từ 18h30 các nhà lồng quanh thung lũng lên đèn thành "biển sao". Cả ba mốc đều tham khảo, tuỳ mùa và tuỳ hôm.</p>
-<p>Quán mở 15:00-23:00, mức chi 150.000đ-400.000đ mỗi người đã gồm VAT, hơn 70 món gọi lẻ, không buffet. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 209K. <a href="/#booking">Đặt bàn →</a></p>
+<p>Quán mở 15:00-23:00, mức chi 150.000đ-400.000đ mỗi người đã gồm VAT, hơn 70 món gọi lẻ, không buffet. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 219K. <a href="/#booking">Đặt bàn →</a></p>
 <img src="assets/images/blog/co-gai-giua-cam-tu-cau-da-lat.webp" alt="Cô gái đứng giữa khóm cẩm tú cầu xanh tím và hoa đỏ bên hàng rào gỗ ở Trạm Dừng Chill" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 <h3>Các kiểu hàng quán khác dọc tuyến đường ray</h3>
@@ -4997,8 +4997,8 @@ const BLOG_ARTICLES = [
         body: `<h2>Gọi gì cho nhóm 4 người?</h2>
                             <p>Nhóm 4 người là size phổ biến nhất khi ăn nướng Đà Lạt — 2 cặp đôi, hoặc 4 bạn thân. Gọi đúng <strong>thực đơn nướng cho 4 người</strong> sẽ vừa đủ ăn, không thừa, không thiếu.</p>
 
-                            <h2>Gợi ý tiết kiệm — khoảng 362K (~90K/người)</h2>
-                            <p><strong>Ba chỉ bò cuộn kim châm</strong> (137K) + <strong>chân gà nướng muối ớt</strong> (105K) + <strong>khoai lang kén</strong> (70K) + <strong>rau thêm</strong> (20K) + <strong>kim chi</strong> (30K). Đủ no, đủ ngon, cực tiết kiệm!</p>
+                            <h2>Gợi ý tiết kiệm — khoảng 366K (~92K/người)</h2>
+                            <p><strong>Ba chỉ bò cuộn kim châm</strong> (139K) + <strong>chân gà nướng muối ớt</strong> (107K) + <strong>khoai lang kén</strong> (70K) + <strong>rau thêm</strong> (20K) + <strong>kim chi</strong> (30K). Đủ no, đủ ngon, cực tiết kiệm!</p>
 
 
 
@@ -5007,8 +5007,8 @@ const BLOG_ARTICLES = [
 
 
 
-                                                        <h2>Gợi ý đầy đủ — khoảng 590K (~148K/người)</h2>
-                            <p><strong>Bò tảng nướng phô mai trứng muối</strong> (209K) + <strong>tôm nướng muối ớt</strong> (150K) + <strong>ba chỉ heo nướng ngũ vị</strong> (132K) + <strong>khoai tây chiên</strong> (70K) + <strong>kim chi</strong> (30K). Cân bằng thịt - hải sản - đồ ăn kèm!</p>
+                                                        <h2>Gợi ý đầy đủ — khoảng 608K (~152K/người)</h2>
+                            <p><strong>Bò tảng nướng phô mai trứng muối</strong> (219K) + <strong>tôm nướng muối ớt</strong> (152K) + <strong>ba chỉ heo nướng ngũ vị</strong> (135K) + <strong>khoai tây chiên</strong> (72K) + <strong>kim chi</strong> (30K). Cân bằng thịt - hải sản - đồ ăn kèm!</p>
 <img src="assets/images/blog/cap-doi-ban-lau-nuong-da-lat.webp" alt="Cặp đôi ngồi bàn gỗ bày lẩu, khay thịt, hải sản và salad ở Trạm Dừng Chill, phía sau là toa tàu cửa sổ bo tròn của khu check-in trong quán" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
 
 
@@ -5153,7 +5153,7 @@ const BLOG_ARTICLES = [
 
 <h3>5. Không gian mở nhìn ra thung lũng</h3>
 <p>Không phải sân vườn cây cối, mà là sân bậc thang hướng thẳng ra thung lũng, không có gì che tầm mắt. Đây là kiểu của <a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm Đà Lạt khoảng 7 km. Quán mở 15:00–23:00. Ngồi ở đây có ba mốc để ngắm — tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, và biển sao nhà lồng dưới thung lũng lên đèn từ khoảng 18h30. Ba mốc này là <em>tham khảo</em>, phụ thuộc mùa và thời tiết chứ không phải giờ cố định.</p>
-<p>Về đồ ăn: hơn 70 món gọi lẻ, không buffet, không combo cố định, giá rơi vào 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 209K. Ai đi đông muốn có nồi lẩu cho ấm thì có ba loại: gà lá é 300K, hải sản 320K, cá tầm 320K. Xem trước ở <a href="menu.html">trang menu</a> rồi <a href="/#booking">đặt bàn →</a></p>
+<p>Về đồ ăn: hơn 70 món gọi lẻ, không buffet, không combo cố định, giá rơi vào 150.000đ–400.000đ/người đã gồm VAT. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 219K. Ai đi đông muốn có nồi lẩu cho ấm thì có ba loại: gà lá é 310K, hải sản 330K, cá tầm 340K. Xem trước ở <a href="menu.html">trang menu</a> rồi <a href="/#booking">đặt bàn →</a></p>
 
 <h2>Bốn câu nên hỏi trước khi chốt một quán sân vườn</h2>
 <ul>
@@ -5205,7 +5205,7 @@ const BLOG_ARTICLES = [
 
 
                             <h2>Cá nướng tại Trạm Dừng Chill</h2>
-                            <p>Tại <a href="/">Trạm Dừng Chill</a>, menu có <strong>cá tầm nướng (162K)</strong> và <strong>cá tầm lúc lắc (165K)</strong> — cá tầm nuôi nước lạnh ngay vùng Đà Lạt. Cá nướng giấy bạc + view hoàng hôn = bữa tối sang trọng mà giá bình dân. Giá từ 120-250K/đĩa. <a href="/#booking">Đặt bàn thử cá nướng →</a></p>
+                            <p>Tại <a href="/">Trạm Dừng Chill</a>, menu có <strong>cá tầm nướng (165K)</strong> và <strong>cá tầm lúc lắc (167K)</strong> — cá tầm nuôi nước lạnh ngay vùng Đà Lạt. Cá nướng giấy bạc + view hoàng hôn = bữa tối sang trọng mà giá bình dân. Giá từ 120-250K/đĩa. <a href="/#booking">Đặt bàn thử cá nướng →</a></p>
 
                             <h2>Cách chọn cá nướng tươi</h2>
                             <p>Cá tươi: mắt trong, mang đỏ, thịt đàn hồi khi ấn. Hỏi quán xem cá nhập ngày nào. Quán uy tín thường có bể cá sống — chọn cá, nướng tại chỗ là chuẩn nhất!</p>
@@ -5217,7 +5217,7 @@ const BLOG_ARTICLES = [
 
 
                             <h2>Kết luận</h2>
-                            <p><strong>Nướng cá Đà Lạt</strong> là đặc sản không thể bỏ qua. Ghé <a href="/">Trạm Dừng Chill</a> thử cá tầm nướng (162K) hoặc cá tầm lúc lắc (165K). <a href="/#booking">Đặt bàn →</a></p>`
+                            <p><strong>Nướng cá Đà Lạt</strong> là đặc sản không thể bỏ qua. Ghé <a href="/">Trạm Dừng Chill</a> thử cá tầm nướng (165K) hoặc cá tầm lúc lắc (167K). <a href="/#booking">Đặt bàn →</a></p>`
     },
     {
         id: "quan-nuong-da-lat-8-3",
@@ -5348,7 +5348,7 @@ const BLOG_ARTICLES = [
 
 <h2>Trạm Dừng Chill — "sang" mà không cần set cố định</h2>
 <p><a href="/">Trạm Dừng Chill</a> không tự nhận là nhà hàng fine dining, nhưng nếu bạn cần một bữa tươm tất cho dịp đặc biệt mà không muốn trả giá phân khúc cao nhất, cách của quán là: gọi món lẻ, tự xếp lấy một bữa đúng ý. Quán không có buffet, không có combo cố định, giá thực tế rơi vào khoảng 150.000đ đến 400.000đ một người và đã gồm VAT.</p>
-<p>Muốn bữa nhìn "nặng ký" thì gọi Bò Tảng Nướng Phô Mai Trứng Muối 209K làm món chính, thêm Tôm Nướng Muối Ớt 150K, một nồi lẩu cá tầm 320K cho ấm, kèm chai Rượu Vang Classic 750ml 190K. Xem trước <a href="menu.html">menu đầy đủ</a> để tính tiền từ nhà. <a href="/#booking">Đặt bàn →</a></p>
+<p>Muốn bữa nhìn "nặng ký" thì gọi Bò Tảng Nướng Phô Mai Trứng Muối 219K làm món chính, thêm Tôm Nướng Muối Ớt 152K, một nồi lẩu cá tầm 340K cho ấm, kèm chai Rượu Vang Classic 750ml 190K. Xem trước <a href="menu.html">menu đầy đủ</a> để tính tiền từ nhà. <a href="/#booking">Đặt bàn →</a></p>
 <p>Phần khiến bữa ăn ở đây khác biệt lại nằm ở thứ không tính tiền được: tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, biển sao nhà lồng lên đèn từ 18h30 — đều là mốc tham khảo. Quán có nhạc sống với nghệ sĩ thổi saxophone, có setup sinh nhật và kỷ niệm miễn phí gồm hoa trang trí và bảng chúc mừng. Trên Google, quán đang ở mức 4,8 sao với 7.344 lượt đánh giá.</p>
 <p>Nói luôn phần quán không có, để bạn khỏi đặt nhầm chỗ: không nhận tiệc cưới, không có món chay, không buffet, không có ưu đãi theo nhóm và không nhận giữ riêng bàn view.</p>
 
@@ -5446,7 +5446,7 @@ const BLOG_ARTICLES = [
 
 <h2>Trạm Dừng Chill trong lịch trình tháng 3</h2>
 <p><a href="/">Trạm Dừng Chill</a> ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở cửa 15:00-23:00. Quán thuộc nhóm ngoại ô có view: tàu lửa cổ tuyến Đà Lạt - Trại Mát chạy dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, nhà lồng đèn lên đèn từ 18h30 — các mốc này chỉ để tham khảo, còn tùy thời tiết và lịch chạy tàu hôm đó.</p>
-<p>Menu <a href="menu.html">hơn 70 món</a>, gọi món lẻ, không buffet và không combo cố định. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>; tháng 3 đêm vẫn lạnh nên nhiều nhóm gọi thêm lẩu — gà lá é 300K, hải sản 320K, cá tầm 320K. Quán hiện có 4,8 sao với 7.344 lượt đánh giá trên Google.</p>
+<p>Menu <a href="menu.html">hơn 70 món</a>, gọi món lẻ, không buffet và không combo cố định. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>; tháng 3 đêm vẫn lạnh nên nhiều nhóm gọi thêm lẩu — gà lá é 310K, hải sản 330K, cá tầm 340K. Quán hiện có 4,8 sao với 7.344 lượt đánh giá trên Google.</p>
 <p>Quán có bãi đỗ miễn phí cho xe máy và ô tô con, WiFi mạnh, đón thú cưng, và setup sinh nhật/kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng nếu bạn báo trước lúc đặt bàn. Buổi tối có nhạc sống với nghệ sĩ thổi saxophone. <a href="/#booking">Đặt bàn →</a></p>
 
 <h2>Mấy thứ nhỏ nhưng dễ quên khi đi Đà Lạt tháng 3</h2>
@@ -5587,7 +5587,7 @@ const BLOG_ARTICLES = [
 <h2>Khi nào nên để bữa nướng vào buổi tối?</h2>
 <p>Nếu bạn muốn trải nghiệm <strong>hoàng hôn và biển sao nhà lồng</strong> thì bắt buộc phải là chiều tối. Tại <a href="/">Trạm Dừng Chill</a>, ba lớp cảnh nối nhau: tàu lửa cổ tuyến Đà Lạt – Trại Mát chạy ngay dưới chân quán trong khung 16h30 – 21h25, hoàng hôn từ khoảng 16h30, rồi nhà lồng lên đèn từ 18h30. Đây là mốc tham khảo chứ không phải giờ chạy chính xác, nên cứ đến sớm một chút cho chắc.</p>
 <img src="assets/images/blog/nhom-ban-an-nuong-da-lat-buoi-toi.webp" alt="Nhóm bạn nâng ly bên bàn gỗ dài bày lẩu và đồ nướng ở Trạm Dừng Chill buổi tối, phía sau khách giơ điện thoại chụp toa tàu sáng đèn dưới lan can, xa hơn là nhà lồng lên đèn" loading="lazy" style="width:100%;border-radius:12px;margin:16px 0">
-<p>Menu hơn 70 món gọi lẻ, không buffet, không combo cố định, giá khoảng 150.000đ đến 400.000đ một người đã gồm VAT. Trời lạnh thì thêm một nồi lẩu — gà lá é 300K, hải sản 320K hoặc cá tầm 320K. Xem trước <a href="menu.html">menu đầy đủ</a> để gọi cho nhanh.</p>
+<p>Menu hơn 70 món gọi lẻ, không buffet, không combo cố định, giá khoảng 150.000đ đến 400.000đ một người đã gồm VAT. Trời lạnh thì thêm một nồi lẩu — gà lá é 310K, hải sản 330K hoặc cá tầm 340K. Xem trước <a href="menu.html">menu đầy đủ</a> để gọi cho nhanh.</p>
 
 <h2>Kết luận</h2>
 <p><strong>Quán nướng Đà Lạt mở sớm</strong> có, nhưng ít, và giờ giấc thay đổi thường xuyên hơn bạn tưởng — nên luôn gọi xác nhận trước khi chạy tới. Còn nếu sắp xếp được, hãy để bữa nướng vào chiều tối, đó là lúc Đà Lạt đáng ngồi nhất. <a href="/">Trạm Dừng Chill</a> đón khách từ 15h. <a href="/#booking">Đặt bàn →</a></p>`
@@ -5684,7 +5684,7 @@ const BLOG_ARTICLES = [
 
 <h2>Ở Trạm Dừng Chill thì sao?</h2>
 <p><a href="/">Trạm Dừng Chill</a> — 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt — <strong>nhận chuyển khoản và QR</strong> bên cạnh tiền mặt, nên nhóm bạn có thể chia tiền với nhau rồi một người trả một lần cho gọn.</p>
-<p>Quán mở 15:00-23:00, gọi món lẻ chứ không buffet và không combo cố định, <a href="menu.html">hơn 70 món</a> tính cả đồ uống. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT — biết trước khoảng này thì dễ ước lượng số dư cần có trong tài khoản. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 209K</strong>, trời lạnh thì thêm nồi lẩu gà lá é 300K, hải sản 320K hoặc cá tầm 320K.</p>
+<p>Quán mở 15:00-23:00, gọi món lẻ chứ không buffet và không combo cố định, <a href="menu.html">hơn 70 món</a> tính cả đồ uống. Mức chi khoảng 150.000đ-400.000đ/người đã gồm VAT — biết trước khoảng này thì dễ ước lượng số dư cần có trong tài khoản. Món signature là <strong>Bò Tảng Nướng Phô Mai Trứng Muối 219K</strong>, trời lạnh thì thêm nồi lẩu gà lá é 310K, hải sản 330K hoặc cá tầm 340K.</p>
 <p>Quán cách trung tâm khoảng 7 km, có bãi đỗ miễn phí cho xe máy và ô tô con, và có WiFi mạnh — cái này quan trọng thật, vì sóng 4G khu ngoại ô đôi lúc hơi yếu mà chuyển khoản thì cần mạng. <a href="/#booking">Đặt bàn →</a></p>
 
 <h2>Kết luận</h2>
@@ -5787,7 +5787,7 @@ const BLOG_ARTICLES = [
 
 <h2>Ở Trạm Dừng Chill thì kiểm thế nào</h2>
 <p><a href="/">Trạm Dừng Chill</a> nướng than ngay tại bàn, nên phần lớn nguyên liệu được bày ra sống trước mặt bạn — cứ áp mấy mẹo nhìn ở trên vào là biết. Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường, cách trung tâm khoảng 7 km, mở 15:00–23:00.</p>
-<p>Quán gọi món lẻ, không buffet, không combo cố định, nên bạn kiểm soát được chính xác mình ăn bao nhiêu và ăn cái gì. Hơn 70 món kèm giá từng món công khai trong <a href="menu.html">thực đơn</a>, mức 150.000đ–400.000đ/người đã gồm VAT. Muốn gọi theo hướng nhẹ bụng thì có Salad Trộn Dầu Giấm 95K, Rau Thêm 20K, Chân Gà Nướng Muối Ớt 105K, Cá Tầm Nướng 162K, hoặc một nồi Lẩu Gà Lá É 300K cho cả bàn. Có gì cần hỏi về nguồn hàng, cứ hỏi thẳng nhân viên hoặc gọi <strong>0989.765.070</strong>.</p>
+<p>Quán gọi món lẻ, không buffet, không combo cố định, nên bạn kiểm soát được chính xác mình ăn bao nhiêu và ăn cái gì. Hơn 70 món kèm giá từng món công khai trong <a href="menu.html">thực đơn</a>, mức 150.000đ–400.000đ/người đã gồm VAT. Muốn gọi theo hướng nhẹ bụng thì có Salad Trộn Dầu Giấm 97K, Rau Thêm 20K, Chân Gà Nướng Muối Ớt 107K, Cá Tầm Nướng 165K, hoặc một nồi Lẩu Gà Lá É 310K cho cả bàn. Có gì cần hỏi về nguồn hàng, cứ hỏi thẳng nhân viên hoặc gọi <strong>0989.765.070</strong>.</p>
 
 <h2>Kết luận</h2>
 <p>Không ai đi ăn mà mang theo máy xét nghiệm. Nhưng mắt và mũi của bạn đã đủ để loại phần lớn hàng không ổn, và một câu hỏi đúng lúc còn hiệu quả hơn cả trang quảng cáo. Cứ nhìn, cứ hỏi, rồi ăn cho thoải mái. <a href="/#booking">Đặt bàn Trạm Dừng Chill →</a></p>`
@@ -5889,7 +5889,7 @@ const BLOG_ARTICLES = [
 <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt — cách trung tâm khoảng 7 km.</li>
 <li><strong>Giờ mở cửa:</strong> 15:00-23:00.</li>
 <li><strong>Mức chi:</strong> 150.000đ-400.000đ mỗi người, đã gồm VAT.</li>
-<li><strong>Menu:</strong> hơn 70 món tính cả đồ uống, gọi lẻ, không buffet, không combo cố định. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 209K. Ba nồi lẩu gồm gà lá é 300K, hải sản 320K và cá tầm 320K. Xem trước tại <a href="menu.html">menu</a>.</li>
+<li><strong>Menu:</strong> hơn 70 món tính cả đồ uống, gọi lẻ, không buffet, không combo cố định. Món signature là Bò Tảng Nướng Phô Mai Trứng Muối 219K. Ba nồi lẩu gồm gà lá é 310K, hải sản 330K và cá tầm 340K. Xem trước tại <a href="menu.html">menu</a>.</li>
 <li><strong>Đánh giá:</strong> 4,8 sao với 7.344 lượt trên Google.</li>
 <li><strong>Có:</strong> setup sinh nhật và kỷ niệm miễn phí gồm hoa trang trí, bảng chúc mừng; nhạc sống với nghệ sĩ thổi saxophone; WiFi mạnh; đón thú cưng; nhận chuyển khoản và QR; bãi đỗ miễn phí cho xe máy và ô tô con.</li>
 <li><strong>Không có:</strong> tiệc cưới, món chay, buffet, ưu đãi theo nhóm.</li>
@@ -6893,9 +6893,9 @@ const BLOG_ARTICLES = [
 <thead><tr><th scope="col">Dấu hiệu</th><th scope="col">Ở Trạm Dừng Chill</th></tr></thead>
 <tbody>
 <tr><td>Nguyên liệu</td><td>Thịt nhập mỗi ngày; món nướng mang ra sống trên khay gỗ để bạn nhìn trước, rồi tự nướng tại bàn.</td></tr>
-<tr><td>Vị ướp</td><td>Có món ướp sẵn như Ba Chỉ Heo Nướng Ngũ Vị (132K), có món phủ phô mai trứng muối như Bò Kobe Nướng Tảng (209K).</td></tr>
+<tr><td>Vị ướp</td><td>Có món ướp sẵn như Ba Chỉ Heo Nướng Ngũ Vị (135K), có món phủ phô mai trứng muối như Bò Kobe Nướng Tảng (219K).</td></tr>
 <tr><td>Lửa</td><td>Nướng than hoa tại bàn, ngồi ngoài trời.</td></tr>
-<tr><td>Nước chấm, món kèm</td><td>Nước chấm do quán tự pha, món bò hợp chấm muối ớt xanh; món kèm có Kim Chi (30K), Rau Thêm (20K), Salad Trộn Dầu Giấm (95K).</td></tr>
+<tr><td>Nước chấm, món kèm</td><td>Nước chấm do quán tự pha, món bò hợp chấm muối ớt xanh; món kèm có Kim Chi (30K), Rau Thêm (20K), Salad Trộn Dầu Giấm (97K).</td></tr>
 <tr><td>Giá</td><td>Thực đơn hơn 70 món ghi giá từng món, đã gồm VAT; khách lẻ gọi món lẻ, không có combo hay set cố định.</td></tr>
 <tr><td>Đánh giá</td><td>4.8/5 sao trên Google với 7.344 lượt đánh giá (số đọc ngày 18/10/2026).</td></tr>
 <tr><td>Chỗ ngồi</td><td>Gần 250 bàn, có cả bàn ngoài trời lẫn dãy bàn mái che khi mưa; lạnh thì báo nhân viên mang mền và lò than sưởi tận bàn.</td></tr>
@@ -6921,10 +6921,10 @@ const BLOG_ARTICLES = [
 <p>Lần đầu tới, cách gọi dễ nhất cho hai người là một món bò, một món heo hoặc hải sản, một món ăn kèm và đồ uống, rồi gọi thêm khi đã nướng hết khay đầu.</p>
 
 <ul>
-  <li><strong>Bò Kobe Nướng Tảng Phô Mai Trứng Muối (209K):</strong> món đặc trưng của quán.</li>
-  <li><strong>Ba Chỉ Bò Cuộn Nấm Kim Châm (137K):</strong> món nằm trong mục Best Seller của thực đơn.</li>
-  <li><strong>Vếu Heo Ướp Sate (145K)</strong> hoặc <strong>Tôm Nướng Muối Ớt (150K)</strong> cho người thích vị đậm.</li>
-  <li><strong>Lẩu Gà Lá É (300K):</strong> cho nhóm đông muốn thêm một nồi nóng giữa bàn.</li>
+  <li><strong>Bò Kobe Nướng Tảng Phô Mai Trứng Muối (219K):</strong> món đặc trưng của quán.</li>
+  <li><strong>Ba Chỉ Bò Cuộn Nấm Kim Châm (139K):</strong> món nằm trong mục Best Seller của thực đơn.</li>
+  <li><strong>Vếu Heo Ướp Sate (147K)</strong> hoặc <strong>Tôm Nướng Muối Ớt (152K)</strong> cho người thích vị đậm.</li>
+  <li><strong>Lẩu Gà Lá É (310K):</strong> cho nhóm đông muốn thêm một nồi nóng giữa bàn.</li>
   <li><strong>Trà Gừng Táo Đỏ Mật Ong (39K):</strong> ấm tay những tối lạnh.</li>
 </ul>
 
