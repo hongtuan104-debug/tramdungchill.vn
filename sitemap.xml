@@ -916,6 +916,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tramdungchill.vn/tuyen-dung/phu-bep.html"/>
   </url>
   <url>
+    <loc>https://tramdungchill.vn/tuyen-dung/viec-lam-da-lat-bao-an-o.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tramdungchill.vn/tuyen-dung/viec-lam-da-lat-bao-an-o.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tramdungchill.vn/tuyen-dung/viec-lam-da-lat-bao-an-o.html"/>
+  </url>
+  <url>
     <loc>https://tramdungchill.vn/blog/nuong-bbq-ngam-xe-lua.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
