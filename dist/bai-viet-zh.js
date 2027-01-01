@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog 中文 — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "toi-nay-an-gi-da-lat",
+  "title": "大叻今晚吃什么？按天气、时间和同行的人来选",
+  "category": "大叻美食",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+  "imageAlt": "晚上客人坐在栏杆旁的木桌边，正下方是镶着黄色灯带的 Dalat Plateau Rail Road 车厢，远处是山谷中亮灯的温室大棚屋顶",
+  "badge": "新",
+  "featured": false,
+  "excerpt": "<strong>大叻今晚吃什么</strong>？按天气、时间和同行的人快速选：去斋玛吃炭烤、看夜间观光小火车，下雨天吃热腾腾的火锅，或者逛夜市吃小吃。文中还列出客人晚上常点的菜，数据取自本店 2026 年 12 月的账单。",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "大叻好吃的烧烤店：点菜前就能认出好烧烤店的 7 个迹象",
   "category": "大叻烧烤店",

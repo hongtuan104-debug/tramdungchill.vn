@@ -6954,5 +6954,133 @@ const BLOG_ARTICLES = [
             { q: "Trạm Dừng Chill ở đâu, mở cửa mấy giờ?", a: "Quán ở 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, cách trung tâm khoảng 7 km, mở cửa 15:00–23:00. Quán có bãi đỗ xe miễn phí cho xe máy và ô tô con." },
             { q: "Đi ăn nướng ở Đà Lạt có cần đặt bàn trước không?", a: "Nên đặt trước nếu đi vào khung 17:30–19:00, vì đây là giờ quán thường kín khách. Đặt trên website hoặc gọi 0989.765.070; bàn ăn bình thường không cần cọc." }
         ]
+    },
+    {
+        id: "toi-nay-an-gi-da-lat",
+        title: "Tối Nay Ăn Gì Ở Đà Lạt? Chọn Theo Thời Tiết, Giờ Đi Và Người Đi Cùng",
+        seoTitle: "Tối Nay Ăn Gì Ở Đà Lạt? Gợi Ý Bữa Tối | Trạm Dừng Chill",
+        category: "Ẩm thực Đà Lạt",
+        date: "2027-01-01",
+        _dateModified: "2027-01-01",
+        image: "assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+        imageAlt: "Khách ngồi bàn gỗ bên lan can buổi tối, ngay dưới là toa tàu Dalat Plateau Rail Road viền đèn vàng, xa hơn là mái nhà lồng sáng đèn trong thung lũng",
+        badge: "Mới",
+        featured: false,
+        excerpt: "<strong>Tối nay ăn gì ở Đà Lạt</strong>? Chọn nhanh theo thời tiết, giờ đi và người đi cùng: nướng than ngắm tàu đêm ở Trại Mát, lẩu nóng ngày mưa, hay ăn vặt chợ đêm. Kèm những món khách hay gọi buổi tối, lấy từ hóa đơn tháng 12/2026 của quán.",
+        metaDescription: "Tối nay ăn gì ở Đà Lạt? Nướng than ngắm tàu đêm ở Trại Mát, lẩu nóng ngày mưa hay ăn vặt chợ đêm: chọn nhanh theo thời tiết, giờ đi, số người và túi tiền.",
+        body: `<p><strong>Trả lời nhanh:</strong> Tối nay ở Đà Lạt, dễ hợp ý cả bàn là món nóng nấu ngay trước mặt: nướng than hoặc lẩu. Muốn vừa ăn vừa có cảnh để ngắm thì ra Trại Mát, cách trung tâm khoảng 7 km: ở Trạm Dừng Chill (111 Huỳnh Tấn Phát), bàn ăn nhìn xuống đường tàu, đoàn tàu du lịch sáng đèn chạy qua trong khung 16:30 – 21:25, mức chi phổ biến 150.000đ–400.000đ một người đã gồm VAT, quán mở tới 23:00. Không muốn đi xa thì chọn một quán lẩu gần chỗ nghỉ, hoặc ăn vặt ở chợ đêm. Trạm Dừng Chill là quán của chúng tôi, nên bài này ghi cả những tối bạn nên chọn chỗ khác.</p>
+
+<h2>Chọn nhanh: tối nay ăn gì ở Đà Lạt?</h2>
+
+<p>Nhìn vào ba thứ là chọn được: trời có mưa lạnh không, bạn đi với ai, và bây giờ là mấy giờ. Bảng dưới ghép sẵn sáu hoàn cảnh hay gặp với món nên ăn và chỗ nên tới.</p>
+
+<table>
+<thead><tr><th scope="col">Tối nay bạn…</th><th scope="col">Nên ăn</th><th scope="col">Ở đâu, đi lúc nào</th></tr></thead>
+<tbody>
+<tr><td>Muốn bữa tối có cảnh để ngắm</td><td>Nướng than tại bàn, vừa ăn vừa ngắm tàu đêm và nhà lồng lên đèn</td><td>Trạm Dừng Chill ở Trại Mát; tới trước 17:30 hoặc từ 19:30</td></tr>
+<tr><td>Gặp trời mưa, trời lạnh</td><td>Lẩu gà lá é, lẩu cá tầm, hoặc đồ nướng ở chỗ có mái che và lò sưởi</td><td>Quán lẩu gần chỗ nghỉ, hoặc khu mái che của Trạm Dừng Chill</td></tr>
+<tr><td>Ở trung tâm, ngại chạy xe</td><td>Bánh tráng nướng, bánh căn, sữa đậu nành nóng</td><td>Chợ đêm Đà Lạt; đi từ chập tối, đừng để quá khuya</td></tr>
+<tr><td>Đi cùng trẻ nhỏ hoặc người lớn tuổi</td><td>Món nướng ít cay, cơm chiên, khoai lang kén, một nồi lẩu</td><td>Quán có mái che và chỗ đỗ xe; ăn sớm, từ 15:00 tới 17:30</td></tr>
+<tr><td>Đi hai người</td><td>Hai món nướng và một món ăn kèm</td><td>Bàn nhìn ra thung lũng; đặt giờ trước 17:30 hoặc từ 19:30</td></tr>
+<tr><td>Tới nơi đã muộn, sau 21:00</td><td>Một món nướng, một phần cơm hoặc mì</td><td>Trạm Dừng Chill mở tới 23:00; hàng ăn khuya ở trung tâm thì gọi hỏi giờ trước</td></tr>
+</tbody>
+</table>
+
+<h2>Ăn nướng ngắm tàu đêm ở Trại Mát: ngồi đâu, thấy gì?</h2>
+
+<p>Ngồi ở bàn nhìn xuống đường tàu Đà Lạt – Trại Mát, bạn thấy đoàn tàu du lịch sáng đèn chạy ngang ngay lúc đang nướng, còn dưới thung lũng là cả vùng nhà lồng trồng hoa lên đèn. Ở Trạm Dừng Chill, tàu chạy qua quán trong khung 16:30 – 21:25 và nhà lồng lên đèn từ khoảng 18:30.</p>
+
+<ul>
+  <li><strong>15:00:</strong> quán mở cửa, tới lúc này dễ chọn bàn và dễ đỗ xe.</li>
+  <li><strong>Từ khoảng 16:30:</strong> hoàng hôn bắt đầu, cũng là lúc vào khung tàu chạy qua quán.</li>
+  <li><strong>Khoảng 18:30:</strong> nhà lồng lên đèn, nhìn rõ hơn cả là sau 19:30.</li>
+  <li><strong>21:25:</strong> hết khung tàu chạy qua. Quán vẫn mở tới 23:00.</li>
+</ul>
+
+<p>Theo <a href="https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html" target="_blank" rel="noopener">VnExpress</a>, vé tàu đêm Đà Lạt – Trại Mát bán từ 14/4/2024, lúc đó giá 72.000–100.000đ một lượt, quãng đường gần 7 km. Có hai cách để gặp đoàn tàu này: mua vé ở ga Đà Lạt để ngồi trên tàu, hoặc ngồi ở bàn ăn chờ tàu chạy qua. Giá vé và giờ tàu có thể đã đổi, nên muốn đi tàu thì hỏi ga trước. Còn muốn ngắm tàu từ bàn ăn thì ngồi thong thả trong khung giờ trên, đừng canh sát một phút nào. Ở quán chúng tôi, dãy lan can ngoài trời kê sát đường ray là chỗ thấy tàu gần hơn cả; xem thêm ở trang <a href="../dip/san-tau-da-lat.html">săn tàu Đà Lạt</a>.</p>
+
+<h2>Trời mưa hoặc lạnh thì tối nay ăn gì?</h2>
+
+<p>Trời mưa lạnh hợp với món có lửa ngay trên bàn: lẩu gà lá é, lẩu cá tầm hoặc nướng than, vì đồ ăn còn nóng tới miếng cuối. Ở Trạm Dừng Chill, một nồi Lẩu Gà Lá É là 310K, Lẩu Hải Sản 330K, Lẩu Cá Tầm 340K; khu mái che rộng vẫn nhìn ra thung lũng, và lạnh thì bạn nhờ nhân viên mang mền, lò than sưởi tới bàn, không tính tiền.</p>
+
+<figure class="anh-ngang"><img src="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp" srcset="assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-400w.webp 400w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat-800w.webp 800w, assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Dãy bàn gỗ dưới mái che vàng ở Trạm Dừng Chill vào buổi chiều, nhìn ra thung lũng nhà lồng trắng Đà Lạt" loading="lazy"><figcaption>Khu mái che ở Trạm Dừng Chill: mưa vẫn ngồi nướng được mà không mất cảnh thung lũng.</figcaption></figure>
+
+<p>Nếu bạn đang ở trung tâm và mưa chưa dứt, một quán lẩu gần khách sạn là lựa chọn nhẹ nhàng hơn. Vẫn muốn ra Trại Mát thì nên đi ô tô hoặc Grab thay vì xe máy. Cách ghép món nướng với nồi lẩu cho bữa tối lạnh có ở bài <a href="lau-nuong-da-lat-mua-lanh.html">lẩu nướng Đà Lạt mùa lạnh</a>.</p>
+
+<h2>Đi với ai thì nên ăn gì?</h2>
+
+<p>Hai người thì gọi ít món mà ngồi lâu; nhà có trẻ nhỏ thì chọn chỗ có mái và đi sớm; nhóm bạn thì đặt một nồi lẩu giữa bàn rồi thêm đồ nướng. Ở quán chúng tôi, tháng 12/2026 gần một nửa số bàn là bàn 1–2 người (46%), bàn 3–4 người chiếm 28%.</p>
+
+<ul>
+  <li><strong>Hai người:</strong> Bò Kobe Nướng Tảng Phô Mai Trứng Muối (219K), Ba Chỉ Heo Nướng Ngũ Vị (135K) và Khoai Lang Kén (70K) là 424K, tức khoảng 212K một người, chưa tính nước uống. Muốn một buổi hẹn riêng thì xem thêm <a href="hen-ho-da-lat.html">hẹn hò Đà Lạt</a>.</li>
+  <li><strong>Nhà có trẻ nhỏ:</strong> tới trong khoảng 15:00 – 17:30 để bé ăn lúc trời còn sáng và còn kịp xem tàu, ngồi dãy có mái che cho đỡ gió. Chi tiết ở bài <a href="quan-an-gia-dinh-da-lat.html">quán ăn gia đình Đà Lạt</a>.</li>
+  <li><strong>Nhóm bốn người:</strong> Lẩu Gà Lá É (310K), Bò Kobe Nướng Tảng Phô Mai Trứng Muối (219K), Ba Chỉ Bò Cuộn Nấm Kim Châm (139K), Vếu Heo Ướp Chao (147K) và Cơm Chiên Hải Sản (125K) là 940K, tức 235K một người, chưa tính nước uống.</li>
+  <li><strong>Đoàn trên 10 người:</strong> báo quán trước 2 ngày cho chắc bàn; đoàn cỡ này có cọc, nhân viên báo mức khi xác nhận.</li>
+</ul>
+
+<h2>Mấy giờ nên đi ăn tối ở Đà Lạt?</h2>
+
+<p>Muốn đủ hoàng hôn, tàu và nhà lồng lên đèn thì tới trước 17:30; muốn ăn thong thả qua giờ đông thì tới từ 19:30. Ở Trạm Dừng Chill, khoảng 77% số bàn trong tháng 12/2026 tới từ 17:00 tới trước 20:00, vì vậy khung 17:30–19:00 quán thường kín và không nhận đặt bàn mới.</p>
+
+<table>
+<thead><tr><th scope="col">Giờ tới</th><th scope="col">Bạn có gì</th><th scope="col">Nên lưu ý</th></tr></thead>
+<tbody>
+<tr><td>15:00 – 17:30</td><td>Nắng chiều, hoàng hôn, tàu bắt đầu chạy qua từ 16:30</td><td>Dễ đỗ xe; trời hay mưa thì chọn bàn có mái</td></tr>
+<tr><td>17:30 – 19:00</td><td>Nhà lồng vừa lên đèn</td><td>Giờ đông, quán không nhận đặt bàn mới</td></tr>
+<tr><td>19:30 – 21:00</td><td>Nhà lồng sáng rõ, tàu đêm còn chạy qua</td><td>Trời lạnh, mang theo áo ấm</td></tr>
+<tr><td>Sau 21:00</td><td>Ăn khuya, không phải vội</td><td>Khung tàu qua hết lúc 21:25, quán đóng cửa 23:00</td></tr>
+</tbody>
+</table>
+
+<h2>Buổi tối khách ở Trạm Dừng Chill hay gọi món gì?</h2>
+
+<p>Món được gọi nhiều là Bò Kobe Nướng Tảng Phô Mai Trứng Muối: 46% hóa đơn tháng 12/2026 của quán có món này. Kế đó là Ba Chỉ Bò Cuộn Nấm Kim Châm (41%) và Ba Chỉ Heo Nướng Ngũ Vị (35%); cứ bốn hóa đơn thì khoảng một hóa đơn có gọi lẩu.</p>
+
+<table>
+<thead><tr><th scope="col">Món</th><th scope="col">Hóa đơn có gọi</th><th scope="col">Giá từ 01/01/2027</th></tr></thead>
+<tbody>
+<tr><td>Bò Kobe Nướng Tảng Phô Mai Trứng Muối</td><td>46%</td><td>219.000đ</td></tr>
+<tr><td>Ba Chỉ Bò Cuộn Nấm Kim Châm</td><td>41%</td><td>139.000đ</td></tr>
+<tr><td>Ba Chỉ Heo Nướng Ngũ Vị</td><td>35%</td><td>135.000đ</td></tr>
+<tr><td>Vếu Heo Ướp Chao</td><td>31%</td><td>147.000đ</td></tr>
+<tr><td>Vếu Heo Ướp Sate</td><td>29%</td><td>147.000đ</td></tr>
+<tr><td>Cơm Chiên Hải Sản</td><td>28%</td><td>125.000đ</td></tr>
+<tr><td>Lẩu các loại (một nồi)</td><td>24%</td><td>310K–340K</td></tr>
+</tbody>
+</table>
+
+<p>Số liệu lấy từ hóa đơn đã thanh toán của quán, từ 01/12/2026 đến 31/12/2026. Giá đã gồm VAT; xem đủ hơn 70 món ở <a href="../menu.html">thực đơn</a>.</p>
+
+<figure class="anh-ngang"><img src="assets/images/blog/hai-san-view-nha-long-da-lat-ve-dem.webp" srcset="assets/images/blog/hai-san-view-nha-long-da-lat-ve-dem-400w.webp 400w, assets/images/blog/hai-san-view-nha-long-da-lat-ve-dem-800w.webp 800w, assets/images/blog/hai-san-view-nha-long-da-lat-ve-dem.webp 1200w" sizes="(max-width:800px) calc(100vw - 48px), 752px" alt="Cô gái mặc áo lông trắng nâng khay hải sản bên bàn lẩu nướng ở Trạm Dừng Chill buổi tối, phía sau là thung lũng nhà lồng lấp lánh đèn" loading="lazy"><figcaption>Một bàn ăn tối ở Trạm Dừng Chill, phía sau là thung lũng nhà lồng đã lên đèn.</figcaption></figure>
+
+<h2>Ăn tối ở Đà Lạt hết bao nhiêu tiền?</h2>
+
+<p>Ăn nướng tại bàn ở Trạm Dừng Chill phổ biến 150.000đ–400.000đ một người, đã gồm VAT; trong tháng 12/2026, cứ năm bàn thì bốn bàn nằm trong khoảng này. Ăn vặt chợ đêm thường nhẹ tiền hơn vì mỗi phần nhỏ, nhưng giá mỗi hàng mỗi khác, nên hỏi trước khi gọi. Bảng tính theo số người có ở bài <a href="an-nuong-da-lat-bao-nhieu-tien.html">ăn nướng Đà Lạt bao nhiêu tiền</a>.</p>
+
+<h2>Ở ngay trung tâm thì tối nay ăn gì?</h2>
+
+<p>Ở trung tâm, tiện hơn cả là ăn vặt chợ đêm: bánh tráng nướng, bánh căn, bánh mì xíu mại, rồi kết thúc bằng ly sữa đậu nành nóng. Muốn ngồi yên một chỗ cho ấm thì tìm một quán lẩu gần chỗ nghỉ, khỏi phải chạy xe về khuya.</p>
+
+<p>Ăn ở trung tâm thì không có tàu và thung lũng để ngắm, bù lại bạn đi bộ được và muốn về lúc nào cũng tiện. Danh sách món nằm ở bài <a href="an-vat-da-lat-buoi-toi.html">ăn vặt Đà Lạt buổi tối</a>; còn muốn đi chơi tiếp sau bữa tối thì xem <a href="da-lat-ve-dem-di-dau.html">Đà Lạt về đêm đi đâu</a>. Ở lại hai đêm thì nên chia ra: một tối ra Trại Mát ăn nướng ngắm tàu, một tối ở trung tâm ăn vặt, như trong <a href="lich-trinh-da-lat-3-ngay-2-dem.html">lịch trình Đà Lạt 3 ngày 2 đêm</a>.</p>
+
+<h2>Ra Trại Mát buổi tối đi thế nào?</h2>
+
+<p>Từ chợ Đà Lạt hoặc hồ Xuân Hương ra Trạm Dừng Chill khoảng 7 km, chạy xe khoảng 20 phút theo hướng Trại Mát. Xe máy, ô tô, Grab và taxi đều vào được tận nơi; quán có bãi đỗ miễn phí cho xe máy và ô tô con.</p>
+
+<ul>
+  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
+  <li><strong>Giờ mở cửa:</strong> 15:00–23:00.</li>
+  <li><strong>Đặt bàn:</strong> <a href="/#booking">đặt trên website</a>, nhắn <a href="https://zalo.me/4465991983952548662" target="_blank" rel="noopener">Zalo của quán</a> hoặc gọi <a href="tel:0989765070">0989.765.070</a>. Đặt trong giờ mở cửa thì quán xác nhận trong khoảng 15 phút; bàn ăn bình thường không cần cọc.</li>
+</ul>
+
+<p>Vẫn chưa quyết được? Đói và lạnh thì cứ chọn chỗ có lửa, có mái. Còn muốn tối nay có chuyện để kể thì ra Trại Mát, ngồi nướng và đợi đoàn tàu sáng đèn chạy qua.</p>`,
+        _faq: [
+            { q: "Tối nay ăn gì ở Đà Lạt mà vừa ăn vừa ngắm cảnh?", a: "Ăn nướng hoặc lẩu ở Trại Mát, cách trung tâm khoảng 7 km. Ở Trạm Dừng Chill, bàn ăn nhìn xuống đường tàu và thung lũng nhà lồng: tàu chạy qua quán trong khung 16:30 – 21:25, nhà lồng lên đèn từ khoảng 18:30." },
+            { q: "Ăn tối ở Đà Lạt hết bao nhiêu tiền một người?", a: "Ăn nướng tại bàn ở Trạm Dừng Chill phổ biến 150.000đ–400.000đ một người, đã gồm VAT. Ăn vặt chợ đêm thường nhẹ tiền hơn vì mỗi phần nhỏ; giá mỗi hàng mỗi khác nên hỏi trước khi gọi." },
+            { q: "Ngồi ăn có chắc thấy tàu đêm không?", a: "Tàu chạy qua Trạm Dừng Chill trong khung 16:30 – 21:25, giờ từng chuyến do bên đường sắt sắp và có thể đổi. Muốn gặp tàu thì ngồi thong thả trong khung này và chọn dãy bàn nhìn ra đường ray khi đặt." },
+            { q: "Trời mưa có ăn nướng ngoài trời ở Đà Lạt được không?", a: "Được, nếu quán có mái che. Trạm Dừng Chill có khu mái che rộng vẫn nhìn ra thung lũng; trời lạnh có mền và lò than sưởi, trời mưa quán phát áo mưa miễn phí." },
+            { q: "Sau 21 giờ ở Đà Lạt còn chỗ nào ăn tối không?", a: "Còn. Trạm Dừng Chill mở tới 23:00, chỉ là khung tàu chạy qua quán kết thúc lúc 21:25. Đà Lạt ít chỗ mở khuya, nên tới quán nào cũng gọi hỏi giờ trước khi chạy xe." },
+            { q: "Đi ăn tối ở Đà Lạt có cần đặt bàn trước không?", a: "Nên đặt, nhất là cuối tuần. Ở Trạm Dừng Chill, khung 17:30–19:00 thường kín và không nhận đặt bàn mới, nên chọn giờ tới trước 17:30 hoặc từ 19:30. Đặt trên website hoặc gọi 0989.765.070; bàn ăn bình thường không cần cọc." }
+        ]
     }
 ];

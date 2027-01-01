@@ -63,6 +63,8 @@ const DICH = {
   "lau-nuong-da-lat-mua-lanh":      { bac: "C", trongSo: 1.25, tag: ["nuong", "tau", "du-lich"] },
   "setup-sinh-nhat-mien-phi-da-lat":{ bac: "C", trongSo: 1.25, tag: ["tiec", "nuong", "nha-long"] },
   "mon-nuong-ngon-nhat-da-lat":     { bac: "C", trongSo: 1.25, tag: ["nuong", "chi-phi", "tau"] },
+  // 01/01/2027: bài "tối nay ăn gì" — khách đang phân vân giữa nướng, lẩu, ăn vặt chợ đêm
+  "toi-nay-an-gi-da-lat":           { bac: "C", trongSo: 1.25, tag: ["ban-dem", "an-vat", "nuong", "tau", "du-lich"] },
   "da-lat-cho-nguoi-nuoc-ngoai":    { bac: "C", trongSo: 1.00, lang: "en", tag: ["nuoc-ngoai", "nuong", "chi-phi", "dat-ban"] },
 
   // ── Bậc R — cân ngân sách

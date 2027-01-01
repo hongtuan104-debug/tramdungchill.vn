@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog English — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "toi-nay-an-gi-da-lat",
+  "title": "What to Eat in Da Lat Tonight? Pick by Weather, Time &amp; Group",
+  "category": "Da Lat food",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+  "imageAlt": "Guests at wooden tables by the railing in the evening, with a Dalat Plateau Rail Road carriage outlined in yellow lights just below and glowing greenhouse roofs further off in the valley",
+  "badge": "New",
+  "featured": false,
+  "excerpt": "<strong>What should you eat in Da Lat tonight</strong>? Quick picks by weather, time and who you're with: charcoal BBQ with the evening train in Trai Mat, a steaming hotpot on a rainy day, or night market snacks. Plus the dishes guests often order in the evening, taken from our December 2026 bills.",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "Good BBQ Restaurants in Da Lat: 7 Signs to Spot a Great Grill House Before You Order",
   "category": "Da Lat BBQ restaurants",

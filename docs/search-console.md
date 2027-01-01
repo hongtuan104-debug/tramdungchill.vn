@@ -215,6 +215,10 @@ CLS 0,00; trang Thực đơn điện thoại INP 309ms ❌; máy tính đạt. C
   trang chủ ("quán nướng đà lạt" 2.900, "tiệm nướng đà lạt" 1.600). Thêm 1 link ở Cẩm nang trang chủ; 3 bài noindex đổi
   1 thẻ gợi ý do máy tự cân lại. Khi so: loại URL này khỏi phép so, và nếu trang chủ tụt hạng cho 2 từ gốc thì xem bài
   này có đang hiện thay trang chủ không (tiền lệ 02/08: `top-quan-nuong-da-lat` giành từ với trang chủ → dồn canonical về "/").
+- 01/01/2027: bài index mới `blog/toi-nay-an-gi-da-lat.html` (+ 6 bản dịch), sếp bảo "tối ưu phần SEO cho cả 3 website" + "tối ưu GEO đi"
+  trong đợt core update 01/2027. Nhắm câu hỏi rộng "tối nay ăn gì ở Đà Lạt" mà ChatGPT không nhắc tới quán (đo 01/01). Thêm 1 link ở Cẩm nang,
+  khai `data/dln-map.js` nên thẻ "Gợi ý cho bạn" của một số bài được máy cân lại. Cùng ngày: bài `lich-trinh-da-lat-3-ngay-2-dem` đổi bữa tối
+  ở quán từ ngày 1 sang ngày 2 (đi cùng hướng Cầu Đất – chùa Linh Phước), thêm mục cho cặp đôi; title, H1, URL giữ nguyên. Loại 2 URL này khỏi phép so.
 
 **Đọc thế nào** (theo tài liệu core update của Google):
 1. Tách **tên quán** ("trạm dừng chill", "tram dung chill") khỏi **không tên quán**. Truy vấn tên quán gần như luôn

@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog 한국어 — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "toi-nay-an-gi-da-lat",
+  "title": "오늘 저녁 달랏에서 뭐 먹을까? 날씨·시간·동행에 따라 고르기",
+  "category": "달랏 음식",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+  "imageAlt": "저녁에 난간 옆 나무 테이블에 앉은 손님들, 바로 아래에는 노란 조명을 두른 Dalat Plateau Rail Road 객차, 멀리 계곡에는 불이 켜진 비닐하우스 지붕들",
+  "badge": "새 글",
+  "featured": false,
+  "excerpt": "<strong>오늘 저녁 달랏에서 뭐 먹을까</strong>? 짜이맛에서 야간 관광열차를 보며 먹는 숯불구이, 비 오는 날의 뜨끈한 전골, 야시장 길거리 간식까지 날씨와 시간, 함께 가는 사람에 따라 빠르게 골라 보세요. 저희 가게의 2026년 12월 영수증을 바탕으로 손님들이 저녁에 자주 주문하는 메뉴도 소개해요.",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "달랏 바비큐 맛집: 7가지 신호로 주문 전에 알아보는 법",
   "category": "달랏 바비큐 식당",

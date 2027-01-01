@@ -1,6 +1,18 @@
 /* Blog listing data (lightweight — no body). Auto-sinh bởi generate-blog-pages.js — KHÔNG sửa tay. */
 const BLOG_ARTICLES = [
   {
+    "id": "toi-nay-an-gi-da-lat",
+    "title": "Tối Nay Ăn Gì Ở Đà Lạt? Chọn Theo Thời Tiết, Giờ Đi Và Người Đi Cùng",
+    "category": "Ẩm thực Đà Lạt",
+    "date": "2027-01-01",
+    "image": "assets/images/blog/tau-lua-da-lat-sang-den-ve-dem.webp",
+    "imageAlt": "Khách ngồi bàn gỗ bên lan can buổi tối, ngay dưới là toa tàu Dalat Plateau Rail Road viền đèn vàng, xa hơn là mái nhà lồng sáng đèn trong thung lũng",
+    "badge": "Mới",
+    "featured": false,
+    "excerpt": "<strong>Tối nay ăn gì ở Đà Lạt</strong>? Chọn nhanh theo thời tiết, giờ đi và người đi cùng: nướng than ngắm tàu đêm ở Trại Mát, lẩu nóng ngày mưa, hay ăn vặt chợ đêm. Kèm những món khách hay gọi buổi tối, lấy từ hóa đơn tháng 12/2026 của quán.",
+    "tags": []
+  },
+  {
     "id": "quan-nuong-ngon-da-lat",
     "title": "Quán Nướng Ngon Đà Lạt: 7 Dấu Hiệu Nhận Ra Tiệm Nướng Ngon Trước Khi Gọi Món",
     "category": "Quán nướng Đà Lạt",
