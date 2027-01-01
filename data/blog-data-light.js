@@ -13,6 +13,30 @@ const BLOG_ARTICLES = [
     "tags": []
   },
   {
+    "id": "san-may-doi-che-cau-dat",
+    "title": "Săn Mây Đồi Chè Cầu Đất: Đi Mấy Giờ, Xong Về Ăn Ở Đâu?",
+    "category": "Du lịch Đà Lạt",
+    "date": "2027-01-01",
+    "image": "assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+    "imageAlt": "Dãy bàn gỗ dưới mái che vàng ở Trạm Dừng Chill vào buổi chiều, nhìn ra thung lũng nhà lồng trắng Đà Lạt",
+    "badge": "Mới",
+    "featured": false,
+    "excerpt": "<strong>Săn mây đồi chè Cầu Đất</strong>: đi mấy giờ, tháng nào dễ gặp mây, vé bao nhiêu, đường bao xa, rồi ghé đâu ăn sáng và ăn tối trên đường về. Kèm lịch một ngày cho cả người dậy sớm lẫn người đi buổi chiều.",
+    "tags": []
+  },
+  {
+    "id": "da-lat-cung-bo-me-lon-tuoi",
+    "title": "Đưa Bố Mẹ Lớn Tuổi Đi Đà Lạt: Đi Đâu Đỡ Mỏi Chân, Ăn Ở Đâu?",
+    "category": "Du lịch Đà Lạt",
+    "date": "2027-01-01",
+    "image": "assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+    "imageAlt": "Toa tàu xám Dalat Plateau Rail Road trên đường ray ngay dưới lan can gỗ của quán, có biển báo giao cắt đường sắt, phía sau là nhà kính và căn nhà hồng",
+    "badge": "Mới",
+    "featured": false,
+    "excerpt": "<strong>Đưa bố mẹ lớn tuổi đi Đà Lạt</strong>: chỗ nào ít phải đi bộ, chỗ nào nhiều bậc, đi giờ nào cho ấm, có được giảm giá vé không, và chọn quán ăn tối thế nào. Kèm lịch hai ngày đi chậm.",
+    "tags": []
+  },
+  {
     "id": "quan-nuong-ngon-da-lat",
     "title": "Quán Nướng Ngon Đà Lạt: 7 Dấu Hiệu Nhận Ra Tiệm Nướng Ngon Trước Khi Gọi Món",
     "category": "Quán nướng Đà Lạt",
@@ -93,7 +117,7 @@ const BLOG_ARTICLES = [
     "imageAlt": "Cô gái đứng giữa cổng tròn gắn chữ đèn trạm dừng chill, hai bên là luống hoa đỏ và cẩm tú cầu, trời hoàng hôn tím hồng phía sau",
     "badge": "",
     "featured": false,
-    "excerpt": "Ăn vặt Đà Lạt buổi tối nên ăn gì? 15 món chợ đêm đáng thử từ bánh tráng nướng, bánh căn tới sữa đậu nành nóng, kèm thứ tự nên ăn và mẹo đi không bị no ngang.",
+    "excerpt": "Ăn vặt Đà Lạt buổi tối ở chợ đêm: chợ nằm đường nào, mấy giờ đông, 15 món nên thử kèm giá, gửi xe ở đâu, nên ăn tối trước hay ăn luôn ở chợ.",
     "tags": []
   },
   {

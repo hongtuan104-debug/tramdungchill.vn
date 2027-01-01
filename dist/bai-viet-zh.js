@@ -13,6 +13,30 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "san-may-doi-che-cau-dat",
+  "title": "大叻 Cầu Đất 茶山追云海：几点去，看完去哪吃？",
+  "category": "大叻旅游",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+  "imageAlt": "下午 Trạm Dừng Chill 黄色顶棚下的一排木桌，面向大叻白色温室大棚山谷",
+  "badge": "新",
+  "featured": false,
+  "excerpt": "<strong>Cầu Đất 茶山追云海</strong>：几点去、哪几个月容易遇到云海、门票多少、路有多远，以及回程去哪吃早餐和晚餐。另附一日行程，早起去和下午去的都有。",
+  "tags": []
+ },
+ {
+  "id": "da-lat-cung-bo-me-lon-tuoi",
+  "title": "带年长父母游大叻：去哪玩不累腿，去哪吃？",
+  "category": "大叻旅游",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+  "imageAlt": "灰色的 Dalat Plateau Rail Road 车厢在店木栏杆正下方的铁轨上，旁边有铁路道口标志，后方是温室和一栋粉色房子",
+  "badge": "新",
+  "featured": false,
+  "excerpt": "<strong>带年长父母游大叻</strong>：哪里走路少、哪里台阶多、几点出门暖和、买票有没有优惠，以及晚餐餐厅怎么选。另附两天的慢游行程。",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "大叻好吃的烧烤店：点菜前就能认出好烧烤店的 7 个迹象",
   "category": "大叻烧烤店",
@@ -86,14 +110,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "an-vat-da-lat-buoi-toi",
-  "title": "大叻夜间小吃——15 种夜市必尝美食，以及如何玩转整晚",
+  "title": "大叻夜市攻略：15 种值得一试的小吃，一个晚上怎么逛",
   "category": "大叻美食",
   "date": "2026-07-30",
   "image": "/assets/images/blog/cong-tron-hoang-hon-da-lat.webp",
   "imageAlt": "女孩站在挂着 trạm dừng chill 灯字的圆形拱门中，两旁是红花花坛和绣球花，身后是紫粉色的日落天空",
   "badge": "",
   "featured": false,
-  "excerpt": "大叻晚上吃什么小吃？15 种值得一试的夜市美食，从烤米纸、陶模米饼到热豆浆，附上推荐的品尝顺序，以及避免吃到一半就撑的窍门。",
+  "excerpt": "晚上去大叻夜市吃小吃：夜市在哪条街、几点热闹、15 种值得一试的小吃和价格、车停哪里，以及该先吃晚餐还是直接在夜市吃。",
   "tags": []
  },
  {

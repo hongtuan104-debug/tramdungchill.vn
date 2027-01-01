@@ -67,6 +67,8 @@ const DICH = {
   "mon-nuong-ngon-nhat-da-lat":     { bac: "C", trongSo: 1.25, tag: ["nuong", "chi-phi", "tau"] },
   // 01/01/2027: bài "tối nay ăn gì" — khách đang phân vân giữa nướng, lẩu, ăn vặt chợ đêm
   "toi-nay-an-gi-da-lat":           { bac: "C", trongSo: 1.25, tag: ["ban-dem", "an-vat", "nuong", "tau", "du-lich"] },
+  // 01/01/2027: nửa bài là chọn quán ăn tối cho bố mẹ (năm điều cần hỏi, bữa gọi thử có giá) → bậc C
+  "da-lat-cung-bo-me-lon-tuoi":     { bac: "C", trongSo: 1.00, tag: ["du-lich", "gia-dinh", "tau"] },
   "da-lat-cho-nguoi-nuoc-ngoai":    { bac: "C", trongSo: 1.00, lang: "en", tag: ["nuoc-ngoai", "nuong", "chi-phi", "dat-ban"] },
 
   // ── Bậc R — cân ngân sách
@@ -79,6 +81,8 @@ const DICH = {
 
   // ── Bậc O — còn đang tìm hiểu Đà Lạt nói chung
   "da-lat-mua-nao-dep-nhat":        { bac: "O", trongSo: 0.70, tag: ["du-lich", "hoang-hon"] },
+  // 01/01/2027: bài du lịch thuần, trọng số thấp để không lấn chỗ các bài dẫn khách lên bậc cao hơn
+  "san-may-doi-che-cau-dat":        { bac: "O", trongSo: 0.30, tag: ["du-lich", "hoang-hon"] },
   "dac-san-da-lat-mua-ve":          { bac: "O", trongSo: 0.70, tag: ["an-vat", "du-lich"] },
   "cam-trai-da-lat":                { bac: "O", trongSo: 0.70, tag: ["du-lich"] },
   "lich-trinh-da-lat-3-ngay-2-dem": { bac: "O", trongSo: 0.70, tag: ["du-lich", "an-vat", "nuong"] },

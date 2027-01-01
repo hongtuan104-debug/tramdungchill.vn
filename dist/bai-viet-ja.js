@@ -13,6 +13,30 @@ const BLOG_ARTICLES = [
   "tags": []
  },
  {
+  "id": "san-may-doi-che-cau-dat",
+  "title": "ダラット・カウダットの茶畑で雲海を見る：何時に行って、帰りはどこで食べる？",
+  "category": "ダラット旅行",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/day-ban-mai-che-view-nha-long-da-lat.webp",
+  "imageAlt": "午後のTrạm Dừng Chill、黄色い屋根の下に並ぶ木のテーブル席。ダラットの白いビニールハウスの谷を望む",
+  "badge": "新着",
+  "featured": false,
+  "excerpt": "<strong>カウダットの茶畑で雲海を見る</strong>：行く時間、雲海が出やすい月、料金、距離、帰り道に朝食と夕食をとる場所を紹介します。早起きする人にも、午後に行く人にも使える一日プラン付きです。",
+  "tags": []
+ },
+ {
+  "id": "da-lat-cung-bo-me-lon-tuoi",
+  "title": "年配の両親と行くダラット：足が疲れにくい行き先と、食事の店は？",
+  "category": "ダラット旅行",
+  "date": "2027-01-01",
+  "image": "/assets/images/blog/tau-lua-da-lat-duoi-lan-can-quan.webp",
+  "imageAlt": "店の木の手すりのすぐ下、線路上にあるグレーのDalat Plateau Rail Roadの客車と踏切標識。背後にはビニールハウスとピンクの家",
+  "badge": "新着",
+  "featured": false,
+  "excerpt": "<strong>年配の両親と行くダラット</strong>：あまり歩かずに済む場所、階段の多い場所、暖かい時間帯、シニア割引はあるか、夕食の店の選び方を紹介します。ゆったり回る二日間のプラン付きです。",
+  "tags": []
+ },
+ {
   "id": "quan-nuong-ngon-da-lat",
   "title": "ダラットのおいしいバーベキュー店：注文前に良い店を見分ける7つのポイント",
   "category": "ダラットのBBQ店",
@@ -86,14 +110,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "an-vat-da-lat-buoi-toi",
-  "title": "ダラットの夜の食べ歩き — ナイトマーケットで試したい15品と、夜を満喫する回り方",
+  "title": "ダラット・ナイトマーケット：試したい屋台グルメ15品と値段、混む時間、夜の回り方",
   "category": "ダラットグルメ",
   "date": "2026-07-30",
   "image": "/assets/images/blog/cong-tron-hoang-hon-da-lat.webp",
   "imageAlt": "「trạm dừng chill」の光る文字がついた丸いゲートの中に立つ女性。両側には赤い花の花壇とアジサイ、背後には紫がかったピンクの夕焼け空",
   "badge": "",
   "featured": false,
-  "excerpt": "ダラットの夜の屋台グルメは何を食べる？バインチャンヌン、バインカンからホット豆乳まで、ナイトマーケットで試したい15品と、食べる順番、途中でお腹いっぱいにならないコツを紹介します。",
+  "excerpt": "ダラット・ナイトマーケットの食べ歩きガイド。市場はどの通りか、何時ごろ混むか、試したい15品と値段、バイクを預ける場所、夕食は先に済ませるか市場で食べるかまで紹介します。",
   "tags": []
  },
  {
