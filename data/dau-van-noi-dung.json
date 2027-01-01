@@ -1,6 +1,6 @@
 {
   "_ghiChu": "Dấu vân phần CHỮ HIỂN THỊ của từng trang trong sitemap. Máy tự ghi — đừng sửa tay. Xem scripts/cap-nhat-lastmod.js.",
-  "capNhatLuc": "2026-12-31",
+  "capNhatLuc": "2027-01-01",
   "trang": {
     "https://tramdungchill.vn/": "4cac62a97158b5d5b4c72f02d5b1bb8b68752d13",
     "https://tramdungchill.vn/blog.html": "96daba095151adfdb6bf7b669d03b32503c5ec34",
@@ -11,10 +11,11 @@
     "https://tramdungchill.vn/dip/team-building.html": "b3a970095fadcf5c3fc6723f854893fa50eab18d",
     "https://tramdungchill.vn/duong-di/": "1bb3975485e5ae7467f13c0255987b67db200787",
     "https://tramdungchill.vn/chinh-sach-du-lieu/": "49388031fe19c9afd73f20c39abf5e0cbccffd8c",
-    "https://tramdungchill.vn/tuyen-dung/": "8fd154cc4cecccf8411fbff941990c7d91f1455d",
-    "https://tramdungchill.vn/tuyen-dung/phuc-vu.html": "65b7405e3dc49649abbc39e069248575fc488d58",
-    "https://tramdungchill.vn/tuyen-dung/bep-chinh.html": "d2d53c6371c3a9af5051447413ed891c3f987649",
-    "https://tramdungchill.vn/tuyen-dung/phu-bep.html": "a59c90739b25488820742a235d9aaafb462bc07b",
+    "https://tramdungchill.vn/tuyen-dung/": "a91f20d3e7190086d0624e8126e25cec69035fd8",
+    "https://tramdungchill.vn/tuyen-dung/phuc-vu.html": "477702dc4219d52c2de6645251bc51d1e9265fd6",
+    "https://tramdungchill.vn/tuyen-dung/bep-chinh.html": "20896c8e277b2dfbad7612cc6992d8caaa34df6e",
+    "https://tramdungchill.vn/tuyen-dung/phu-bep.html": "3b37791491bbda8d7790fd36184b60101dca81e5",
+    "https://tramdungchill.vn/tuyen-dung/viec-lam-da-lat-bao-an-o.html": "0aafb61710e45cc147b56ff8e723481cc47a8dfe",
     "https://tramdungchill.vn/blog/nuong-bbq-ngam-xe-lua.html": "c9a3fdb657761d3d5631973b281d6a36008a8a4e",
     "https://tramdungchill.vn/blog/hen-ho-da-lat.html": "c9bbc023aac212efc21b639b35c933fea389e175",
     "https://tramdungchill.vn/blog/quan-an-gia-dinh-da-lat.html": "9786c93d63c7ae8d3f9551c8d04d4422c8f98b4c",
