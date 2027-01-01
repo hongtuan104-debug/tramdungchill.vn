@@ -3656,7 +3656,7 @@ const BLOG_ARTICLES = [
 <p>Tới trước 17:30 hoặc từ 19:30 là dễ có bàn; khung 17:30–19:00 ở Trạm Dừng Chill thường kín và không nhận đặt bàn mới. Trời lạnh, ăn lẩu sau 19:30 còn được ngắm nhà lồng sáng đèn dưới thung lũng.</p>
 
 <ul>
-  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Từ chợ Đà Lạt ra khoảng 7 km, chạy xe khoảng 20 phút; xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
+  <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Từ chợ Đà Lạt ra khoảng 9 km, chạy xe khoảng 20 phút; xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
   <li><strong>Giờ mở cửa:</strong> 15:00–23:00.</li>
   <li><strong>Mức chi:</strong> phổ biến 150.000–400.000đ một người, đã gồm VAT.</li>
   <li><strong>Đỗ xe:</strong> bãi đỗ xe miễn phí cho xe máy và ô tô con; giờ cao điểm có thể phải đỗ xa hơn khoảng 100–200 m.</li>
@@ -7183,7 +7183,7 @@ const BLOG_ARTICLES = [
 
 <h2>Ra Trại Mát buổi tối đi thế nào?</h2>
 
-<p>Từ chợ Đà Lạt hoặc hồ Xuân Hương ra Trạm Dừng Chill khoảng 7 km, chạy xe khoảng 20 phút theo hướng Trại Mát. Xe máy, ô tô, Grab và taxi đều vào được tận nơi; quán có bãi đỗ miễn phí cho xe máy và ô tô con.</p>
+<p>Từ chợ Đà Lạt hoặc hồ Xuân Hương ra Trạm Dừng Chill khoảng 7–9 km, chạy xe khoảng 20 phút theo hướng Trại Mát. Xe máy, ô tô, Grab và taxi đều vào được tận nơi; quán có bãi đỗ miễn phí cho xe máy và ô tô con.</p>
 
 <ul>
   <li><strong>Địa chỉ:</strong> 111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng. Xem <a href="../duong-di/">đường đi có video chỉ đường</a>.</li>
@@ -7545,7 +7545,7 @@ const BLOG_ARTICLES = [
 </tbody>
 </table>
 
-<p>Tiền vé cho lịch này khoảng 368.000đ một người: Datanla 80.000đ, máng trượt 130.000đ, Crazy House 80.000đ, tàu một chiều 78.000đ. Từ quán về chợ Đà Lạt khoảng 7 km, GrabCar 4 chỗ tính theo <a href="https://www.grab.com/vn/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/" target="_blank" rel="nofollow noopener">bảng giá Grab</a> ngày 8/7/2026 là khoảng 96.000đ, giờ cao điểm có thể cao hơn. Ở lâu hơn thì xem <a href="lich-trinh-da-lat-3-ngay-2-dem.html">lịch trình Đà Lạt 3 ngày 2 đêm</a>.</p>
+<p>Tiền vé cho lịch này khoảng 368.000đ một người: Datanla 80.000đ, máng trượt 130.000đ, Crazy House 80.000đ, tàu một chiều 78.000đ. Từ quán về chợ Đà Lạt khoảng 9 km, GrabCar 4 chỗ tính theo <a href="https://www.grab.com/vn/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/" target="_blank" rel="nofollow noopener">bảng giá Grab</a> ngày 1/1/2027 là khoảng 125.000–135.000đ, giờ cao điểm có thể cao hơn. Ở lâu hơn thì xem <a href="lich-trinh-da-lat-3-ngay-2-dem.html">lịch trình Đà Lạt 3 ngày 2 đêm</a>.</p>
 
 <h2>Đi với ai thì nên chọn chỗ nào?</h2>
 
