@@ -6946,7 +6946,7 @@ const BLOG_ARTICLES = [
 
 <p>Quán nướng ngon ở Đà Lạt là quán làm tốt cả phần ăn lẫn phần ngồi: thịt tươi, ướp vừa, lửa than đủ nóng để thịt chín nhanh mà không cháy, và chỗ ngồi đủ ấm để bạn ăn thong thả giữa tiết trời se lạnh.</p>
 
-<p>Phần ngồi ở Đà Lạt quan trọng hơn nhiều thành phố khác. Theo bảng khí hậu trên <a href="https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t" target="_blank" rel="noopener">Wikipedia</a>, mùa khô (tháng 11 – tháng 4) đêm trung bình chỉ khoảng 11–14°C, lạnh nhất vào tháng 1. Ngồi quanh bếp than giữa cái lạnh ấy là thứ làm nên tiếng của món nướng Đà Lạt, nhưng cũng có nghĩa là một bữa ngon có thể hỏng chỉ vì gió lùa, mưa tạt hay thịt nguội nhanh trên đĩa.</p>
+<p>Phần ngồi ở Đà Lạt quan trọng hơn nhiều thành phố khác. Theo số liệu trạm Đà Lạt trong quy chuẩn <a href="https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/9/38001/42006-1-2022763-76402-2022-tt-bxd.pdf" target="_blank" rel="nofollow noopener">QCVN 02:2022/BXD</a>, mùa khô (tháng 11 – tháng 4) lúc 19 giờ trung bình chỉ 16–19°C, gần sáng 12–15°C, lạnh nhất vào tháng 1. Ngồi quanh bếp than giữa cái lạnh ấy là thứ làm nên tiếng của món nướng Đà Lạt, nhưng cũng có nghĩa là một bữa ngon có thể hỏng chỉ vì gió lùa, mưa tạt hay thịt nguội nhanh trên đĩa.</p>
 
 <h2>7 dấu hiệu nhận ra tiệm nướng ngon trước khi gọi món</h2>
 
@@ -7472,21 +7472,21 @@ const BLOG_ARTICLES = [
 <thead><tr><th scope="col">Chỗ chơi</th><th scope="col">Vé người lớn</th><th scope="col">Giờ mở cửa</th></tr></thead>
 <tbody>
 <tr><td><strong>Trung tâm:</strong> hồ Xuân Hương</td><td>Miễn phí</td><td>Cả ngày</td></tr>
-<tr><td>Ga Đà Lạt</td><td>50.000đ; có vé tàu thì khỏi mua</td><td>6:00–18:00</td></tr>
-<tr><td>Crazy House (Biệt thự Hằng Nga)</td><td>80.000đ</td><td>8:30–18:00</td></tr>
+<tr><td>Ga Đà Lạt</td><td>50.000đ; có vé tàu thì khỏi mua</td><td>7:30–17:00</td></tr>
+<tr><td>Crazy House (Biệt thự Hằng Nga)</td><td>80.000đ</td><td>8:30–19:00</td></tr>
 <tr><td>Dinh III Bảo Đại</td><td>Khoảng 60.000đ</td><td>7:00–17:30</td></tr>
 <tr><td>Vườn hoa thành phố</td><td>Khoảng 100.000đ</td><td>6:30–18:00</td></tr>
 <tr><td>Chợ đêm Đà Lạt</td><td>Miễn phí</td><td>Từ khoảng 17:00</td></tr>
-<tr><td><strong>Phía nam:</strong> thác Datanla, cách trung tâm khoảng 5 km</td><td>80.000đ; máng trượt từ 110.000đ</td><td>7:30–16:30</td></tr>
+<tr><td><strong>Phía nam:</strong> thác Datanla, cách trung tâm khoảng 5 km</td><td>80.000đ; máng trượt từ 110.000đ</td><td>7:15–17:00, bán vé tới 16:30</td></tr>
 <tr><td>Cáp treo đồi Robin</td><td>120.000đ một chiều, 150.000đ khứ hồi</td><td>7:30–17:00; thứ Hai tới thứ Sáu nghỉ 12:00–13:00</td></tr>
-<tr><td>Thiền viện Trúc Lâm và hồ Tuyền Lâm</td><td>Miễn phí</td><td>7:00–17:00</td></tr>
+<tr><td>Thiền viện Trúc Lâm và hồ Tuyền Lâm</td><td>Miễn phí</td><td>Thiền viện khoảng 5:00–21:00</td></tr>
 <tr><td><strong>Phía đông:</strong> tàu du lịch Đà Lạt – Trại Mát, 7 km</td><td>Một chiều từ 78.000đ, tàu đêm từ 124.000đ</td><td>Theo từng chuyến, có chuyến tối</td></tr>
 <tr><td>Chùa Linh Phước ở Trại Mát, khoảng 8 km</td><td>Miễn phí</td><td>7:00–17:00</td></tr>
 <tr><td>Ăn nướng ngắm tàu và nhà lồng ở Trạm Dừng Chill, Trại Mát, khoảng 7 km</td><td>Không có vé; mức chi 150.000–400.000đ</td><td>15:00–23:00</td></tr>
 <tr><td>Đồi chè Cầu Đất, khoảng 20–26 km</td><td>Vào đồi miễn phí</td><td>Ra vào tự do</td></tr>
-<tr><td><strong>Phía bắc:</strong> Thung lũng Tình Yêu</td><td>250.000đ</td><td>7:00–17:00</td></tr>
+<tr><td><strong>Phía bắc:</strong> Thung lũng Tình Yêu</td><td>250.000đ</td><td>7:30–17:00</td></tr>
 <tr><td>Langbiang, khoảng 12 km</td><td>50.000đ; xe lên đỉnh Radar 120.000đ</td><td>7:30–17:00</td></tr>
-<tr><td>Giao lưu cồng chiêng dưới chân Langbiang</td><td>Khoảng 100.000–300.000đ, tuỳ có kèm đồ ăn</td><td>Khoảng 19:00–21:00</td></tr>
+<tr><td>Giao lưu cồng chiêng dưới chân Langbiang</td><td>Khoảng 150.000–300.000đ, tuỳ có kèm đồ ăn</td><td>Khoảng 18:30–20:30</td></tr>
 </tbody>
 </table>
 
@@ -7578,7 +7578,7 @@ const BLOG_ARTICLES = [
 
 <p>Sát bên, ở số 113, là <a href="https://www.xomleo.vn/" target="_blank" rel="nofollow noopener">Tiệm Nướng &amp; Chill Xóm Lèo</a>, quán cùng chủ, cũng nhìn ra thung lũng nhà lồng. Sau bữa tối mà chưa muốn về thì xem tiếp bài <a href="da-lat-ve-dem-di-dau.html">Đà Lạt về đêm đi đâu</a>.</p>`,
         _faq: [
-            { q: "Đà Lạt có gì chơi buổi tối?", a: "Buổi tối có ba việc dễ xếp chung một đêm: ăn nướng ở Trại Mát ngắm tàu sáng đèn và nhà lồng lên đèn từ khoảng 18:30, về trung tâm dạo chợ đêm lúc 20:00, rồi ngồi quán cà phê có người hát mộc. Thích văn hoá Tây Nguyên thì chọn một tối giao lưu cồng chiêng dưới chân Langbiang, khoảng 19:00–21:00." },
+            { q: "Đà Lạt có gì chơi buổi tối?", a: "Buổi tối có ba việc dễ xếp chung một đêm: ăn nướng ở Trại Mát ngắm tàu sáng đèn và nhà lồng lên đèn từ khoảng 18:30, về trung tâm dạo chợ đêm lúc 20:00, rồi ngồi quán cà phê có người hát mộc. Thích văn hoá Tây Nguyên thì chọn một tối giao lưu cồng chiêng dưới chân Langbiang, khoảng 18:30–20:30." },
             { q: "Đà Lạt có tàu đêm không, ngắm ở đâu đẹp?", a: "Có. Tàu du lịch tuyến Đà Lạt – Trại Mát có chuyến buổi tối, vé một chiều từ 124.000đ theo bảng giá áp dụng từ 19/8/2026. Không đi tàu mà chỉ muốn ngắm thì ngồi ở quán cạnh đường ray tại Trại Mát: tàu chạy qua Trạm Dừng Chill, quán của chúng tôi, trong khung 16:30 – 21:25." },
             { q: "Một ngày ở Đà Lạt nên đi đâu?", a: "Sáng đi hồ Xuân Hương và thác Datanla, trưa ghé Crazy House, chiều đi tàu xuống Trại Mát xem chùa Linh Phước, tối ăn nướng ở Trại Mát rồi về dạo chợ đêm. Tiền vé khoảng 368.000đ một người nếu có trượt máng và đi tàu một chiều." },
             { q: "Đà Lạt có gì đặc biệt mà nơi khác khó có?", a: "Tàu du lịch chạy trên 7 km đường sắt cũ, thung lũng nhà lồng thắp đèn mỗi đêm, Crazy House, chùa Linh Phước khảm mảnh sành và kho mộc bản triều Nguyễn. Ba thứ đầu có thể đi gọn trong một ngày." },
