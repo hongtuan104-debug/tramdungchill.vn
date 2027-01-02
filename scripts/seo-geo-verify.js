@@ -3130,7 +3130,8 @@ const CAU_AEO = (() => {
             if (thieu.length) loi.push(ma + ": thiếu " + thieu.length + " câu dịch (vd: " + thieu[0].slice(0, 60) + ") — node scripts/dich-trang.js --xuat " + ma);
         }
         // (c)–(f)
-        const BO_TEN = ["Tiệm Nướng Trạm Dừng Chill", "Trạm Dừng Chill", "Tiệm Nướng", "TIỆM NƯỚNG", "Tiếng Việt",
+        // Tên quán, tên đường trong danh bạ "quán nướng ngon": giữ nguyên chữ Việt ở mọi thứ tiếng (khách đưa tài xế xem)
+        const BO_TEN = [...kiem.TEN_DANH_BA, "Tiệm Nướng Trạm Dừng Chill", "Trạm Dừng Chill", "Tiệm Nướng", "TIỆM NƯỚNG", "Tiếng Việt",
             "111 Huỳnh Tấn Phát, Phường Xuân Trường - Đà Lạt, Lâm Đồng", "Huỳnh Tấn Phát", "Phường Xuân Trường", "Xuân Trường",
             "Đà Lạt", "Lâm Đồng", "Trại Mát", "Hồ Xuân Hương", "Xóm Lèo"];
         const VN = /[ạảãàáâậầấẩẫăắằặẳẵóòọõỏôộổỗồốơờớợởỡéèẻẹẽêếềệểễúùủũụưứừựửữíìỉĩịýỳỷỹỵđ]/i;

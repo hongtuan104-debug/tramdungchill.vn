@@ -73,6 +73,9 @@ function cssPhong(ma) {
     css += ':lang(' + ma + ') :is(em,i,cite,blockquote){font-style:normal}';
     if (ma === 'ko') css += ':lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}';
     if (ma === 'ja' || ma === 'zh') css += ':lang(' + ma + ') body{line-break:strict;overflow-wrap:anywhere}';
+    // Ô bảng: "anywhere" cho cột co hẹp hơn cả một con số → giá, giờ gãy đôi trên điện thoại ("262,00 / 0동", 02/01/2027).
+    // "break-word" chỉ bẻ khi một chữ dài hơn cả khung.
+    if (ma === 'ko' || ma === 'ja' || ma === 'zh') css += ':lang(' + ma + ') .blog-post-body :is(td,th){overflow-wrap:break-word}';
     return '<style id="phong-ngon-ngu">' + css + '</style>';
 }
 

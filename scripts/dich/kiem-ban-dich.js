@@ -87,7 +87,11 @@ function soKhop(goc, dich) {
 }
 
 // Tên riêng có dấu được phép giữ nguyên trong bản dịch (tên quán, địa chỉ, người, địa danh) — không tính khi đếm
-const TEN_RIENG = ['Tiệm Nướng Trạm Dừng Chill', 'Trạm Dừng Chill', 'Tiệm Nướng', 'Huỳnh Tấn Phát', 'Phường Xuân Trường', 'Xuân Trường',
+// Tên quán và tên đường trong danh bạ quán nướng (bài quan-nuong-ngon-da-lat): giữ nguyên ở mọi thứ tiếng.
+// Tên dài đứng trước tên ngắn, vì «Tiệm Nướng» ở dưới sẽ cắt mất phần đầu của «Tiệm Nướng Màu Vàng».
+const TEN_DANH_BA = ['Trung tâm Lưu trữ quốc gia IV', 'Sài Gòn Giải Phóng', '28B Trần Hưng Đạo', '80a Nam Hồ', '3 bis Đống Đa', 'Cửa hàng nướng Mậu Dịch', 'Chuyến Tàu Hoàng Hôn BBQ', 'Nướng Đường Tàu Đà Lạt', 'Quán Nướng Chill in Dalat', 'Tiệm nướng Thương Thương', 'Tiệm nướng Khói Thông', 'Tiệm nướng Our Memory', 'tiệm nướng trong rừng', 'Tiệm Nướng Màu Vàng', 'Fungi Chingu Chợ Đêm', 'Nậm Nướng Đà Lạt', 'Tiệm gà Túk Túk', 'Nậm Nướng 1900', 'Hoàng hôn 3000',
+    'Nguyễn Thị Minh Khai', 'Triệu Việt Vương', 'Trần Hưng Đạo', 'Trần Đại Nghĩa', 'Đặng Thái Thân', 'Hoàng Diệu', 'Khe Sanh', 'Đống Đa', 'Trần Phú', 'Nam Hồ', 'Đặng Việt Nga', 'Biệt thự Hằng Nga'];
+const TEN_RIENG = [...TEN_DANH_BA, 'Tiệm Nướng Trạm Dừng Chill', 'Trạm Dừng Chill', 'Tiệm Nướng', 'Huỳnh Tấn Phát', 'Phường Xuân Trường', 'Xuân Trường',
     'Đà Lạt', 'Lâm Đồng', 'Trại Mát', 'Hồ Xuân Hương', 'Xóm Lèo'];
 const CO_DAU_VIET = /[ạảãàáâậầấẩẫăắằặẳẵóòọõỏôộổỗồốơờớợởỡéèẻẹẽêếềệểễúùủũụưứừựửữíìỉĩịýỳỷỹỵđ]/i;
 
@@ -125,4 +129,4 @@ function kiemCau(ma, goc, dich) {
     return loi;
 }
 
-module.exports = { kiemCau, soKhop, CAM_DOC_QUYEN, SETUP };
+module.exports = { kiemCau, soKhop, CAM_DOC_QUYEN, SETUP, TEN_DANH_BA };

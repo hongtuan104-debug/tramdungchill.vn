@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog 中文 — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "da-lat-co-gi-choi",
+  "title": "大叻有什么好玩的地方？16 处大叻景点，从清晨玩到晚上，附门票价格和开放时间",
+  "category": "大叻旅游",
+  "date": "2027-01-02",
+  "image": "/assets/images/blog/khach-vay-tay-chao-tau-dem-da-lat.webp",
+  "imageAlt": "天刚黑时，坐在烧烤桌边的客人向驶过的亮灯观光小火车挥手，远处是大叻斋玛亮起灯的温室大棚",
+  "badge": "新",
+  "featured": false,
+  "excerpt": "<strong>大叻有什么好玩的地方</strong>？16 处大叻景点按方向排列，附门票价格和开放时间：Cầu Đất 追云海、达坦拉瀑布、疯狂屋、开往斋玛的观光小火车，晚上看大棚亮灯。只玩一天的人也有现成的行程。",
+  "tags": []
+ },
+ {
   "id": "toi-nay-an-gi-da-lat",
   "title": "大叻今晚吃什么？按天气、时间和同行的人来选",
   "category": "大叻美食",
@@ -38,14 +50,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "quan-nuong-ngon-da-lat",
-  "title": "大叻好吃的烧烤店：点菜前就能认出好烧烤店的 7 个迹象",
+  "title": "大叻烧烤哪家好吃？17 家店分区名单，附认出好店的 7 个迹象",
   "category": "大叻烧烤店",
   "date": "2026-11-26",
   "image": "/assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
   "imageAlt": "几片生猪五花在圆形木砧板上摆成扇形，粉红的瘦肉间夹着白色肥肉，旁边是雕成花的番茄、几段黄瓜、一小碗辣椒片和一小碗绿色蘸料",
   "badge": "新",
   "featured": false,
-  "excerpt": "<strong>大叻好吃的烧烤店</strong>怎么认出来？开烧烤店的人会看这 7 个迹象：肉新鲜、腌得适度、炭火够旺、蘸料、价格清楚、Google 评价，以及适合冷天的座位，另附 Trạm Dừng Chill 的自评。",
+  "excerpt": "<strong>大叻烧烤</strong>去哪吃，几点营业？这里有一份按区域整理的 17 家店名单，附营业时间；还教你怎么挑适合你们的区域，以及开烧烤店的人常看的 7 个迹象，让你在点菜前就认出好店。",
   "tags": []
  },
  {
@@ -129,7 +141,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "灰色的 Dalat Plateau Rail Road 车厢停在店木栏杆正下方的铁轨上，旁边有铁路道口标志，后方是温室和一栋粉色房子",
   "badge": "",
   "featured": false,
-  "excerpt": "想找一家能看火车的大叻餐厅？Trạm Dừng Chill 就在历史悠久的大叻—斋玛铁路上方烤 BBQ，Google 地图评分 4.8/5，共 7,344 条评价。",
+  "excerpt": "想找一家能看火车的大叻餐厅？Trạm Dừng Chill 就在历史悠久的大叻—斋玛铁路上方烤 BBQ，Google 地图评分 4.8/5，共 7,579 条评价。",
   "tags": []
  },
  {
@@ -189,7 +201,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "身穿毛绒外套的女孩在 Trạm Dừng Chill 的火锅和海鲜拼盘旁举杯，温室山谷上空是火红的橙色日落",
   "badge": "",
   "featured": false,
-  "excerpt": "大叻冷季去哪吃火锅烧烤？Trạm Dừng Chill——温暖炭炉、热火锅，看雾中山谷与火车，Google 4.8/5 星、7,344 条评价。",
+  "excerpt": "大叻冷季去哪吃火锅烧烤？Trạm Dừng Chill——温暖炭炉、热火锅，看雾中山谷与火车，Google 4.8/5 星、7,579 条评价。",
   "tags": []
  },
  {

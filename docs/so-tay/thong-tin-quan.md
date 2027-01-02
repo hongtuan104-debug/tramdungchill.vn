@@ -60,7 +60,7 @@
   - Đếm lại giá thì nhớ: "199K VND/person" trong blog-data.js là giá quán K-BBQ khác (không phải món quán), ví dụ `199K`
     trong docs/HOW-TO-UPDATE.md là mẫu. Từ điển `data/ban-dich/*.json` còn khoá câu mang giá cũ — cố ý, xem mục "Đa ngôn ngữ".
   Nếu quán thật có nhiều hơn, bổ sung vào menu-data.js rồi chạy generator, mọi chỗ tự khớp.
-- **Đánh giá:** 4,8/5 sao · **7.344 lượt** (GBP, đọc 18/10/2026 — tổng 5 mức sao 6.702+223+121+78+220; 04/09 là 7.060;
+- **Đánh giá:** 4,8/5 sao · **7.579 lượt** (Google Maps, đọc 02/01/2027; 18/10/2026 là 7.344, tổng 5 mức sao 6.702+223+121+78+220; 04/09 là 7.060;
   Google có tỉa bớt review, 24/08 từng thấy 7.123). Đổi số: `node scripts/normalize-review-count.js <số> <YYYY-MM-DD>` — script
   KHÔNG bắt dạng "N lượt" trong `data/blog-seo.js`, `data/blog-data.js`, `llms.txt`, `data/schema-data.js` (count) → sửa tay 4 file đó.
 - ⚠️ **Nguồn chuẩn cho mọi con số:** `data/facts.json`. Đừng chép số từ bài cũ —

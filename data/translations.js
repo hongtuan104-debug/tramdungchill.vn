@@ -26,7 +26,7 @@ var TRANSLATIONS = {
     'hero.cta': 'Đặt Bàn Ngay',
     'hero.menu': 'Xem Menu',
     'hero.scroll': 'Cuộn xuống',
-    'hero.trust1': '<strong>4.8/5</strong> · <strong>7.344</strong> đánh giá Google',
+    'hero.trust1': '<strong>4.8/5</strong> · <strong>7.579</strong> đánh giá Google',
 
     // Experience
     'exp.tag': 'Trải nghiệm độc đáo',
@@ -103,9 +103,9 @@ var TRANSLATIONS = {
 
     // Reviews (real testimonials)
     'reviews.tag': 'Khách nói gì',
-    'reviews.title': '<em>7.344 lượt đánh giá</em><br>4.8/5 sao trên Google',
+    'reviews.title': '<em>7.579 lượt đánh giá</em><br>4.8/5 sao trên Google',
     'reviews.on': 'trên Google Reviews',
-    'reviews.count': '· 7.344 đánh giá thực tế (số đọc ngày 18/10/2026)',
+    'reviews.count': '· 7.579 đánh giá thực tế (số đọc ngày 02/01/2027)',
     'reviews.cta': 'Xem tất cả đánh giá trên Google',
     'reviews.sub': 'Đã đến quán? <a href="https://maps.app.goo.gl/LYKSGggSms2nwTWq7" target="_blank" rel="noopener">Đánh giá ngay →</a>',
 
@@ -288,11 +288,12 @@ var TRANSLATIONS = {
     'guides.l13': 'Noel Đà Lạt đi đâu, ăn gì: lịch trình đêm 24/12',
     'guides.l14': 'Hẹn hò, cầu hôn Noel Đà Lạt',
     'guides.l15': 'Noel Đà Lạt cho gia đình có trẻ nhỏ',
-    'guides.l16': 'Quán nướng ngon Đà Lạt: 7 dấu hiệu nhận biết',
+    'guides.l16': 'Quán nướng ngon Đà Lạt: 17 quán theo khu, 7 dấu hiệu',
     'guides.l17': 'Tối nay ăn gì ở Đà Lạt: chọn nhanh cho bữa tối',
     'guides.l18': 'Lẩu gà lá é Đà Lạt: giá, cách ăn, ăn ở đâu',
     'guides.l19': 'Săn mây đồi chè Cầu Đất: đi mấy giờ, về ăn ở đâu',
     'guides.l20': 'Đưa bố mẹ lớn tuổi đi Đà Lạt: đi đâu đỡ mỏi chân',
+    'guides.l21': 'Đà Lạt có gì chơi: 16 chỗ kèm giá vé, giờ mở cửa',
     'faq.table.caption': 'Thông tin nhanh Tiệm Nướng Trạm Dừng Chill',
     'faq.table.address.k': 'Địa chỉ',
     'faq.table.hours.k': 'Giờ mở cửa',
@@ -412,7 +413,7 @@ var TRANSLATIONS = {
     'hero.cta': 'Book Now',
     'hero.menu': 'View Menu',
     'hero.scroll': 'Scroll down',
-    'hero.trust1': '<strong>4.8/5</strong> · <strong>7,344</strong> Google reviews',
+    'hero.trust1': '<strong>4.8/5</strong> · <strong>7,579</strong> Google reviews',
 
     // Experience
     'exp.tag': 'Unique experiences',
@@ -489,9 +490,9 @@ var TRANSLATIONS = {
 
     // Reviews (real testimonials)
     'reviews.tag': 'What guests say',
-    'reviews.title': '<em>7,344 reviews</em><br>rated 4.8/5 on Google',
+    'reviews.title': '<em>7,579 reviews</em><br>rated 4.8/5 on Google',
     'reviews.on': 'on Google Reviews',
-    'reviews.count': '· 7,344 reviews from real guests (as of 18 Oct 2026)',
+    'reviews.count': '· 7,579 reviews from real guests (as of 2 Jan 2027)',
     'reviews.cta': 'See all reviews on Google',
     'reviews.sub': 'Already visited? <a href="https://maps.app.goo.gl/LYKSGggSms2nwTWq7" target="_blank" rel="noopener">Leave a review →</a>',
 
@@ -672,11 +673,12 @@ var TRANSLATIONS = {
     'guides.l13': 'Christmas in Da Lat: where to go and what to eat on 24/12',
     'guides.l14': 'Christmas in Da Lat for couples: dates and proposals',
     'guides.l15': 'Christmas in Da Lat with young children',
-    'guides.l16': 'How to spot a good BBQ restaurant in Da Lat: 7 signs',
+    'guides.l16': 'BBQ restaurants in Da Lat: 17 places by area, 7 signs of a good one',
     'guides.l17': 'What to eat in Da Lat tonight: a quick guide to dinner',
     'guides.l18': 'Chicken hotpot with é leaves in Da Lat: price, how to eat it, where',
     'guides.l19': 'Cloud hunting at Cau Dat tea hill: when to go, where to eat after',
     'guides.l20': 'Da Lat with elderly parents: places with little walking',
+    'guides.l21': 'Things to do in Da Lat: 16 places with prices and hours',
     'faq.table.caption': 'Tram Dung Chill BBQ — quick facts',
     'faq.table.address.k': 'Address',
     'faq.table.hours.k': 'Opening hours',

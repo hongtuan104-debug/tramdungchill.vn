@@ -1,6 +1,18 @@
 /* Danh sách bài cho trang Blog 한국어 — sinh bởi scripts/dich-trang.js. ĐỪNG sửa tay. */
 const BLOG_ARTICLES = [
  {
+  "id": "da-lat-co-gi-choi",
+  "title": "달랏 가볼만한 곳 16곳: 이른 아침부터 밤까지, 입장료와 운영시간 정리",
+  "category": "달랏 여행",
+  "date": "2027-01-02",
+  "image": "/assets/images/blog/khach-vay-tay-chao-tau-dem-da-lat.webp",
+  "imageAlt": "달랏 짜이맛에서 해 질 무렵 불을 밝히고 지나가는 관광열차를 향해 손을 들어 인사하는 바비큐 테이블의 손님들, 멀리 불이 켜진 비닐하우스",
+  "badge": "새 글",
+  "featured": false,
+  "excerpt": "<strong>달랏 가볼만한 곳</strong>은 어디일까요? 꺼우닷 운해, 다딴라 폭포, 크레이지 하우스, 짜이맛행 관광열차, 밤에 불이 켜지는 비닐하우스까지 16곳을 방향별로 묶고 입장료와 운영시간을 함께 정리했어요. 하루만 여행하는 분을 위한 코스도 있어요.",
+  "tags": []
+ },
+ {
   "id": "toi-nay-an-gi-da-lat",
   "title": "오늘 저녁 달랏에서 뭐 먹을까? 날씨·시간·동행에 따라 고르기",
   "category": "달랏 음식",
@@ -38,14 +50,14 @@ const BLOG_ARTICLES = [
  },
  {
   "id": "quan-nuong-ngon-da-lat",
-  "title": "달랏 바비큐 맛집: 7가지 신호로 주문 전에 알아보는 법",
+  "title": "달랏 고기집 17곳 지역별 정리: 바비큐 맛집을 알아보는 7가지 신호까지",
   "category": "달랏 바비큐 식당",
   "date": "2026-11-26",
   "image": "/assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
   "imageAlt": "둥근 나무 도마 위에 부채꼴로 놓인 생삼겹살 조각들, 붉은 분홍빛 살결에 하얀 지방이 섞여 있고, 옆에 토마토를 깎아 만든 꽃, 오이 토막, 썬 고추 종지와 초록색 소스 종지",
   "badge": "새 글",
   "featured": false,
-  "excerpt": "<strong>달랏 바비큐 맛집</strong>은 어떻게 알아볼까요? 바비큐 식당을 운영하는 사람이 보는 7가지 신호, 곧 신선한 고기, 알맞은 양념, 뜨거운 숯불, 소스, 명확한 가격, Google 리뷰, 추운 날씨에 맞는 자리를 정리하고 Trạm Dừng Chill의 자체 평가도 함께 담았어요.",
+  "excerpt": "<strong>달랏 고기집 맛집</strong>은 어디에 있고 몇 시에 열까요? 17곳을 지역별로 영업시간과 함께 정리하고, 일행에 맞는 지역 고르는 법과, 고기집 하는 사람들이 주문 전에 맛집인지 알아보려고 살피는 7가지 신호까지 담았어요.",
   "tags": []
  },
  {
@@ -129,7 +141,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "식당 나무 난간 바로 아래 선로 위의 회색 Dalat Plateau Rail Road 객차, 철도 건널목 표지판, 그 뒤로 비닐하우스와 분홍색 집",
   "badge": "",
   "featured": false,
-  "excerpt": "기차가 보이는 달랏 레스토랑을 찾고 있나요? Trạm Dừng Chill은 역사 깊은 달랏–짜이맛 철도 바로 위에서 바비큐를 즐기는 곳으로, Google 지도에서 리뷰 7,344개 기준 4.8/5점을 받았어요.",
+  "excerpt": "기차가 보이는 달랏 레스토랑을 찾고 있나요? Trạm Dừng Chill은 역사 깊은 달랏–짜이맛 철도 바로 위에서 바비큐를 즐기는 곳으로, Google 지도에서 별점 4.8/5, 리뷰 7,579개를 받았어요.",
   "tags": []
  },
  {
@@ -189,7 +201,7 @@ const BLOG_ARTICLES = [
   "imageAlt": "Trạm Dừng Chill에서 전골 냄비와 해산물 쟁반 옆에서 잔을 든 퍼 재킷 차림의 여성, 비닐하우스 계곡 위로 붉게 타오르는 주황빛 노을",
   "badge": "",
   "featured": false,
-  "excerpt": "추운 계절 달랏에서 전골과 바비큐는 어디서 먹을까요? Trạm Dừng Chill — 따뜻한 숯불, 뜨끈한 전골, 안개 낀 계곡과 기차 뷰, Google 리뷰 7,344개에 별점 4.8/5.",
+  "excerpt": "추운 계절 달랏에서 전골과 바비큐는 어디서 먹을까요? Trạm Dừng Chill — 따뜻한 숯불, 뜨끈한 전골, 안개 낀 계곡과 기차 뷰, Google 별점 4.8/5, 리뷰 7,579개.",
   "tags": []
  },
  {

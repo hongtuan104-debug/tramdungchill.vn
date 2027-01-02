@@ -1,6 +1,18 @@
 /* Blog listing data (lightweight — no body). Auto-sinh bởi generate-blog-pages.js — KHÔNG sửa tay. */
 const BLOG_ARTICLES = [
   {
+    "id": "da-lat-co-gi-choi",
+    "title": "Đà Lạt Có Gì Chơi? 16 Chỗ Từ Sáng Sớm Tới Tối, Kèm Giá Vé Và Giờ Mở Cửa",
+    "category": "Du lịch Đà Lạt",
+    "date": "2027-01-02",
+    "image": "assets/images/blog/khach-vay-tay-chao-tau-dem-da-lat.webp",
+    "imageAlt": "Khách ngồi bàn nướng giơ tay chào đoàn tàu du lịch sáng đèn chạy ngang lúc chập tối, phía xa là nhà lồng lên đèn ở Trại Mát, Đà Lạt",
+    "badge": "Mới",
+    "featured": false,
+    "excerpt": "<strong>Đà Lạt có gì chơi</strong>? 16 chỗ xếp theo hướng đi, kèm giá vé và giờ mở cửa: săn mây Cầu Đất, Datanla, Crazy House, tàu du lịch xuống Trại Mát, tối ngắm nhà lồng lên đèn. Có sẵn lịch cho người chỉ đi một ngày.",
+    "tags": []
+  },
+  {
     "id": "toi-nay-an-gi-da-lat",
     "title": "Tối Nay Ăn Gì Ở Đà Lạt? Chọn Theo Thời Tiết, Giờ Đi Và Người Đi Cùng",
     "category": "Ẩm thực Đà Lạt",
@@ -38,14 +50,14 @@ const BLOG_ARTICLES = [
   },
   {
     "id": "quan-nuong-ngon-da-lat",
-    "title": "Quán Nướng Ngon Đà Lạt: 7 Dấu Hiệu Nhận Ra Tiệm Nướng Ngon Trước Khi Gọi Món",
+    "title": "Quán Nướng Ngon Đà Lạt: Danh Bạ 17 Quán Theo Khu Và 7 Dấu Hiệu Nhận Ra Quán Ngon",
     "category": "Quán nướng Đà Lạt",
     "date": "2026-11-26",
     "image": "assets/images/blog/ba-chi-heo-tuoi-thot-go-tiem-nuong-da-lat.webp",
     "imageAlt": "Những lát ba chỉ heo sống xếp hình quạt trên thớt gỗ tròn, thớ thịt đỏ hồng xen mỡ trắng, cạnh đó là hoa cà chua tỉa, khúc dưa leo, chén ớt cắt lát và chén nước chấm xanh",
     "badge": "Mới",
     "featured": false,
-    "excerpt": "<strong>Quán nướng ngon Đà Lạt</strong> nhận ra thế nào? 7 dấu hiệu người làm tiệm nướng nhìn vào: thịt tươi, ướp vừa, than nóng, nước chấm, giá rõ, đánh giá Google và chỗ ngồi hợp trời lạnh, kèm phần Trạm Dừng Chill tự chấm.",
+    "excerpt": "<strong>Quán nướng ngon Đà Lạt</strong> ở đâu, mở mấy giờ? Danh bạ 17 quán xếp theo khu kèm giờ mở cửa, cách chọn khu hợp với nhóm mình, và 7 dấu hiệu người làm tiệm nướng hay nhìn để nhận ra quán ngon trước khi gọi món.",
     "tags": []
   },
   {
@@ -129,7 +141,7 @@ const BLOG_ARTICLES = [
     "imageAlt": "A grey Dalat Plateau Rail Road carriage on the tracks right below the restaurant's wooden railing, a railway crossing sign, greenhouses and a pink house behind",
     "badge": "",
     "featured": false,
-    "excerpt": "Looking for a Da Lat restaurant with a train view? Tram Dung Chill grills BBQ above the historic Da Lat–Trai Mat railway, rated 4.8/5 on Google Maps from 7,344 reviews.",
+    "excerpt": "Looking for a Da Lat restaurant with a train view? Tram Dung Chill grills BBQ above the historic Da Lat–Trai Mat railway, rated 4.8/5 on Google Maps from 7,579 reviews.",
     "tags": []
   },
   {
@@ -189,7 +201,7 @@ const BLOG_ARTICLES = [
     "imageAlt": "Cô gái mặc áo lông nâng ly bên nồi lẩu và khay hải sản ở Trạm Dừng Chill, trời hoàng hôn cam rực trên thung lũng nhà kính",
     "badge": "",
     "featured": false,
-    "excerpt": "Mùa lạnh Đà Lạt ăn lẩu nướng ở đâu? Trạm Dừng Chill — bếp than ấm, lẩu nóng, view thung lũng sương mù & xe lửa, 4.8/5 sao với 7.344 lượt đánh giá Google.",
+    "excerpt": "Mùa lạnh Đà Lạt ăn lẩu nướng ở đâu? Trạm Dừng Chill — bếp than ấm, lẩu nóng, view thung lũng sương mù & xe lửa, 4.8/5 sao với 7.579 lượt đánh giá Google.",
     "tags": []
   },
   {
